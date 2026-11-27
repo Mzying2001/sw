@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: FolderDialog.h 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,28 +34,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function() { init_codefold(0); });
-/* @license-end */
-</script>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -67,10 +62,9 @@ $(document).ready(function() { init_codefold(0); });
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('FolderDialog_8h_source.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('FolderDialog_8h_source.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -109,129 +103,131 @@ $(document).ready(function(){initNavTree('FolderDialog_8h_source.html',''); init
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacesw.html">sw</a></div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>{</div>
 <div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2b">   15</a></span>    <span class="keyword">enum class</span> <a class="code hl_enumeration" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2b">FolderDialogFlags</a> : <a class="code hl_class" href="classsw_1_1IValueConverter.html">UINT</a> {</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baf0fcac4f1defad495276c2e8ceb2b383">ReturnOnlyFileSystemDirs</a> = 0x00000001,</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba88e2ad84fea5e668d7e760b811003925">DontGoBelowDomain</a> = 0x00000002,</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba55ce816dd083c15817b5f5d59c80c935">StatusText</a> = 0x00000004,</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2bab1cd642791ca8d038d1e5ec6d4b85904">ReturnFileSystemAncestors</a> = 0x00000008,</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba576d575466a72e8c05c325af7b6c684a">EditBox</a> = 0x00000010,</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baad3d06d03d94223fa652babc913de686">Validate</a> = 0x00000020,</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baa64a1e9ed9dd6eb29eebcd603ff444cf">NewDialogStyle</a> = 0x00000040,</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba15a51e8f95170915976bbc4b58039a3e">BrowseIncludeUrls</a> = 0x00000080,</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba4ab36834997659bdfed91b501aa7b8c2">UseNewUI</a> = 0x00000010 | 0x00000040,</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba1197dd3ec88e9a3a04e5e747be02ef8b">UsageHint</a> = 0x00000100,</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2bae5178f6a850e4a51ede7ff6f323ece91">NoNewFolderButton</a> = 0x00000200,</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba456c0a7dcb2ed8a4e2761d69e33c864f">NoTranslateTargets</a> = 0x00000400,</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba4234dfd991dfc83d326b2b76eb577671">BrowseForComputer</a> = 0x00001000,</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span> </div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba7ae343c4e5db1b40f624f749de756b00">BrowseForPrinter</a> = 0x00002000,</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba7d626913b8bdaeef376a5c4d5d38c39c">BrowseIncludeFiles</a> = 0x00004000,</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span> </div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba95477900d54b1bcbd8b52282745b99fa">Sharable</a> = 0x00008000,</div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba5762fe529945f8127a92d657aec60881">BrowseFileJunctions</a> = 0x00010000,</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2b">   15</a></span>    <span class="keyword">enum class</span> <a class="code hl_enumeration" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2b">FolderDialogFlags</a> : UINT {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baf0fcac4f1defad495276c2e8ceb2b383">   21</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baf0fcac4f1defad495276c2e8ceb2b383">ReturnOnlyFileSystemDirs</a> = 0x00000001,</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba88e2ad84fea5e668d7e760b811003925">   24</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba88e2ad84fea5e668d7e760b811003925">DontGoBelowDomain</a> = 0x00000002,</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba55ce816dd083c15817b5f5d59c80c935">   29</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba55ce816dd083c15817b5f5d59c80c935">StatusText</a> = 0x00000004,</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2bab1cd642791ca8d038d1e5ec6d4b85904">   34</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2bab1cd642791ca8d038d1e5ec6d4b85904">ReturnFileSystemAncestors</a> = 0x00000008,</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba576d575466a72e8c05c325af7b6c684a">   38</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba576d575466a72e8c05c325af7b6c684a">EditBox</a> = 0x00000010,</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baad3d06d03d94223fa652babc913de686">   43</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baad3d06d03d94223fa652babc913de686">Validate</a> = 0x00000020,</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baa64a1e9ed9dd6eb29eebcd603ff444cf">   51</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baa64a1e9ed9dd6eb29eebcd603ff444cf">NewDialogStyle</a> = 0x00000040,</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba15a51e8f95170915976bbc4b58039a3e">   59</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba15a51e8f95170915976bbc4b58039a3e">BrowseIncludeUrls</a> = 0x00000080,</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba4ab36834997659bdfed91b501aa7b8c2">   65</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba4ab36834997659bdfed91b501aa7b8c2">UseNewUI</a> = 0x00000010 | 0x00000040,</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba1197dd3ec88e9a3a04e5e747be02ef8b">   69</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba1197dd3ec88e9a3a04e5e747be02ef8b">UsageHint</a> = 0x00000100,</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2bae5178f6a850e4a51ede7ff6f323ece91">   72</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2bae5178f6a850e4a51ede7ff6f323ece91">NoNewFolderButton</a> = 0x00000200,</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba456c0a7dcb2ed8a4e2761d69e33c864f">   76</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba456c0a7dcb2ed8a4e2761d69e33c864f">NoTranslateTargets</a> = 0x00000400,</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba4234dfd991dfc83d326b2b76eb577671">   79</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba4234dfd991dfc83d326b2b76eb577671">BrowseForComputer</a> = 0x00001000,</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba7ae343c4e5db1b40f624f749de756b00">   85</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba7ae343c4e5db1b40f624f749de756b00">BrowseForPrinter</a> = 0x00002000,</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba7d626913b8bdaeef376a5c4d5d38c39c">   88</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba7d626913b8bdaeef376a5c4d5d38c39c">BrowseIncludeFiles</a> = 0x00004000,</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba95477900d54b1bcbd8b52282745b99fa">   93</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba95477900d54b1bcbd8b52282745b99fa">Sharable</a> = 0x00008000,</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba5762fe529945f8127a92d657aec60881">   97</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba5762fe529945f8127a92d657aec60881">BrowseFileJunctions</a> = 0x00010000,</div>
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    };</div>
 </div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno"><a class="line" href="namespacesw.html#ae84305de834a078ac4ed087dfb4f2f42">  103</a></span>    _SW_ENUM_ENABLE_BIT_OPERATIONS(<a class="code hl_enumeration" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2b">FolderDialogFlags</a>);</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno"><a class="line" href="namespacesw.html#ae84305de834a078ac4ed087dfb4f2f42">  103</a></span>    <a class="code hl_function" href="namespacesw.html#a9409cdb590d80c4cb0d3bace9afdd51b">_SW_ENUM_ENABLE_BIT_OPERATIONS</a>(<a class="code hl_enumeration" href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2b">FolderDialogFlags</a>);</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span></div>
 <div class="foldopen" id="foldopen00108" data-start="{" data-end="};">
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html">  108</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classsw_1_1FolderBrowserDialog.html">FolderBrowserDialog</a> : <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1IDialog.html">IDialog</a></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html">  108</a></span>    <span class="keyword">class </span><a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#ade5cc293cda794d5c65eb6321b2c85df">FolderBrowserDialog</a> : <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1IDialog.html">IDialog</a></div>
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    {</div>
 <div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keyword">private</span>:</div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>        <a class="code hl_class" href="classsw_1_1IValueConverter.html">BROWSEINFOW</a> _bi{};</div>
-<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>        BROWSEINFOW _bi{};</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span></div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>        std::vector&lt;wchar_t&gt; _buffer;</div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span> </div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span></div>
 <div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>        std::wstring _description;</div>
 <div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span> </div>
 <div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#ae516c8b298cb378a4f159babfc09692a">  130</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;int&gt;</a> <a class="code hl_variable" href="classsw_1_1FolderBrowserDialog.html#ae516c8b298cb378a4f159babfc09692a">BufferSize</a>;</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span> </div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a27a3c0c5d11c3af828b00f8e0f255ccd">  135</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;FolderDialogFlags&gt;</a> <a class="code hl_variable" href="classsw_1_1FolderBrowserDialog.html#a27a3c0c5d11c3af828b00f8e0f255ccd">Flags</a>;</div>
-<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span> </div>
-<div class="line"><a id="l00140" name="l00140"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a33ef5a9cefa0ae371a6834a5f7c4e1fb">  140</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;std::wstring&gt;</a> <a class="code hl_variable" href="classsw_1_1FolderBrowserDialog.html#a33ef5a9cefa0ae371a6834a5f7c4e1fb">Description</a>;</div>
-<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span> </div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a23e01f7f30858e02a46722fcedfc2d2a">  145</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">ReadOnlyProperty&lt;std::wstring&gt;</a> <a class="code hl_variable" href="classsw_1_1FolderBrowserDialog.html#a23e01f7f30858e02a46722fcedfc2d2a">SelectedPath</a>;</div>
-<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span> </div>
-<div class="line"><a id="l00150" name="l00150"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a1146b36190727f370f2071b7cd7c25a7">  150</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;bool&gt;</a> <a class="code hl_variable" href="classsw_1_1FolderBrowserDialog.html#a1146b36190727f370f2071b7cd7c25a7">NewFolderButton</a>;</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#ae516c8b298cb378a4f159babfc09692a">  130</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;int&gt;</a> <a class="code hl_variable" href="classsw_1_1FolderBrowserDialog.html#ae516c8b298cb378a4f159babfc09692a">BufferSize</a>;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span></div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a27a3c0c5d11c3af828b00f8e0f255ccd">  135</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;FolderDialogFlags&gt;</a> <a class="code hl_variable" href="classsw_1_1FolderBrowserDialog.html#a27a3c0c5d11c3af828b00f8e0f255ccd">Flags</a>;</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a33ef5a9cefa0ae371a6834a5f7c4e1fb">  140</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;std::wstring&gt;</a> <a class="code hl_variable" href="classsw_1_1FolderBrowserDialog.html#a33ef5a9cefa0ae371a6834a5f7c4e1fb">Description</a>;</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span></div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a23e01f7f30858e02a46722fcedfc2d2a">  145</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1ReadOnlyProperty.html">ReadOnlyProperty&lt;std::wstring&gt;</a> <a class="code hl_variable" href="classsw_1_1FolderBrowserDialog.html#a23e01f7f30858e02a46722fcedfc2d2a">SelectedPath</a>;</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span></div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a1146b36190727f370f2071b7cd7c25a7">  150</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;bool&gt;</a> <a class="code hl_variable" href="classsw_1_1FolderBrowserDialog.html#a1146b36190727f370f2071b7cd7c25a7">NewFolderButton</a>;</div>
 <div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span> </div>
 <div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    <span class="keyword">public</span>:</div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#ade5cc293cda794d5c65eb6321b2c85df">  156</a></span>        <a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#ade5cc293cda794d5c65eb6321b2c85df">FolderBrowserDialog</a>();</div>
-<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span> </div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span></div>
 <div class="line"><a id="l00161" name="l00161"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a4d678d354ff7caf945281f719d793adf">  161</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#a4d678d354ff7caf945281f719d793adf">Close</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span> </div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span></div>
 <div class="line"><a id="l00166" name="l00166"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a80ae8bc8837775befef63936d18c71a5">  166</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#a80ae8bc8837775befef63936d18c71a5">Show</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span> </div>
-<div class="line"><a id="l00172" name="l00172"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a03f4661788470923c59b8a730109142a">  172</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#a03f4661788470923c59b8a730109142a">ShowDialog</a>(<a class="code hl_class" href="classsw_1_1Window.html">Window</a> *<a class="code hl_class" href="classsw_1_1IValueConverter.html">owner</a> = <span class="keyword">nullptr</span>) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span> </div>
-<div class="line"><a id="l00178" name="l00178"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a257feb67396e5bb305a8975f46a7a4c2">  178</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#a257feb67396e5bb305a8975f46a7a4c2">ShowDialog</a>(<a class="code hl_class" href="classsw_1_1Window.html">Window</a> &amp;<a class="code hl_class" href="classsw_1_1IValueConverter.html">owner</a>);</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span></div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a03f4661788470923c59b8a730109142a">  172</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#a03f4661788470923c59b8a730109142a">ShowDialog</a>(<a class="code hl_class" href="classsw_1_1Window.html">Window</a> *owner = <span class="keyword">nullptr</span>) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span></div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a257feb67396e5bb305a8975f46a7a4c2">  178</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#a257feb67396e5bb305a8975f46a7a4c2">ShowDialog</a>(<a class="code hl_class" href="classsw_1_1Window.html">Window</a> &amp;owner);</div>
 <div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span> </div>
 <div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>    <span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00184" name="l00184"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a51967b98823a22f65d89a2d16e48210d">  184</a></span>        <a class="code hl_class" href="classsw_1_1IValueConverter.html">BROWSEINFOW</a> *<a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#a51967b98823a22f65d89a2d16e48210d">GetBI</a>();</div>
-<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span> </div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a51967b98823a22f65d89a2d16e48210d">  184</a></span>        BROWSEINFOW *<a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#a51967b98823a22f65d89a2d16e48210d">GetBI</a>();</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span></div>
 <div class="line"><a id="l00189" name="l00189"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#a6354d4184b3d89a1de0be8b248dde513">  189</a></span>        <span class="keywordtype">wchar_t</span> *<a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#a6354d4184b3d89a1de0be8b248dde513">GetBuffer</a>();</div>
-<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span> </div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span></div>
 <div class="line"><a id="l00194" name="l00194"></a><span class="lineno"><a class="line" href="classsw_1_1FolderBrowserDialog.html#adb6d445369625faca17fcb70c18ff4b1">  194</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1FolderBrowserDialog.html#adb6d445369625faca17fcb70c18ff4b1">ClearBuffer</a>();</div>
 <div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    };</div>
 </div>
 <div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>}</div>
-<div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html">sw::FolderBrowserDialog</a></div><div class="ttdoc">选择文件夹对话框</div><div class="ttdef"><b>Definition</b> FolderDialog.h:109</div></div>
 <div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a03f4661788470923c59b8a730109142a"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a03f4661788470923c59b8a730109142a">sw::FolderBrowserDialog::ShowDialog</a></div><div class="ttdeci">virtual int ShowDialog(Window *owner=nullptr) override</div><div class="ttdoc">显示对话框，并指定所有者窗口</div></div>
-<div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a1146b36190727f370f2071b7cd7c25a7"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a1146b36190727f370f2071b7cd7c25a7">sw::FolderBrowserDialog::NewFolderButton</a></div><div class="ttdeci">const Property&lt; bool &gt; NewFolderButton</div><div class="ttdoc">是否显示“新建文件夹”按钮</div><div class="ttdef"><b>Definition</b> FolderDialog.h:150</div></div>
-<div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a23e01f7f30858e02a46722fcedfc2d2a"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a23e01f7f30858e02a46722fcedfc2d2a">sw::FolderBrowserDialog::SelectedPath</a></div><div class="ttdeci">const ReadOnlyProperty&lt; std::wstring &gt; SelectedPath</div><div class="ttdoc">选中文件夹的路径</div><div class="ttdef"><b>Definition</b> FolderDialog.h:145</div></div>
+<div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a1146b36190727f370f2071b7cd7c25a7"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a1146b36190727f370f2071b7cd7c25a7">sw::FolderBrowserDialog::NewFolderButton</a></div><div class="ttdeci">const Property&lt; bool &gt; NewFolderButton</div><div class="ttdoc">是否显示“新建文件夹”按钮</div><div class="ttdef"><b>定义</b> FolderDialog.h:150</div></div>
+<div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a23e01f7f30858e02a46722fcedfc2d2a"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a23e01f7f30858e02a46722fcedfc2d2a">sw::FolderBrowserDialog::SelectedPath</a></div><div class="ttdeci">const ReadOnlyProperty&lt; std::wstring &gt; SelectedPath</div><div class="ttdoc">选中文件夹的路径</div><div class="ttdef"><b>定义</b> FolderDialog.h:145</div></div>
 <div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a257feb67396e5bb305a8975f46a7a4c2"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a257feb67396e5bb305a8975f46a7a4c2">sw::FolderBrowserDialog::ShowDialog</a></div><div class="ttdeci">virtual int ShowDialog(Window &amp;owner)</div><div class="ttdoc">显示对话框，并指定所有者窗口</div></div>
-<div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a27a3c0c5d11c3af828b00f8e0f255ccd"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a27a3c0c5d11c3af828b00f8e0f255ccd">sw::FolderBrowserDialog::Flags</a></div><div class="ttdeci">const Property&lt; FolderDialogFlags &gt; Flags</div><div class="ttdoc">对话框标志</div><div class="ttdef"><b>Definition</b> FolderDialog.h:135</div></div>
-<div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a33ef5a9cefa0ae371a6834a5f7c4e1fb"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a33ef5a9cefa0ae371a6834a5f7c4e1fb">sw::FolderBrowserDialog::Description</a></div><div class="ttdeci">const Property&lt; std::wstring &gt; Description</div><div class="ttdoc">对话框上方显示的描述性文本</div><div class="ttdef"><b>Definition</b> FolderDialog.h:140</div></div>
+<div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a27a3c0c5d11c3af828b00f8e0f255ccd"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a27a3c0c5d11c3af828b00f8e0f255ccd">sw::FolderBrowserDialog::Flags</a></div><div class="ttdeci">const Property&lt; FolderDialogFlags &gt; Flags</div><div class="ttdoc">对话框标志</div><div class="ttdef"><b>定义</b> FolderDialog.h:135</div></div>
+<div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a33ef5a9cefa0ae371a6834a5f7c4e1fb"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a33ef5a9cefa0ae371a6834a5f7c4e1fb">sw::FolderBrowserDialog::Description</a></div><div class="ttdeci">const Property&lt; std::wstring &gt; Description</div><div class="ttdoc">对话框上方显示的描述性文本</div><div class="ttdef"><b>定义</b> FolderDialog.h:140</div></div>
 <div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a4d678d354ff7caf945281f719d793adf"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a4d678d354ff7caf945281f719d793adf">sw::FolderBrowserDialog::Close</a></div><div class="ttdeci">virtual void Close() override</div><div class="ttdoc">FolderBrowserDialog默认不支持该函数，调用该函数不会执行任何操作</div></div>
 <div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a51967b98823a22f65d89a2d16e48210d"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a51967b98823a22f65d89a2d16e48210d">sw::FolderBrowserDialog::GetBI</a></div><div class="ttdeci">BROWSEINFOW * GetBI()</div><div class="ttdoc">获取BROWSEINFOW指针</div></div>
 <div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a6354d4184b3d89a1de0be8b248dde513"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a6354d4184b3d89a1de0be8b248dde513">sw::FolderBrowserDialog::GetBuffer</a></div><div class="ttdeci">wchar_t * GetBuffer()</div><div class="ttdoc">获取指向缓冲区的指针</div></div>
 <div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_a80ae8bc8837775befef63936d18c71a5"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#a80ae8bc8837775befef63936d18c71a5">sw::FolderBrowserDialog::Show</a></div><div class="ttdeci">virtual void Show() override</div><div class="ttdoc">FolderBrowserDialog默认不支持该函数，调用该函数不会执行任何操作</div></div>
 <div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_adb6d445369625faca17fcb70c18ff4b1"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#adb6d445369625faca17fcb70c18ff4b1">sw::FolderBrowserDialog::ClearBuffer</a></div><div class="ttdeci">void ClearBuffer()</div><div class="ttdoc">清空缓冲区</div></div>
 <div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_ade5cc293cda794d5c65eb6321b2c85df"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#ade5cc293cda794d5c65eb6321b2c85df">sw::FolderBrowserDialog::FolderBrowserDialog</a></div><div class="ttdeci">FolderBrowserDialog()</div><div class="ttdoc">初始化FolderBrowserDialog</div></div>
-<div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_ae516c8b298cb378a4f159babfc09692a"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#ae516c8b298cb378a4f159babfc09692a">sw::FolderBrowserDialog::BufferSize</a></div><div class="ttdeci">const Property&lt; int &gt; BufferSize</div><div class="ttdoc">储存文件名的缓冲区大小，值不能小于MAX_PATH</div><div class="ttdef"><b>Definition</b> FolderDialog.h:130</div></div>
-<div class="ttc" id="aclasssw_1_1IDialog_html"><div class="ttname"><a href="classsw_1_1IDialog.html">sw::IDialog</a></div><div class="ttdoc">对话框接口</div><div class="ttdef"><b>Definition</b> IDialog.h:11</div></div>
-<div class="ttc" id="aclasssw_1_1IValueConverter_html"><div class="ttname"><a href="classsw_1_1IValueConverter.html">sw::IValueConverter</a></div><div class="ttdoc">值转换器接口</div><div class="ttdef"><b>Definition</b> IValueConverter.h:14</div></div>
-<div class="ttc" id="aclasssw_1_1Window_html"><div class="ttname"><a href="classsw_1_1Window.html">sw::Window</a></div><div class="ttdoc">窗口</div><div class="ttdef"><b>Definition</b> Window.h:32</div></div>
-<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>Definition</b> Alignment.h:4</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2b"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2b">sw::FolderDialogFlags</a></div><div class="ttdeci">FolderDialogFlags</div><div class="ttdoc">https://learn.microsoft.com/en-us/windows/win32/api/shlobj_core/ns-shlobj_core-browseinfoa</div><div class="ttdef"><b>Definition</b> FolderDialog.h:15</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba1197dd3ec88e9a3a04e5e747be02ef8b"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba1197dd3ec88e9a3a04e5e747be02ef8b">sw::FolderDialogFlags::UsageHint</a></div><div class="ttdeci">@ UsageHint</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba15a51e8f95170915976bbc4b58039a3e"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba15a51e8f95170915976bbc4b58039a3e">sw::FolderDialogFlags::BrowseIncludeUrls</a></div><div class="ttdeci">@ BrowseIncludeUrls</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba4234dfd991dfc83d326b2b76eb577671"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba4234dfd991dfc83d326b2b76eb577671">sw::FolderDialogFlags::BrowseForComputer</a></div><div class="ttdeci">@ BrowseForComputer</div><div class="ttdoc">Only return computers. If the user selects anything other than a computer, the OK button is grayed.</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba456c0a7dcb2ed8a4e2761d69e33c864f"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba456c0a7dcb2ed8a4e2761d69e33c864f">sw::FolderDialogFlags::NoTranslateTargets</a></div><div class="ttdeci">@ NoTranslateTargets</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba4ab36834997659bdfed91b501aa7b8c2"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba4ab36834997659bdfed91b501aa7b8c2">sw::FolderDialogFlags::UseNewUI</a></div><div class="ttdeci">@ UseNewUI</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba55ce816dd083c15817b5f5d59c80c935"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba55ce816dd083c15817b5f5d59c80c935">sw::FolderDialogFlags::StatusText</a></div><div class="ttdeci">@ StatusText</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba5762fe529945f8127a92d657aec60881"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba5762fe529945f8127a92d657aec60881">sw::FolderDialogFlags::BrowseFileJunctions</a></div><div class="ttdeci">@ BrowseFileJunctions</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba576d575466a72e8c05c325af7b6c684a"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba576d575466a72e8c05c325af7b6c684a">sw::FolderDialogFlags::EditBox</a></div><div class="ttdeci">@ EditBox</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba7ae343c4e5db1b40f624f749de756b00"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba7ae343c4e5db1b40f624f749de756b00">sw::FolderDialogFlags::BrowseForPrinter</a></div><div class="ttdeci">@ BrowseForPrinter</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba7d626913b8bdaeef376a5c4d5d38c39c"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba7d626913b8bdaeef376a5c4d5d38c39c">sw::FolderDialogFlags::BrowseIncludeFiles</a></div><div class="ttdeci">@ BrowseIncludeFiles</div><div class="ttdoc">Version 4.71. The browse dialog box displays files as well as folders.</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba88e2ad84fea5e668d7e760b811003925"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba88e2ad84fea5e668d7e760b811003925">sw::FolderDialogFlags::DontGoBelowDomain</a></div><div class="ttdeci">@ DontGoBelowDomain</div><div class="ttdoc">Do not include network folders below the domain level in the dialog box's tree view control.</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba95477900d54b1bcbd8b52282745b99fa"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba95477900d54b1bcbd8b52282745b99fa">sw::FolderDialogFlags::Sharable</a></div><div class="ttdeci">@ Sharable</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2baa64a1e9ed9dd6eb29eebcd603ff444cf"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baa64a1e9ed9dd6eb29eebcd603ff444cf">sw::FolderDialogFlags::NewDialogStyle</a></div><div class="ttdeci">@ NewDialogStyle</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2baad3d06d03d94223fa652babc913de686"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baad3d06d03d94223fa652babc913de686">sw::FolderDialogFlags::Validate</a></div><div class="ttdeci">@ Validate</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2bab1cd642791ca8d038d1e5ec6d4b85904"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2bab1cd642791ca8d038d1e5ec6d4b85904">sw::FolderDialogFlags::ReturnFileSystemAncestors</a></div><div class="ttdeci">@ ReturnFileSystemAncestors</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2bae5178f6a850e4a51ede7ff6f323ece91"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2bae5178f6a850e4a51ede7ff6f323ece91">sw::FolderDialogFlags::NoNewFolderButton</a></div><div class="ttdeci">@ NoNewFolderButton</div><div class="ttdoc">Version 6.0. Do not include the New Folder button in the browse dialog box.</div></div>
-<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2baf0fcac4f1defad495276c2e8ceb2b383"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baf0fcac4f1defad495276c2e8ceb2b383">sw::FolderDialogFlags::ReturnOnlyFileSystemDirs</a></div><div class="ttdeci">@ ReturnOnlyFileSystemDirs</div></div>
+<div class="ttc" id="aclasssw_1_1FolderBrowserDialog_html_ae516c8b298cb378a4f159babfc09692a"><div class="ttname"><a href="classsw_1_1FolderBrowserDialog.html#ae516c8b298cb378a4f159babfc09692a">sw::FolderBrowserDialog::BufferSize</a></div><div class="ttdeci">const Property&lt; int &gt; BufferSize</div><div class="ttdoc">储存文件名的缓冲区大小，值不能小于MAX_PATH</div><div class="ttdef"><b>定义</b> FolderDialog.h:130</div></div>
+<div class="ttc" id="aclasssw_1_1IDialog_html"><div class="ttname"><a href="classsw_1_1IDialog.html">sw::IDialog</a></div><div class="ttdoc">对话框接口</div><div class="ttdef"><b>定义</b> IDialog.h:11</div></div>
+<div class="ttc" id="aclasssw_1_1Property_html"><div class="ttname"><a href="classsw_1_1Property.html">sw::Property</a></div><div class="ttdoc">属性</div><div class="ttdef"><b>定义</b> Property.h:1751</div></div>
+<div class="ttc" id="aclasssw_1_1ReadOnlyProperty_html"><div class="ttname"><a href="classsw_1_1ReadOnlyProperty.html">sw::ReadOnlyProperty</a></div><div class="ttdoc">只读属性</div><div class="ttdef"><b>定义</b> Property.h:1837</div></div>
+<div class="ttc" id="aclasssw_1_1Window_html"><div class="ttname"><a href="classsw_1_1Window.html">sw::Window</a></div><div class="ttdoc">窗口</div><div class="ttdef"><b>定义</b> Window.h:32</div></div>
+<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>定义</b> Alignment.h:4</div></div>
+<div class="ttc" id="anamespacesw_html_a9409cdb590d80c4cb0d3bace9afdd51b"><div class="ttname"><a href="namespacesw.html#a9409cdb590d80c4cb0d3bace9afdd51b">sw::_SW_ENUM_ENABLE_BIT_OPERATIONS</a></div><div class="ttdeci">_SW_ENUM_ENABLE_BIT_OPERATIONS(ColorDialogFlags)</div><div class="ttdoc">标记ColorDialogFlags枚举支持位运算</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2b"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2b">sw::FolderDialogFlags</a></div><div class="ttdeci">FolderDialogFlags</div><div class="ttdoc">https://learn.microsoft.com/en-us/windows/win32/api/shlobj_core/ns-shlobj_core-browseinfoa</div><div class="ttdef"><b>定义</b> FolderDialog.h:15</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba1197dd3ec88e9a3a04e5e747be02ef8b"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba1197dd3ec88e9a3a04e5e747be02ef8b">sw::FolderDialogFlags::UsageHint</a></div><div class="ttdeci">@ UsageHint</div><div class="ttdef"><b>定义</b> FolderDialog.h:69</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba15a51e8f95170915976bbc4b58039a3e"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba15a51e8f95170915976bbc4b58039a3e">sw::FolderDialogFlags::BrowseIncludeUrls</a></div><div class="ttdeci">@ BrowseIncludeUrls</div><div class="ttdef"><b>定义</b> FolderDialog.h:59</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba4234dfd991dfc83d326b2b76eb577671"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba4234dfd991dfc83d326b2b76eb577671">sw::FolderDialogFlags::BrowseForComputer</a></div><div class="ttdeci">@ BrowseForComputer</div><div class="ttdoc">Only return computers. If the user selects anything other than a computer, the OK button is grayed.</div><div class="ttdef"><b>定义</b> FolderDialog.h:79</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba456c0a7dcb2ed8a4e2761d69e33c864f"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba456c0a7dcb2ed8a4e2761d69e33c864f">sw::FolderDialogFlags::NoTranslateTargets</a></div><div class="ttdeci">@ NoTranslateTargets</div><div class="ttdef"><b>定义</b> FolderDialog.h:76</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba4ab36834997659bdfed91b501aa7b8c2"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba4ab36834997659bdfed91b501aa7b8c2">sw::FolderDialogFlags::UseNewUI</a></div><div class="ttdeci">@ UseNewUI</div><div class="ttdef"><b>定义</b> FolderDialog.h:65</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba55ce816dd083c15817b5f5d59c80c935"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba55ce816dd083c15817b5f5d59c80c935">sw::FolderDialogFlags::StatusText</a></div><div class="ttdeci">@ StatusText</div><div class="ttdef"><b>定义</b> FolderDialog.h:29</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba5762fe529945f8127a92d657aec60881"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba5762fe529945f8127a92d657aec60881">sw::FolderDialogFlags::BrowseFileJunctions</a></div><div class="ttdeci">@ BrowseFileJunctions</div><div class="ttdef"><b>定义</b> FolderDialog.h:97</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba576d575466a72e8c05c325af7b6c684a"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba576d575466a72e8c05c325af7b6c684a">sw::FolderDialogFlags::EditBox</a></div><div class="ttdeci">@ EditBox</div><div class="ttdef"><b>定义</b> FolderDialog.h:38</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba7ae343c4e5db1b40f624f749de756b00"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba7ae343c4e5db1b40f624f749de756b00">sw::FolderDialogFlags::BrowseForPrinter</a></div><div class="ttdeci">@ BrowseForPrinter</div><div class="ttdef"><b>定义</b> FolderDialog.h:85</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba7d626913b8bdaeef376a5c4d5d38c39c"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba7d626913b8bdaeef376a5c4d5d38c39c">sw::FolderDialogFlags::BrowseIncludeFiles</a></div><div class="ttdeci">@ BrowseIncludeFiles</div><div class="ttdoc">Version 4.71. The browse dialog box displays files as well as folders.</div><div class="ttdef"><b>定义</b> FolderDialog.h:88</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba88e2ad84fea5e668d7e760b811003925"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba88e2ad84fea5e668d7e760b811003925">sw::FolderDialogFlags::DontGoBelowDomain</a></div><div class="ttdeci">@ DontGoBelowDomain</div><div class="ttdoc">Do not include network folders below the domain level in the dialog box&#39;s tree view control.</div><div class="ttdef"><b>定义</b> FolderDialog.h:24</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2ba95477900d54b1bcbd8b52282745b99fa"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba95477900d54b1bcbd8b52282745b99fa">sw::FolderDialogFlags::Sharable</a></div><div class="ttdeci">@ Sharable</div><div class="ttdef"><b>定义</b> FolderDialog.h:93</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2baa64a1e9ed9dd6eb29eebcd603ff444cf"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baa64a1e9ed9dd6eb29eebcd603ff444cf">sw::FolderDialogFlags::NewDialogStyle</a></div><div class="ttdeci">@ NewDialogStyle</div><div class="ttdef"><b>定义</b> FolderDialog.h:51</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2baad3d06d03d94223fa652babc913de686"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baad3d06d03d94223fa652babc913de686">sw::FolderDialogFlags::Validate</a></div><div class="ttdeci">@ Validate</div><div class="ttdef"><b>定义</b> FolderDialog.h:43</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2bab1cd642791ca8d038d1e5ec6d4b85904"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2bab1cd642791ca8d038d1e5ec6d4b85904">sw::FolderDialogFlags::ReturnFileSystemAncestors</a></div><div class="ttdeci">@ ReturnFileSystemAncestors</div><div class="ttdef"><b>定义</b> FolderDialog.h:34</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2bae5178f6a850e4a51ede7ff6f323ece91"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2bae5178f6a850e4a51ede7ff6f323ece91">sw::FolderDialogFlags::NoNewFolderButton</a></div><div class="ttdeci">@ NoNewFolderButton</div><div class="ttdoc">Version 6.0. Do not include the New Folder button in the browse dialog box.</div><div class="ttdef"><b>定义</b> FolderDialog.h:72</div></div>
+<div class="ttc" id="anamespacesw_html_ae701cae891e27ca058472a7c58e77f2baf0fcac4f1defad495276c2e8ceb2b383"><div class="ttname"><a href="namespacesw.html#ae701cae891e27ca058472a7c58e77f2baf0fcac4f1defad495276c2e8ceb2b383">sw::FolderDialogFlags::ReturnOnlyFileSystemDirs</a></div><div class="ttdeci">@ ReturnOnlyFileSystemDirs</div><div class="ttdef"><b>定义</b> FolderDialog.h:21</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_01fcd3835fb4e7d9331b722d86291b65.html">sw</a></li><li class="navelem"><a class="el" href="dir_ed5f6ece24ffcc4307a76d27c2494db3.html">inc</a></li><li class="navelem"><b>FolderDialog.h</b></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><b>sw</b></li><li class="navelem"><b>inc</b></li><li class="navelem"><b>FolderDialog.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

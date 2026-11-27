@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: sw::Dip类 参考</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classsw_1_1Dip.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classsw_1_1Dip.html','','classsw_1_1Dip-members'); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,54 +88,43 @@ $(document).ready(function(){initNavTree('classsw_1_1Dip.html',''); initResizabl
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
-<a href="#pub-static-attribs">静态 Public 属性</a> &#124;
-<a href="classsw_1_1Dip-members.html">所有成员列表</a>  </div>
   <div class="headertitle"><div class="title">sw::Dip类 参考</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>用于处理设备独立像素（dip）与屏幕像素之间的转换  
- <a href="classsw_1_1Dip.html#details">更多...</a></p>
+ <a href="#details">更多...</a></p>
 
 <p><code>#include &lt;<a class="el" href="Dip_8h_source.html">Dip.h</a>&gt;</code></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 静态 Public 成员函数</h2></td></tr>
 <tr class="memitem:a13a54f9da82df5661ea7432dc6fdfabf" id="r_a13a54f9da82df5661ea7432dc6fdfabf"><td class="memItemLeft" align="right" valign="top"><a id="a13a54f9da82df5661ea7432dc6fdfabf" name="a13a54f9da82df5661ea7432dc6fdfabf"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Update</b> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">dpiX</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">dpiY</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>Update</b> (int dpiX, int dpiY) noexcept</td></tr>
 <tr class="memdesc:a13a54f9da82df5661ea7432dc6fdfabf"><td class="mdescLeft">&#160;</td><td class="mdescRight">dpi改变时调用该函数更新缩放比例 <br /></td></tr>
-<tr class="separator:a13a54f9da82df5661ea7432dc6fdfabf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a519b28b16e86f6844dad985a3abe470c" id="r_a519b28b16e86f6844dad985a3abe470c"><td class="memItemLeft" align="right" valign="top"><a id="a519b28b16e86f6844dad985a3abe470c" name="a519b28b16e86f6844dad985a3abe470c"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">double</a>&#160;</td><td class="memItemRight" valign="bottom"><b>PxToDipX</b> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">px</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+static double&#160;</td><td class="memItemRight" valign="bottom"><b>PxToDipX</b> (int px) noexcept</td></tr>
 <tr class="memdesc:a519b28b16e86f6844dad985a3abe470c"><td class="mdescLeft">&#160;</td><td class="mdescRight">像素转dip（水平方向） <br /></td></tr>
-<tr class="separator:a519b28b16e86f6844dad985a3abe470c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5cbad8c5a748a0cc6808b8bced5cd19c" id="r_a5cbad8c5a748a0cc6808b8bced5cd19c"><td class="memItemLeft" align="right" valign="top"><a id="a5cbad8c5a748a0cc6808b8bced5cd19c" name="a5cbad8c5a748a0cc6808b8bced5cd19c"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">double</a>&#160;</td><td class="memItemRight" valign="bottom"><b>PxToDipY</b> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">px</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+static double&#160;</td><td class="memItemRight" valign="bottom"><b>PxToDipY</b> (int px) noexcept</td></tr>
 <tr class="memdesc:a5cbad8c5a748a0cc6808b8bced5cd19c"><td class="mdescLeft">&#160;</td><td class="mdescRight">像素转dip（垂直方向） <br /></td></tr>
-<tr class="separator:a5cbad8c5a748a0cc6808b8bced5cd19c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a23f9872bb5e2ed7cbcc89a2c97a95f36" id="r_a23f9872bb5e2ed7cbcc89a2c97a95f36"><td class="memItemLeft" align="right" valign="top"><a id="a23f9872bb5e2ed7cbcc89a2c97a95f36" name="a23f9872bb5e2ed7cbcc89a2c97a95f36"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><b>DipToPxX</b> (<a class="el" href="classsw_1_1IValueConverter.html">double</a> <a class="el" href="classsw_1_1IValueConverter.html">dip</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+static int&#160;</td><td class="memItemRight" valign="bottom"><b>DipToPxX</b> (double dip) noexcept</td></tr>
 <tr class="memdesc:a23f9872bb5e2ed7cbcc89a2c97a95f36"><td class="mdescLeft">&#160;</td><td class="mdescRight">dip转像素（水平方向） <br /></td></tr>
-<tr class="separator:a23f9872bb5e2ed7cbcc89a2c97a95f36"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a014f376b3114d8b015f57789ec747b40" id="r_a014f376b3114d8b015f57789ec747b40"><td class="memItemLeft" align="right" valign="top"><a id="a014f376b3114d8b015f57789ec747b40" name="a014f376b3114d8b015f57789ec747b40"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><b>DipToPxY</b> (<a class="el" href="classsw_1_1IValueConverter.html">double</a> <a class="el" href="classsw_1_1IValueConverter.html">dip</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+static int&#160;</td><td class="memItemRight" valign="bottom"><b>DipToPxY</b> (double dip) noexcept</td></tr>
 <tr class="memdesc:a014f376b3114d8b015f57789ec747b40"><td class="mdescLeft">&#160;</td><td class="mdescRight">dip转像素（垂直方向） <br /></td></tr>
-<tr class="separator:a014f376b3114d8b015f57789ec747b40"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 静态 Public 属性</h2></td></tr>
 <tr class="memitem:a6222ad22b358fd8418cb0dbe9a7f6437" id="r_a6222ad22b358fd8418cb0dbe9a7f6437"><td class="memItemLeft" align="right" valign="top"><a id="a6222ad22b358fd8418cb0dbe9a7f6437" name="a6222ad22b358fd8418cb0dbe9a7f6437"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ReadOnlyProperty.html">ReadOnlyProperty</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">double</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ScaleX</b></td></tr>
+static const <a class="el" href="classsw_1_1ReadOnlyProperty.html">ReadOnlyProperty</a>&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ScaleX</b></td></tr>
 <tr class="memdesc:a6222ad22b358fd8418cb0dbe9a7f6437"><td class="mdescLeft">&#160;</td><td class="mdescRight">水平缩放比例 <br /></td></tr>
-<tr class="separator:a6222ad22b358fd8418cb0dbe9a7f6437"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a82e30c32d6521756a933aa63040f136d" id="r_a82e30c32d6521756a933aa63040f136d"><td class="memItemLeft" align="right" valign="top"><a id="a82e30c32d6521756a933aa63040f136d" name="a82e30c32d6521756a933aa63040f136d"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ReadOnlyProperty.html">ReadOnlyProperty</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">double</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ScaleY</b></td></tr>
+static const <a class="el" href="classsw_1_1ReadOnlyProperty.html">ReadOnlyProperty</a>&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ScaleY</b></td></tr>
 <tr class="memdesc:a82e30c32d6521756a933aa63040f136d"><td class="mdescLeft">&#160;</td><td class="mdescRight">垂直缩放比例 <br /></td></tr>
-<tr class="separator:a82e30c32d6521756a933aa63040f136d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
 <div class="textblock"><p>用于处理设备独立像素（dip）与屏幕像素之间的转换 </p>
 <dl class="section note"><dt>注解</dt><dd>该类的所有成员均为线程局部的，即缩放比例在每个线程中独立 </dd></dl>
 </div><hr/>该类的文档由以下文件生成:<ul>
@@ -144,11 +132,19 @@ $(document).ready(function(){initNavTree('classsw_1_1Dip.html',''); initResizabl
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="namespacesw.html">sw</a></li><li class="navelem"><a class="el" href="classsw_1_1Dip.html">Dip</a></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="namespacesw.html">sw</a></li><li class="navelem"><a href="classsw_1_1Dip.html">Dip</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

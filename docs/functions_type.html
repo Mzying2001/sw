@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: 类成员 - 类型定义</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('functions_type.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('functions_type.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,22 +88,23 @@ $(document).ready(function(){initNavTree('functions_type.html',''); initResizabl
 </div>
 
 <div class="contents">
-<div class="textblock">&#160;</div><ul>
+<div class="textblock">这里是所有文档化的类型定义, 及指向类中所有成员文档的链接: </div><ul>
 <li>TCallable&#160;:&#160;<a class="el" href="classsw_1_1CallableList.html#a2a852c7aa6b4637bbad845d97c746ad4">sw::CallableList&lt; T &gt;</a></li>
 <li>TDelegate&#160;:&#160;<a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">sw::Event&lt; Delegate&lt; TRet(Args...)&gt; &gt;</a></li>
 <li>TEvent&#160;:&#160;<a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a12f2eafa42ecc50b28bdfb4b636ca1e0">sw::Event&lt; Delegate&lt; TRet(Args...)&gt; &gt;</a></li>
 <li>TFuncPtr&#160;:&#160;<a class="el" href="classsw_1_1PropertyBase.html#ada19cf5eb84202ba114b07ccc5a55834">sw::PropertyBase&lt; T, TDerived &gt;</a></li>
-<li>TSharedList&#160;:&#160;<a class="el" href="classsw_1_1CallableList.html#ac2086292e43d1a870527ddb86022e4bc">sw::CallableList&lt; T &gt;</a></li>
+<li>TSharedList&#160;:&#160;<a class="el" href="classsw_1_1CallableList.html#ac83c29c7021a79ad217c8bf2b4faae57">sw::CallableList&lt; T &gt;</a></li>
 <li>TSinglePtr&#160;:&#160;<a class="el" href="classsw_1_1CallableList.html#a65046366d6567d3dcb6446db1be4f580">sw::CallableList&lt; T &gt;</a></li>
 <li>TSourceParam&#160;:&#160;<a class="el" href="classsw_1_1IValueConverter.html#aa2fe53576b7d1d6819afd10f81180808">sw::IValueConverter&lt; TSource, TTarget &gt;</a></li>
 <li>TTargetParam&#160;:&#160;<a class="el" href="classsw_1_1IValueConverter.html#a07650b4a5439ff6c54247a2ad57184e6">sw::IValueConverter&lt; TSource, TTarget &gt;</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

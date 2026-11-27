@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: sw::IValueConverter&lt; TSource, TTarget &gt; 模板类 参考</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classsw_1_1IValueConverter.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classsw_1_1IValueConverter.html','','classsw_1_1IValueConverter-members'); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,55 +88,46 @@ $(document).ready(function(){initNavTree('classsw_1_1IValueConverter.html',''); 
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#pub-types">Public 类型</a> &#124;
-<a href="#pub-methods">Public 成员函数</a> &#124;
-<a href="classsw_1_1IValueConverter-members.html">所有成员列表</a>  </div>
-  <div class="headertitle"><div class="title">sw::IValueConverter&lt; TSource, TTarget &gt; 模板类 参考<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
+  <div class="headertitle"><div class="title">sw::IValueConverter&lt; TSource, TTarget &gt; 模板类 参考<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>值转换器接口  
- <a href="classsw_1_1IValueConverter.html#details">更多...</a></p>
+ <a href="#details">更多...</a></p>
 
 <p><code>#include &lt;<a class="el" href="IValueConverter_8h_source.html">IValueConverter.h</a>&gt;</code></p>
 <div class="dynheader">
 类 sw::IValueConverter&lt; TSource, TTarget &gt; 继承关系图:</div>
 <div class="dyncontent">
  <div class="center">
-  <img src="classsw_1_1IValueConverter.png" usemap="#sw::IValueConverter_3C_20TSource_2C_20TTarget_20_3E_map" alt=""/>
-  <map id="sw::IValueConverter_3C_20TSource_2C_20TTarget_20_3E_map" name="sw::IValueConverter_3C_20TSource_2C_20TTarget_20_3E_map">
+  <img src="classsw_1_1IValueConverter.png" usemap="#sw_3A_3AIValueConverter_3C_20TSource_2C_20TTarget_20_3E_map" alt=""/>
+  <map id="sw_3A_3AIValueConverter_3C_20TSource_2C_20TTarget_20_3E_map" name="sw_3A_3AIValueConverter_3C_20TSource_2C_20TTarget_20_3E_map">
 <area href="classsw_1_1EnumToNumericConverter_3_01TSource_00_01TTarget_00_01typename_01std_1_1enable__if_3_0335d346f0b0522082eff2b4274ccd3a1.html" title="枚举类型与数值类型转换器" alt="sw::EnumToNumericConverter&lt; TSource, TTarget, typename std::enable_if&lt; std::is_enum&lt; TSource &gt;::value &amp;&amp;std::is_arithmetic&lt; TTarget &gt;::value &gt;::type &gt;" shape="rect" coords="0,56,898,80"/>
 <area href="classsw_1_1NumericConverter_3_01TSource_00_01TTarget_00_01typename_01std_1_1enable__if_3_01std_1dc589d54200c669af731c3f8f8f2c491.html" title="数值类型转换器，将源数值类型转换为目标数值类型" alt="sw::NumericConverter&lt; TSource, TTarget, typename std::enable_if&lt; std::is_arithmetic&lt; TSource &gt;::value &amp;&amp;std::is_arithmetic&lt; TTarget &gt;::value &gt;::type &gt;" shape="rect" coords="908,56,1806,80"/>
 <area href="classsw_1_1NumericToEnumConverter_3_01TSource_00_01TTarget_00_01typename_01std_1_1enable__if_3_0bf5e32abf57279b0531b984dfdd92fcc.html" title="数值类型与枚举类型转换器" alt="sw::NumericToEnumConverter&lt; TSource, TTarget, typename std::enable_if&lt; std::is_arithmetic&lt; TSource &gt;::value &amp;&amp;std::is_enum&lt; TTarget &gt;::value &gt;::type &gt;" shape="rect" coords="1816,56,2714,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public 类型</h2></td></tr>
 <tr class="memitem:aa2fe53576b7d1d6819afd10f81180808" id="r_aa2fe53576b7d1d6819afd10f81180808"><td class="memItemLeft" align="right" valign="top"><a id="aa2fe53576b7d1d6819afd10f81180808" name="aa2fe53576b7d1d6819afd10f81180808"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">using</a>&#160;</td><td class="memItemRight" valign="bottom"><b>TSourceParam</b> = <a class="el" href="namespacesw.html#a03ccfc0b9f5cb19f90310921d6cac0c8">_OptimalParamType</a>&lt; TSource &gt;</td></tr>
+using&#160;</td><td class="memItemRight" valign="bottom"><b>TSourceParam</b> = <a class="el" href="namespacesw.html#a67ab2b470ab9a988c203ec3e6e3b2282">_OptimalParamType</a>&lt;TSource&gt;</td></tr>
 <tr class="memdesc:aa2fe53576b7d1d6819afd10f81180808"><td class="mdescLeft">&#160;</td><td class="mdescRight">源数据传参类型 <br /></td></tr>
-<tr class="separator:aa2fe53576b7d1d6819afd10f81180808"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a07650b4a5439ff6c54247a2ad57184e6" id="r_a07650b4a5439ff6c54247a2ad57184e6"><td class="memItemLeft" align="right" valign="top"><a id="a07650b4a5439ff6c54247a2ad57184e6" name="a07650b4a5439ff6c54247a2ad57184e6"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">using</a>&#160;</td><td class="memItemRight" valign="bottom"><b>TTargetParam</b> = <a class="el" href="namespacesw.html#a03ccfc0b9f5cb19f90310921d6cac0c8">_OptimalParamType</a>&lt; TTarget &gt;</td></tr>
+using&#160;</td><td class="memItemRight" valign="bottom"><b>TTargetParam</b> = <a class="el" href="namespacesw.html#a67ab2b470ab9a988c203ec3e6e3b2282">_OptimalParamType</a>&lt;TTarget&gt;</td></tr>
 <tr class="memdesc:a07650b4a5439ff6c54247a2ad57184e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">目标数据传参类型 <br /></td></tr>
-<tr class="separator:a07650b4a5439ff6c54247a2ad57184e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public 成员函数</h2></td></tr>
 <tr class="memitem:a367d7f7f5ce62a15ee90662bd3fe9566" id="r_a367d7f7f5ce62a15ee90662bd3fe9566"><td class="memItemLeft" align="right" valign="top"><a id="a367d7f7f5ce62a15ee90662bd3fe9566" name="a367d7f7f5ce62a15ee90662bd3fe9566"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">virtual</a>&#160;</td><td class="memItemRight" valign="bottom"><b>~IValueConverter</b> ()=<a class="el" href="classsw_1_1IValueConverter.html">default</a></td></tr>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~IValueConverter</b> ()=default</td></tr>
 <tr class="memdesc:a367d7f7f5ce62a15ee90662bd3fe9566"><td class="mdescLeft">&#160;</td><td class="mdescRight">默认析构函数 <br /></td></tr>
-<tr class="separator:a367d7f7f5ce62a15ee90662bd3fe9566"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adc159edc6052dce391d304303009ab95" id="r_adc159edc6052dce391d304303009ab95"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">virtual</a> TTarget&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1IValueConverter.html#adc159edc6052dce391d304303009ab95">Convert</a> (<a class="el" href="classsw_1_1IValueConverter.html#aa2fe53576b7d1d6819afd10f81180808">TSourceParam</a> source)=0</td></tr>
+<tr class="memitem:adc159edc6052dce391d304303009ab95" id="r_adc159edc6052dce391d304303009ab95"><td class="memItemLeft" align="right" valign="top">virtual TTarget&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc159edc6052dce391d304303009ab95">Convert</a> (<a class="el" href="#aa2fe53576b7d1d6819afd10f81180808">TSourceParam</a> source)=0</td></tr>
 <tr class="memdesc:adc159edc6052dce391d304303009ab95"><td class="mdescLeft">&#160;</td><td class="mdescRight">将源类型转换为目标类型  <br /></td></tr>
-<tr class="separator:adc159edc6052dce391d304303009ab95"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af6ec5ec3fc5c283850d59b886f77618e" id="r_af6ec5ec3fc5c283850d59b886f77618e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">virtual</a> TSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1IValueConverter.html#af6ec5ec3fc5c283850d59b886f77618e">ConvertBack</a> (<a class="el" href="classsw_1_1IValueConverter.html#a07650b4a5439ff6c54247a2ad57184e6">TTargetParam</a> <a class="el" href="classsw_1_1IValueConverter.html">target</a>)=0</td></tr>
+<tr class="memitem:af6ec5ec3fc5c283850d59b886f77618e" id="r_af6ec5ec3fc5c283850d59b886f77618e"><td class="memItemLeft" align="right" valign="top">virtual TSource&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6ec5ec3fc5c283850d59b886f77618e">ConvertBack</a> (<a class="el" href="#a07650b4a5439ff6c54247a2ad57184e6">TTargetParam</a> target)=0</td></tr>
 <tr class="memdesc:af6ec5ec3fc5c283850d59b886f77618e"><td class="mdescLeft">&#160;</td><td class="mdescRight">将目标类型转换为源类型  <br /></td></tr>
-<tr class="separator:af6ec5ec3fc5c283850d59b886f77618e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename TSource, typename TTarget&gt;<br />
 class sw::IValueConverter&lt; TSource, TTarget &gt;</div><p>值转换器接口 </p>
 <dl class="tparams"><dt>模板参数</dt><dd>
@@ -147,29 +137,28 @@ class sw::IValueConverter&lt; TSource, TTarget &gt;</div><p>值转换器接口 <
   </table>
   </dd>
 </dl>
-</div><h2 class="groupheader">成员函数说明</h2>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
 <a id="adc159edc6052dce391d304303009ab95" name="adc159edc6052dce391d304303009ab95"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adc159edc6052dce391d304303009ab95">&#9670;&#160;</a></span>Convert()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TSource , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TTarget &gt; </div>
+template&lt;typename TSource, typename TTarget&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">virtual</a> TTarget <a class="el" href="classsw_1_1IValueConverter.html">sw::IValueConverter</a>&lt; TSource, TTarget &gt;::Convert </td>
+          <td class="memname">virtual TTarget <a class="el" href="classsw_1_1IValueConverter.html">sw::IValueConverter</a>&lt; TSource, TTarget &gt;::Convert </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html#aa2fe53576b7d1d6819afd10f81180808">TSourceParam</a>&#160;</td>
-          <td class="paramname"><em>source</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="#aa2fe53576b7d1d6819afd10f81180808">TSourceParam</a></td>          <td class="paramname"><span class="paramname"><em>source</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -191,22 +180,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TS
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TSource , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TTarget &gt; </div>
+template&lt;typename TSource, typename TTarget&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">virtual</a> TSource <a class="el" href="classsw_1_1IValueConverter.html">sw::IValueConverter</a>&lt; TSource, TTarget &gt;::ConvertBack </td>
+          <td class="memname">virtual TSource <a class="el" href="classsw_1_1IValueConverter.html">sw::IValueConverter</a>&lt; TSource, TTarget &gt;::ConvertBack </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html#a07650b4a5439ff6c54247a2ad57184e6">TTargetParam</a>&#160;</td>
-          <td class="paramname"><em>target</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="#a07650b4a5439ff6c54247a2ad57184e6">TTargetParam</a></td>          <td class="paramname"><span class="paramname"><em>target</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -227,11 +215,19 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TS
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="namespacesw.html">sw</a></li><li class="navelem"><a class="el" href="classsw_1_1IValueConverter.html">IValueConverter</a></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="namespacesw.html">sw</a></li><li class="navelem"><a href="classsw_1_1IValueConverter.html">IValueConverter</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

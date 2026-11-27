@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: SpinBox.h 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,28 +34,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function() { init_codefold(0); });
-/* @license-end */
-</script>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -67,10 +62,9 @@ $(document).ready(function() { init_codefold(0); });
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('SpinBox_8h_source.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('SpinBox_8h_source.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -105,91 +99,93 @@ $(document).ready(function(){initNavTree('SpinBox_8h_source.html',''); initResiz
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacesw.html">sw</a></div>
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>{</div>
 <div class="foldopen" id="foldopen00011" data-start="{" data-end="};">
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html">   11</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classsw_1_1SpinBox.html">SpinBox</a> : <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1TextBoxBase.html">TextBoxBase</a></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html">   11</a></span>    <span class="keyword">class </span><a class="code hl_function" href="classsw_1_1SpinBox.html#ac133f7489334355323897421ff866d16">SpinBox</a> : <span class="keyword">public</span> <a class="code hl_function" href="classsw_1_1TextBoxBase.html#a67d628d8d0d746292ef4350ad1a5a84a">TextBoxBase</a></div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    {</div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keyword">private</span>:</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        <a class="code hl_class" href="classsw_1_1IValueConverter.html">HWND</a> _hUpDown = <a class="code hl_class" href="classsw_1_1IValueConverter.html">NULL</a>;</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        HWND _hUpDown = NULL;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        <span class="keywordtype">int</span> _upDownWidth = 0;</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        <a class="code hl_class" href="classsw_1_1IValueConverter.html">ObservableCollection&lt;UDACCEL&gt;</a> _accels;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        <a class="code hl_class" href="classsw_1_1ObservableCollection.html">ObservableCollection&lt;UDACCEL&gt;</a> _accels;</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a5395c352984620cac53a33b3bf76e9cb">   33</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;int&gt;</a> <a class="code hl_variable" href="classsw_1_1SpinBox.html#a5395c352984620cac53a33b3bf76e9cb">Minimum</a>;</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a5f528d62bb54c9ee9fa7ab5bf18fc19d">   38</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;int&gt;</a> <a class="code hl_variable" href="classsw_1_1SpinBox.html#a5f528d62bb54c9ee9fa7ab5bf18fc19d">Maximum</a>;</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a7ecf6ef6e586189d6f0d58007d50c7cf">   43</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;int&gt;</a> <a class="code hl_variable" href="classsw_1_1SpinBox.html#a7ecf6ef6e586189d6f0d58007d50c7cf">Value</a>;</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a74b9d634e0a747f6fcd3508922806d21">   48</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;bool&gt;</a> <a class="code hl_variable" href="classsw_1_1SpinBox.html#a74b9d634e0a747f6fcd3508922806d21">Hexadecimal</a>;</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a8e8ca4573e2ffd67bb28e9fb60f249b4">   53</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;uint32_t&gt;</a> <a class="code hl_variable" href="classsw_1_1SpinBox.html#a8e8ca4573e2ffd67bb28e9fb60f249b4">Increment</a>;</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a9f6ecede5d5f5cdefef7d2df08662b7f">   58</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">ReadOnlyProperty&lt;ObservableCollection&lt;UDACCEL&gt;</a> *&gt; <a class="code hl_variable" href="classsw_1_1SpinBox.html#a9f6ecede5d5f5cdefef7d2df08662b7f">Accelerations</a>;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a5395c352984620cac53a33b3bf76e9cb">   33</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;int&gt;</a> <a class="code hl_variable" href="classsw_1_1SpinBox.html#a5395c352984620cac53a33b3bf76e9cb">Minimum</a>;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a5f528d62bb54c9ee9fa7ab5bf18fc19d">   38</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;int&gt;</a> <a class="code hl_variable" href="classsw_1_1SpinBox.html#a5f528d62bb54c9ee9fa7ab5bf18fc19d">Maximum</a>;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a7ecf6ef6e586189d6f0d58007d50c7cf">   43</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;int&gt;</a> <a class="code hl_variable" href="classsw_1_1SpinBox.html#a7ecf6ef6e586189d6f0d58007d50c7cf">Value</a>;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a74b9d634e0a747f6fcd3508922806d21">   48</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;bool&gt;</a> <a class="code hl_variable" href="classsw_1_1SpinBox.html#a74b9d634e0a747f6fcd3508922806d21">Hexadecimal</a>;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a8e8ca4573e2ffd67bb28e9fb60f249b4">   53</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;uint32_t&gt;</a> <a class="code hl_variable" href="classsw_1_1SpinBox.html#a8e8ca4573e2ffd67bb28e9fb60f249b4">Increment</a>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a9f6ecede5d5f5cdefef7d2df08662b7f">   58</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1ReadOnlyProperty.html">ReadOnlyProperty&lt;ObservableCollection&lt;UDACCEL&gt;</a> *&gt; <a class="code hl_variable" href="classsw_1_1SpinBox.html#a9f6ecede5d5f5cdefef7d2df08662b7f">Accelerations</a>;</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keyword">public</span>:</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#ac133f7489334355323897421ff866d16">   64</a></span>        <a class="code hl_function" href="classsw_1_1SpinBox.html#ac133f7489334355323897421ff866d16">SpinBox</a>();</div>
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keyword">protected</span>:</div>
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a6229b9da9f5352e7d4047ed714ed97e4">   70</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1SpinBox.html#a6229b9da9f5352e7d4047ed714ed97e4">OnTextChanged</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a5cf9b7a0f611b756f63575055ff1af34">   76</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1SpinBox.html#a5cf9b7a0f611b756f63575055ff1af34">OnHandleChanged</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">HWND</a> hwnd) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a5cf9b7a0f611b756f63575055ff1af34">   76</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1SpinBox.html#a5cf9b7a0f611b756f63575055ff1af34">OnHandleChanged</a>(HWND hwnd) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span></div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a128141d21929f17c1a605314ce28838d">   83</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1SpinBox.html#a128141d21929f17c1a605314ce28838d">OnMove</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structsw_1_1Point.html">Point</a> &amp;newClientPosition) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span></div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#a9915a229f331976be17720c9b3f8260e">   90</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1SpinBox.html#a9915a229f331976be17720c9b3f8260e">OnSize</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structsw_1_1Size.html">Size</a> &amp;newClientSize) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#ae07d95b786278ee289eb9fdf9ba3aa99">   97</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1SpinBox.html#ae07d95b786278ee289eb9fdf9ba3aa99">OnKillFocus</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">HWND</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">hNextFocus</a>) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="classsw_1_1SpinBox.html#ae07d95b786278ee289eb9fdf9ba3aa99">   97</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1SpinBox.html#ae07d95b786278ee289eb9fdf9ba3aa99">OnKillFocus</a>(HWND hNextFocus) <span class="keyword">override</span>;</div>
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <span class="keyword">private</span>:</div>
 <div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        <span class="keywordtype">void</span> _InitSpinBox();</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span></div>
 <div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>        <span class="keywordtype">void</span> _InitUpDownControl();</div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span> </div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span></div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>        <span class="keywordtype">int</span> _GetPos32();</div>
-<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span></div>
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>        <span class="keywordtype">void</span> _SetPos32(<span class="keywordtype">int</span> pos);</div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span> </div>
-<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>        <span class="keywordtype">void</span> _GetRange32(<span class="keywordtype">int</span> *<a class="code hl_class" href="classsw_1_1IValueConverter.html">min</a>, <span class="keywordtype">int</span> *<a class="code hl_class" href="classsw_1_1IValueConverter.html">max</a>);</div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>        <span class="keywordtype">void</span> _SetRange32(<span class="keywordtype">int</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">min</a>, <span class="keywordtype">int</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">max</a>);</div>
-<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span> </div>
-<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>        <span class="keywordtype">void</span> _SetAccel(<span class="keywordtype">size_t</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">count</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">UDACCEL</a> *<a class="code hl_class" href="classsw_1_1IValueConverter.html">pAccels</a>);</div>
-<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span> </div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span></div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>        <span class="keywordtype">void</span> _GetRange32(<span class="keywordtype">int</span> *min, <span class="keywordtype">int</span> *max);</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span></div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>        <span class="keywordtype">void</span> _SetRange32(<span class="keywordtype">int</span> min, <span class="keywordtype">int</span> max);</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>        <span class="keywordtype">void</span> _SetAccel(<span class="keywordtype">size_t</span> count, UDACCEL *pAccels);</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span></div>
 <div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>        <span class="keywordtype">void</span> _UpdateUpDownPos();</div>
-<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span> </div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span></div>
 <div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>        <span class="keywordtype">void</span> _AccelerationCollectionChangedHandler(</div>
-<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>            <a class="code hl_class" href="classsw_1_1INotifyCollectionChanged.html">INotifyCollectionChanged</a> &amp;<a class="code hl_class" href="classsw_1_1IValueConverter.html">sender</a>, <a class="code hl_class" href="classsw_1_1NotifyCollectionChangedEventArgs.html">NotifyCollectionChangedEventArgs</a> &amp;<a class="code hl_class" href="classsw_1_1IValueConverter.html">args</a>);</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>            <a class="code hl_class" href="classsw_1_1INotifyCollectionChanged.html">INotifyCollectionChanged</a> &amp;sender, <a class="code hl_class" href="classsw_1_1NotifyCollectionChangedEventArgs.html">NotifyCollectionChangedEventArgs</a> &amp;args);</div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>    };</div>
 </div>
 <div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>};</div>
-<div class="ttc" id="aclasssw_1_1INotifyCollectionChanged_html"><div class="ttname"><a href="classsw_1_1INotifyCollectionChanged.html">sw::INotifyCollectionChanged</a></div><div class="ttdoc">支持集合变更通知的接口</div><div class="ttdef"><b>Definition</b> INotifyCollectionChanged.h:61</div></div>
-<div class="ttc" id="aclasssw_1_1IValueConverter_html"><div class="ttname"><a href="classsw_1_1IValueConverter.html">sw::IValueConverter</a></div><div class="ttdoc">值转换器接口</div><div class="ttdef"><b>Definition</b> IValueConverter.h:14</div></div>
-<div class="ttc" id="aclasssw_1_1NotifyCollectionChangedEventArgs_html"><div class="ttname"><a href="classsw_1_1NotifyCollectionChangedEventArgs.html">sw::NotifyCollectionChangedEventArgs</a></div><div class="ttdoc">集合变更事件参数类型</div><div class="ttdef"><b>Definition</b> INotifyCollectionChanged.h:33</div></div>
-<div class="ttc" id="aclasssw_1_1SpinBox_html"><div class="ttname"><a href="classsw_1_1SpinBox.html">sw::SpinBox</a></div><div class="ttdoc">数值调节框</div><div class="ttdef"><b>Definition</b> SpinBox.h:12</div></div>
+<div class="ttc" id="aclasssw_1_1INotifyCollectionChanged_html"><div class="ttname"><a href="classsw_1_1INotifyCollectionChanged.html">sw::INotifyCollectionChanged</a></div><div class="ttdoc">支持集合变更通知的接口</div><div class="ttdef"><b>定义</b> INotifyCollectionChanged.h:61</div></div>
+<div class="ttc" id="aclasssw_1_1NotifyCollectionChangedEventArgs_html"><div class="ttname"><a href="classsw_1_1NotifyCollectionChangedEventArgs.html">sw::NotifyCollectionChangedEventArgs</a></div><div class="ttdoc">集合变更事件参数类型</div><div class="ttdef"><b>定义</b> INotifyCollectionChanged.h:33</div></div>
+<div class="ttc" id="aclasssw_1_1ObservableCollection_html"><div class="ttname"><a href="classsw_1_1ObservableCollection.html">sw::ObservableCollection</a></div><div class="ttdoc">支持集合变更通知的泛型集合类</div><div class="ttdef"><b>定义</b> ObservableCollection.h:20</div></div>
+<div class="ttc" id="aclasssw_1_1Property_html"><div class="ttname"><a href="classsw_1_1Property.html">sw::Property</a></div><div class="ttdoc">属性</div><div class="ttdef"><b>定义</b> Property.h:1751</div></div>
+<div class="ttc" id="aclasssw_1_1ReadOnlyProperty_html"><div class="ttname"><a href="classsw_1_1ReadOnlyProperty.html">sw::ReadOnlyProperty</a></div><div class="ttdoc">只读属性</div><div class="ttdef"><b>定义</b> Property.h:1837</div></div>
 <div class="ttc" id="aclasssw_1_1SpinBox_html_a128141d21929f17c1a605314ce28838d"><div class="ttname"><a href="classsw_1_1SpinBox.html#a128141d21929f17c1a605314ce28838d">sw::SpinBox::OnMove</a></div><div class="ttdeci">virtual bool OnMove(const Point &amp;newClientPosition) override</div><div class="ttdoc">接收到WM_MOVE时调用该函数</div></div>
-<div class="ttc" id="aclasssw_1_1SpinBox_html_a5395c352984620cac53a33b3bf76e9cb"><div class="ttname"><a href="classsw_1_1SpinBox.html#a5395c352984620cac53a33b3bf76e9cb">sw::SpinBox::Minimum</a></div><div class="ttdeci">const Property&lt; int &gt; Minimum</div><div class="ttdoc">最小值，默认为0</div><div class="ttdef"><b>Definition</b> SpinBox.h:33</div></div>
+<div class="ttc" id="aclasssw_1_1SpinBox_html_a5395c352984620cac53a33b3bf76e9cb"><div class="ttname"><a href="classsw_1_1SpinBox.html#a5395c352984620cac53a33b3bf76e9cb">sw::SpinBox::Minimum</a></div><div class="ttdeci">const Property&lt; int &gt; Minimum</div><div class="ttdoc">最小值，默认为0</div><div class="ttdef"><b>定义</b> SpinBox.h:33</div></div>
 <div class="ttc" id="aclasssw_1_1SpinBox_html_a5cf9b7a0f611b756f63575055ff1af34"><div class="ttname"><a href="classsw_1_1SpinBox.html#a5cf9b7a0f611b756f63575055ff1af34">sw::SpinBox::OnHandleChanged</a></div><div class="ttdeci">virtual void OnHandleChanged(HWND hwnd) override</div><div class="ttdoc">控件句柄发生改变时调用该函数</div></div>
-<div class="ttc" id="aclasssw_1_1SpinBox_html_a5f528d62bb54c9ee9fa7ab5bf18fc19d"><div class="ttname"><a href="classsw_1_1SpinBox.html#a5f528d62bb54c9ee9fa7ab5bf18fc19d">sw::SpinBox::Maximum</a></div><div class="ttdeci">const Property&lt; int &gt; Maximum</div><div class="ttdoc">最大值，默认为100</div><div class="ttdef"><b>Definition</b> SpinBox.h:38</div></div>
+<div class="ttc" id="aclasssw_1_1SpinBox_html_a5f528d62bb54c9ee9fa7ab5bf18fc19d"><div class="ttname"><a href="classsw_1_1SpinBox.html#a5f528d62bb54c9ee9fa7ab5bf18fc19d">sw::SpinBox::Maximum</a></div><div class="ttdeci">const Property&lt; int &gt; Maximum</div><div class="ttdoc">最大值，默认为100</div><div class="ttdef"><b>定义</b> SpinBox.h:38</div></div>
 <div class="ttc" id="aclasssw_1_1SpinBox_html_a6229b9da9f5352e7d4047ed714ed97e4"><div class="ttname"><a href="classsw_1_1SpinBox.html#a6229b9da9f5352e7d4047ed714ed97e4">sw::SpinBox::OnTextChanged</a></div><div class="ttdeci">virtual void OnTextChanged() override</div><div class="ttdoc">Text属性更改时调用此函数</div></div>
-<div class="ttc" id="aclasssw_1_1SpinBox_html_a74b9d634e0a747f6fcd3508922806d21"><div class="ttname"><a href="classsw_1_1SpinBox.html#a74b9d634e0a747f6fcd3508922806d21">sw::SpinBox::Hexadecimal</a></div><div class="ttdeci">const Property&lt; bool &gt; Hexadecimal</div><div class="ttdoc">是否显示为十六进制，默认为false</div><div class="ttdef"><b>Definition</b> SpinBox.h:48</div></div>
-<div class="ttc" id="aclasssw_1_1SpinBox_html_a7ecf6ef6e586189d6f0d58007d50c7cf"><div class="ttname"><a href="classsw_1_1SpinBox.html#a7ecf6ef6e586189d6f0d58007d50c7cf">sw::SpinBox::Value</a></div><div class="ttdeci">const Property&lt; int &gt; Value</div><div class="ttdoc">当前值，默认为0</div><div class="ttdef"><b>Definition</b> SpinBox.h:43</div></div>
-<div class="ttc" id="aclasssw_1_1SpinBox_html_a8e8ca4573e2ffd67bb28e9fb60f249b4"><div class="ttname"><a href="classsw_1_1SpinBox.html#a8e8ca4573e2ffd67bb28e9fb60f249b4">sw::SpinBox::Increment</a></div><div class="ttdeci">const Property&lt; uint32_t &gt; Increment</div><div class="ttdoc">每次点击UpDown控件时增量，默认为1</div><div class="ttdef"><b>Definition</b> SpinBox.h:53</div></div>
+<div class="ttc" id="aclasssw_1_1SpinBox_html_a74b9d634e0a747f6fcd3508922806d21"><div class="ttname"><a href="classsw_1_1SpinBox.html#a74b9d634e0a747f6fcd3508922806d21">sw::SpinBox::Hexadecimal</a></div><div class="ttdeci">const Property&lt; bool &gt; Hexadecimal</div><div class="ttdoc">是否显示为十六进制，默认为false</div><div class="ttdef"><b>定义</b> SpinBox.h:48</div></div>
+<div class="ttc" id="aclasssw_1_1SpinBox_html_a7ecf6ef6e586189d6f0d58007d50c7cf"><div class="ttname"><a href="classsw_1_1SpinBox.html#a7ecf6ef6e586189d6f0d58007d50c7cf">sw::SpinBox::Value</a></div><div class="ttdeci">const Property&lt; int &gt; Value</div><div class="ttdoc">当前值，默认为0</div><div class="ttdef"><b>定义</b> SpinBox.h:43</div></div>
+<div class="ttc" id="aclasssw_1_1SpinBox_html_a8e8ca4573e2ffd67bb28e9fb60f249b4"><div class="ttname"><a href="classsw_1_1SpinBox.html#a8e8ca4573e2ffd67bb28e9fb60f249b4">sw::SpinBox::Increment</a></div><div class="ttdeci">const Property&lt; uint32_t &gt; Increment</div><div class="ttdoc">每次点击UpDown控件时增量，默认为1</div><div class="ttdef"><b>定义</b> SpinBox.h:53</div></div>
 <div class="ttc" id="aclasssw_1_1SpinBox_html_a9915a229f331976be17720c9b3f8260e"><div class="ttname"><a href="classsw_1_1SpinBox.html#a9915a229f331976be17720c9b3f8260e">sw::SpinBox::OnSize</a></div><div class="ttdeci">virtual bool OnSize(const Size &amp;newClientSize) override</div><div class="ttdoc">接收到WM_SIZE时调用该函数</div></div>
-<div class="ttc" id="aclasssw_1_1SpinBox_html_a9f6ecede5d5f5cdefef7d2df08662b7f"><div class="ttname"><a href="classsw_1_1SpinBox.html#a9f6ecede5d5f5cdefef7d2df08662b7f">sw::SpinBox::Accelerations</a></div><div class="ttdeci">const ReadOnlyProperty&lt; ObservableCollection&lt; UDACCEL &gt; * &gt; Accelerations</div><div class="ttdoc">加速信息集合，默认为包含一个元素（0秒后增量为1）的集合</div><div class="ttdef"><b>Definition</b> SpinBox.h:58</div></div>
+<div class="ttc" id="aclasssw_1_1SpinBox_html_a9f6ecede5d5f5cdefef7d2df08662b7f"><div class="ttname"><a href="classsw_1_1SpinBox.html#a9f6ecede5d5f5cdefef7d2df08662b7f">sw::SpinBox::Accelerations</a></div><div class="ttdeci">const ReadOnlyProperty&lt; ObservableCollection&lt; UDACCEL &gt; * &gt; Accelerations</div><div class="ttdoc">加速信息集合，默认为包含一个元素（0秒后增量为1）的集合</div><div class="ttdef"><b>定义</b> SpinBox.h:58</div></div>
 <div class="ttc" id="aclasssw_1_1SpinBox_html_ac133f7489334355323897421ff866d16"><div class="ttname"><a href="classsw_1_1SpinBox.html#ac133f7489334355323897421ff866d16">sw::SpinBox::SpinBox</a></div><div class="ttdeci">SpinBox()</div><div class="ttdoc">初始化数值调节框</div></div>
 <div class="ttc" id="aclasssw_1_1SpinBox_html_ae07d95b786278ee289eb9fdf9ba3aa99"><div class="ttname"><a href="classsw_1_1SpinBox.html#ae07d95b786278ee289eb9fdf9ba3aa99">sw::SpinBox::OnKillFocus</a></div><div class="ttdeci">virtual bool OnKillFocus(HWND hNextFocus) override</div><div class="ttdoc">接收到WM_KILLFOCUS时调用该函数</div></div>
-<div class="ttc" id="aclasssw_1_1TextBoxBase_html"><div class="ttname"><a href="classsw_1_1TextBoxBase.html">sw::TextBoxBase</a></div><div class="ttdoc">窗口类名为EDIT的控件类型的基类</div><div class="ttdef"><b>Definition</b> TextBoxBase.h:11</div></div>
-<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>Definition</b> Alignment.h:4</div></div>
-<div class="ttc" id="astructsw_1_1Point_html"><div class="ttname"><a href="structsw_1_1Point.html">sw::Point</a></div><div class="ttdoc">表示相对于左上角的点坐标</div><div class="ttdef"><b>Definition</b> Point.h:15</div></div>
-<div class="ttc" id="astructsw_1_1Size_html"><div class="ttname"><a href="structsw_1_1Size.html">sw::Size</a></div><div class="ttdoc">尺寸</div><div class="ttdef"><b>Definition</b> Size.h:15</div></div>
+<div class="ttc" id="aclasssw_1_1TextBoxBase_html_a67d628d8d0d746292ef4350ad1a5a84a"><div class="ttname"><a href="classsw_1_1TextBoxBase.html#a67d628d8d0d746292ef4350ad1a5a84a">sw::TextBoxBase::TextBoxBase</a></div><div class="ttdeci">TextBoxBase()</div><div class="ttdoc">初始化TextBoxBase</div></div>
+<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>定义</b> Alignment.h:4</div></div>
+<div class="ttc" id="astructsw_1_1Point_html"><div class="ttname"><a href="structsw_1_1Point.html">sw::Point</a></div><div class="ttdoc">表示相对于左上角的点坐标</div><div class="ttdef"><b>定义</b> Point.h:15</div></div>
+<div class="ttc" id="astructsw_1_1Size_html"><div class="ttname"><a href="structsw_1_1Size.html">sw::Size</a></div><div class="ttdoc">尺寸</div><div class="ttdef"><b>定义</b> Size.h:15</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_01fcd3835fb4e7d9331b722d86291b65.html">sw</a></li><li class="navelem"><a class="el" href="dir_ed5f6ece24ffcc4307a76d27c2494db3.html">inc</a></li><li class="navelem"><b>SpinBox.h</b></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><b>sw</b></li><li class="navelem"><b>inc</b></li><li class="navelem"><b>SpinBox.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: sw::MsgBox类 参考</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classsw_1_1MsgBox.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classsw_1_1MsgBox.html','','classsw_1_1MsgBox-members'); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,101 +88,89 @@ $(document).ready(function(){initNavTree('classsw_1_1MsgBox.html',''); initResiz
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Public 成员函数</a> &#124;
-<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
-<a href="classsw_1_1MsgBox-members.html">所有成员列表</a>  </div>
   <div class="headertitle"><div class="title">sw::MsgBox类 参考</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>消息框类  
- <a href="classsw_1_1MsgBox.html#details">更多...</a></p>
+ <a href="#details">更多...</a></p>
 
 <p><code>#include &lt;<a class="el" href="MsgBox_8h_source.html">MsgBox.h</a>&gt;</code></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public 成员函数</h2></td></tr>
 <tr class="memitem:a7d0adfc5dde4a9705c8524531362607b" id="r_a7d0adfc5dde4a9705c8524531362607b"><td class="memItemLeft" align="right" valign="top"><a id="a7d0adfc5dde4a9705c8524531362607b" name="a7d0adfc5dde4a9705c8524531362607b"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>MsgBox</b> ()=<a class="el" href="classsw_1_1IValueConverter.html">delete</a></td></tr>
+&#160;</td><td class="memItemRight" valign="bottom"><b>MsgBox</b> ()=delete</td></tr>
 <tr class="memdesc:a7d0adfc5dde4a9705c8524531362607b"><td class="mdescLeft">&#160;</td><td class="mdescRight">静态类，不允许实例化 <br /></td></tr>
-<tr class="separator:a7d0adfc5dde4a9705c8524531362607b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 静态 Public 成员函数</h2></td></tr>
 <tr class="memitem:adbddcbfdd06d9eb6adcdf5e86d2f6146" id="r_adbddcbfdd06d9eb6adcdf5e86d2f6146"><td class="memItemLeft" align="right" valign="top"><a id="adbddcbfdd06d9eb6adcdf5e86d2f6146" name="adbddcbfdd06d9eb6adcdf5e86d2f6146"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Show</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1WndBase.html">WndBase</a> *<a class="el" href="classsw_1_1IValueConverter.html">owner</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>, <a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877">MsgBoxIcon</a> <a class="el" href="classsw_1_1IValueConverter.html">icon</a>=<a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877a6adf97f83acf6453d4a6a4b1070f3754">MsgBoxIcon::None</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Show</b> (const <a class="el" href="classsw_1_1WndBase.html">WndBase</a> *owner, const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>, <a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877">MsgBoxIcon</a> icon=<a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877a6adf97f83acf6453d4a6a4b1070f3754">MsgBoxIcon::None</a>)</td></tr>
 <tr class="memdesc:adbddcbfdd06d9eb6adcdf5e86d2f6146"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示消息框 <br /></td></tr>
-<tr class="separator:adbddcbfdd06d9eb6adcdf5e86d2f6146"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a772a557eb590e410d85ead613bed58de" id="r_a772a557eb590e410d85ead613bed58de"><td class="memItemLeft" align="right" valign="top"><a id="a772a557eb590e410d85ead613bed58de" name="a772a557eb590e410d85ead613bed58de"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Show</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1WndBase.html">WndBase</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">owner</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>, <a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877">MsgBoxIcon</a> <a class="el" href="classsw_1_1IValueConverter.html">icon</a>=<a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877a6adf97f83acf6453d4a6a4b1070f3754">MsgBoxIcon::None</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Show</b> (const <a class="el" href="classsw_1_1WndBase.html">WndBase</a> &amp;owner, const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>, <a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877">MsgBoxIcon</a> icon=<a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877a6adf97f83acf6453d4a6a4b1070f3754">MsgBoxIcon::None</a>)</td></tr>
 <tr class="memdesc:a772a557eb590e410d85ead613bed58de"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示消息框 <br /></td></tr>
-<tr class="separator:a772a557eb590e410d85ead613bed58de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab27f591a6aa051be79e0c40c666d1592" id="r_ab27f591a6aa051be79e0c40c666d1592"><td class="memItemLeft" align="right" valign="top"><a id="ab27f591a6aa051be79e0c40c666d1592" name="ab27f591a6aa051be79e0c40c666d1592"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Show</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>, <a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877">MsgBoxIcon</a> <a class="el" href="classsw_1_1IValueConverter.html">icon</a>=<a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877a6adf97f83acf6453d4a6a4b1070f3754">MsgBoxIcon::None</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Show</b> (const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>, <a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877">MsgBoxIcon</a> icon=<a class="el" href="namespacesw.html#ad7651a9f348e2963f2ed593701f1b877a6adf97f83acf6453d4a6a4b1070f3754">MsgBoxIcon::None</a>)</td></tr>
 <tr class="memdesc:ab27f591a6aa051be79e0c40c666d1592"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示消息框，将当前活动窗体作为Owner <br /></td></tr>
-<tr class="separator:ab27f591a6aa051be79e0c40c666d1592"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1d4a28ec2e3c55182eb74988b92323a0" id="r_a1d4a28ec2e3c55182eb74988b92323a0"><td class="memItemLeft" align="right" valign="top"><a id="a1d4a28ec2e3c55182eb74988b92323a0" name="a1d4a28ec2e3c55182eb74988b92323a0"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowInfo</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1WndBase.html">WndBase</a> *<a class="el" href="classsw_1_1IValueConverter.html">owner</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowInfo</b> (const <a class="el" href="classsw_1_1WndBase.html">WndBase</a> *owner, const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
 <tr class="memdesc:a1d4a28ec2e3c55182eb74988b92323a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“消息”图标的消息框 <br /></td></tr>
-<tr class="separator:a1d4a28ec2e3c55182eb74988b92323a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a289ba9e536f3f7df504a4d580d05d079" id="r_a289ba9e536f3f7df504a4d580d05d079"><td class="memItemLeft" align="right" valign="top"><a id="a289ba9e536f3f7df504a4d580d05d079" name="a289ba9e536f3f7df504a4d580d05d079"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowInfo</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1WndBase.html">WndBase</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">owner</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowInfo</b> (const <a class="el" href="classsw_1_1WndBase.html">WndBase</a> &amp;owner, const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
 <tr class="memdesc:a289ba9e536f3f7df504a4d580d05d079"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“消息”图标的消息框 <br /></td></tr>
-<tr class="separator:a289ba9e536f3f7df504a4d580d05d079"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a86c0e3d4652a506591e897d348062645" id="r_a86c0e3d4652a506591e897d348062645"><td class="memItemLeft" align="right" valign="top"><a id="a86c0e3d4652a506591e897d348062645" name="a86c0e3d4652a506591e897d348062645"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowInfo</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowInfo</b> (const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
 <tr class="memdesc:a86c0e3d4652a506591e897d348062645"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“消息”图标的消息框，将当前活动窗体作为Owner <br /></td></tr>
-<tr class="separator:a86c0e3d4652a506591e897d348062645"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a89cec2973882b15eb2cd7552e313646b" id="r_a89cec2973882b15eb2cd7552e313646b"><td class="memItemLeft" align="right" valign="top"><a id="a89cec2973882b15eb2cd7552e313646b" name="a89cec2973882b15eb2cd7552e313646b"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowError</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1WndBase.html">WndBase</a> *<a class="el" href="classsw_1_1IValueConverter.html">owner</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowError</b> (const <a class="el" href="classsw_1_1WndBase.html">WndBase</a> *owner, const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
 <tr class="memdesc:a89cec2973882b15eb2cd7552e313646b"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“错误”图标的消息框 <br /></td></tr>
-<tr class="separator:a89cec2973882b15eb2cd7552e313646b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afef0cbf4eccb554547e664b258c5e1a0" id="r_afef0cbf4eccb554547e664b258c5e1a0"><td class="memItemLeft" align="right" valign="top"><a id="afef0cbf4eccb554547e664b258c5e1a0" name="afef0cbf4eccb554547e664b258c5e1a0"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowError</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1WndBase.html">WndBase</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">owner</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowError</b> (const <a class="el" href="classsw_1_1WndBase.html">WndBase</a> &amp;owner, const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
 <tr class="memdesc:afef0cbf4eccb554547e664b258c5e1a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“错误”图标的消息框 <br /></td></tr>
-<tr class="separator:afef0cbf4eccb554547e664b258c5e1a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acb39ad254df5b02ecd6f65592fbbe94c" id="r_acb39ad254df5b02ecd6f65592fbbe94c"><td class="memItemLeft" align="right" valign="top"><a id="acb39ad254df5b02ecd6f65592fbbe94c" name="acb39ad254df5b02ecd6f65592fbbe94c"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowError</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowError</b> (const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
 <tr class="memdesc:acb39ad254df5b02ecd6f65592fbbe94c"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“错误”图标的消息框，将当前活动窗体作为Owner <br /></td></tr>
-<tr class="separator:acb39ad254df5b02ecd6f65592fbbe94c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0315d6b65ce0ef9cbb43cdda00cfb10c" id="r_a0315d6b65ce0ef9cbb43cdda00cfb10c"><td class="memItemLeft" align="right" valign="top"><a id="a0315d6b65ce0ef9cbb43cdda00cfb10c" name="a0315d6b65ce0ef9cbb43cdda00cfb10c"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowWarning</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1WndBase.html">WndBase</a> *<a class="el" href="classsw_1_1IValueConverter.html">owner</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowWarning</b> (const <a class="el" href="classsw_1_1WndBase.html">WndBase</a> *owner, const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
 <tr class="memdesc:a0315d6b65ce0ef9cbb43cdda00cfb10c"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“警告”图标的消息框 <br /></td></tr>
-<tr class="separator:a0315d6b65ce0ef9cbb43cdda00cfb10c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0b9205153ef5307cdb12738c7c5d61cc" id="r_a0b9205153ef5307cdb12738c7c5d61cc"><td class="memItemLeft" align="right" valign="top"><a id="a0b9205153ef5307cdb12738c7c5d61cc" name="a0b9205153ef5307cdb12738c7c5d61cc"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowWarning</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1WndBase.html">WndBase</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">owner</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowWarning</b> (const <a class="el" href="classsw_1_1WndBase.html">WndBase</a> &amp;owner, const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
 <tr class="memdesc:a0b9205153ef5307cdb12738c7c5d61cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“警告”图标的消息框 <br /></td></tr>
-<tr class="separator:a0b9205153ef5307cdb12738c7c5d61cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac1e3e78c8de1b32fb0b57b26bf3548c7" id="r_ac1e3e78c8de1b32fb0b57b26bf3548c7"><td class="memItemLeft" align="right" valign="top"><a id="ac1e3e78c8de1b32fb0b57b26bf3548c7" name="ac1e3e78c8de1b32fb0b57b26bf3548c7"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowWarning</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowWarning</b> (const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451daa60852f204ed8028c1c58808b746d115">MsgBoxButton::Ok</a>)</td></tr>
 <tr class="memdesc:ac1e3e78c8de1b32fb0b57b26bf3548c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“警告”图标的消息框，将当前活动窗体作为Owner <br /></td></tr>
-<tr class="separator:ac1e3e78c8de1b32fb0b57b26bf3548c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a812fadce9a48bf9102b3177c0f990dfe" id="r_a812fadce9a48bf9102b3177c0f990dfe"><td class="memItemLeft" align="right" valign="top"><a id="a812fadce9a48bf9102b3177c0f990dfe" name="a812fadce9a48bf9102b3177c0f990dfe"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowQuestion</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1WndBase.html">WndBase</a> *<a class="el" href="classsw_1_1IValueConverter.html">owner</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451dab65ffbcb4dcfb93ecdc257d6e4ba42c4">MsgBoxButton::YesNo</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowQuestion</b> (const <a class="el" href="classsw_1_1WndBase.html">WndBase</a> *owner, const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451dab65ffbcb4dcfb93ecdc257d6e4ba42c4">MsgBoxButton::YesNo</a>)</td></tr>
 <tr class="memdesc:a812fadce9a48bf9102b3177c0f990dfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“问题”图标的消息框 <br /></td></tr>
-<tr class="separator:a812fadce9a48bf9102b3177c0f990dfe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9ab3423d223e34c559d1cb4608ef0b4e" id="r_a9ab3423d223e34c559d1cb4608ef0b4e"><td class="memItemLeft" align="right" valign="top"><a id="a9ab3423d223e34c559d1cb4608ef0b4e" name="a9ab3423d223e34c559d1cb4608ef0b4e"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowQuestion</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1WndBase.html">WndBase</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">owner</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451dab65ffbcb4dcfb93ecdc257d6e4ba42c4">MsgBoxButton::YesNo</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowQuestion</b> (const <a class="el" href="classsw_1_1WndBase.html">WndBase</a> &amp;owner, const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451dab65ffbcb4dcfb93ecdc257d6e4ba42c4">MsgBoxButton::YesNo</a>)</td></tr>
 <tr class="memdesc:a9ab3423d223e34c559d1cb4608ef0b4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“问题”图标的消息框 <br /></td></tr>
-<tr class="separator:a9ab3423d223e34c559d1cb4608ef0b4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a02dd265623aa714a23ed403fccda2d9c" id="r_a02dd265623aa714a23ed403fccda2d9c"><td class="memItemLeft" align="right" valign="top"><a id="a02dd265623aa714a23ed403fccda2d9c" name="a02dd265623aa714a23ed403fccda2d9c"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowQuestion</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">caption</a>=<a class="el" href="classsw_1_1IValueConverter.html">L&quot;&quot;</a>, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> <a class="el" href="classsw_1_1IValueConverter.html">button</a>=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451dab65ffbcb4dcfb93ecdc257d6e4ba42c4">MsgBoxButton::YesNo</a>)</td></tr>
+static <a class="el" href="classsw_1_1MsgBoxResultHelper.html">MsgBoxResultHelper</a>&#160;</td><td class="memItemRight" valign="bottom"><b>ShowQuestion</b> (const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, <a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451d">MsgBoxButton</a> button=<a class="el" href="namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451dab65ffbcb4dcfb93ecdc257d6e4ba42c4">MsgBoxButton::YesNo</a>)</td></tr>
 <tr class="memdesc:a02dd265623aa714a23ed403fccda2d9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">显示一个含“问题”图标的消息框，将当前活动窗体作为Owner <br /></td></tr>
-<tr class="separator:a02dd265623aa714a23ed403fccda2d9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
 <div class="textblock"><p>消息框类 </p>
 </div><hr/>该类的文档由以下文件生成:<ul>
 <li><a class="el" href="MsgBox_8h_source.html">MsgBox.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="namespacesw.html">sw</a></li><li class="navelem"><a class="el" href="classsw_1_1MsgBox.html">MsgBox</a></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="namespacesw.html">sw</a></li><li class="navelem"><a href="classsw_1_1MsgBox.html">MsgBox</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

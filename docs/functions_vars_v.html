@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: 类成员 - 变量</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('functions_vars_v.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('functions_vars_v.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,11 +88,11 @@ $(document).ready(function(){initNavTree('functions_vars_v.html',''); initResiza
 </div>
 
 <div class="contents">
-<div class="textblock">&#160;</div>
+<div class="textblock">这里是所有文档化的变量, 及指向类中所有成员文档的链接: </div>
 
-<h3><a id="index_v" name="index_v"></a>- v -</h3><ul>
-<li>value&#160;:&#160;<a class="el" href="structsw_1_1FieldId.html#aa9081855df511b60c76170a13c1fb740">sw::FieldId</a>, <a class="el" href="structsw_1_1FieldsAccessor.html#a9947db986bc3d127736c0d93eb4bad72">sw::FieldsAccessor&lt; T &gt;</a></li>
+<h3 class="doxsection"><a id="index_v" name="index_v"></a>- v -</h3><ul>
 <li>Value&#160;:&#160;<a class="el" href="classsw_1_1HotKeyControl.html#ac935ffe86b400b6ad8685cafe1a93f28">sw::HotKeyControl</a>, <a class="el" href="classsw_1_1ProgressBar.html#a6dd5e209fbc7f35a89309f4056ae3d1f">sw::ProgressBar</a>, <a class="el" href="classsw_1_1Slider.html#ac4595d8d74e4759310cb0fc07fb7308a">sw::Slider</a>, <a class="el" href="classsw_1_1SpinBox.html#a7ecf6ef6e586189d6f0d58007d50c7cf">sw::SpinBox</a></li>
+<li>value&#160;:&#160;<a class="el" href="structsw_1_1FieldId.html#aa9081855df511b60c76170a13c1fb740">sw::FieldId</a>, <a class="el" href="structsw_1_1FieldsAccessor.html#a9947db986bc3d127736c0d93eb4bad72">sw::FieldsAccessor&lt; T &gt;</a></li>
 <li>ValueTooltips&#160;:&#160;<a class="el" href="classsw_1_1Slider.html#a85276ebc466a4dbe6923f033bfe2b1cf">sw::Slider</a></li>
 <li>Vertical&#160;:&#160;<a class="el" href="classsw_1_1ProgressBar.html#a3a211f4e0318c79bcc4a64720b6f8651">sw::ProgressBar</a>, <a class="el" href="classsw_1_1Slider.html#a3f0efcf4b566cec56fed536786556a00">sw::Slider</a></li>
 <li>VerticalAlignment&#160;:&#160;<a class="el" href="classsw_1_1UIElement.html#ad9f49244beb6b854b436e8bbd18f4e21">sw::UIElement</a></li>
@@ -107,10 +106,11 @@ $(document).ready(function(){initNavTree('functions_vars_v.html',''); initResiza
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

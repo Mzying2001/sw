@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['sw_20tt_0',['&lt;tt&gt;sw&lt;/tt&gt;',['../index.html',1,'']]]
+  ['cmake_0',['方式二：使用 CMake',['../index.html#autotoc_md5',1,'']]]
 ];

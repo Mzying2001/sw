@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: sw::Utils类 参考</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classsw_1_1Utils.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classsw_1_1Utils.html','','classsw_1_1Utils-members'); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,75 +88,57 @@ $(document).ready(function(){initNavTree('classsw_1_1Utils.html',''); initResiza
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
-<a href="classsw_1_1Utils-members.html">所有成员列表</a>  </div>
   <div class="headertitle"><div class="title">sw::Utils类 参考</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>工具类  
- <a href="classsw_1_1Utils.html#details">更多...</a></p>
+ <a href="#details">更多...</a></p>
 
 <p><code>#include &lt;<a class="el" href="Utils_8h_source.html">Utils.h</a>&gt;</code></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 静态 Public 成员函数</h2></td></tr>
-<tr class="memitem:a189d75b95be6a7cb12c2d903a66365a0" id="r_a189d75b95be6a7cb12c2d903a66365a0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#a189d75b95be6a7cb12c2d903a66365a0">UseUtf8Encoding</a> (<a class="el" href="classsw_1_1IValueConverter.html">bool</a> <a class="el" href="classsw_1_1IValueConverter.html">useUtf8</a>)</td></tr>
+<tr class="memitem:a189d75b95be6a7cb12c2d903a66365a0" id="r_a189d75b95be6a7cb12c2d903a66365a0"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a189d75b95be6a7cb12c2d903a66365a0">UseUtf8Encoding</a> (bool useUtf8)</td></tr>
 <tr class="memdesc:a189d75b95be6a7cb12c2d903a66365a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">设置Utils类是否使用UTF-8编码进行字符串转换（默认启用）  <br /></td></tr>
-<tr class="separator:a189d75b95be6a7cb12c2d903a66365a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af4af2ac333a64c46fe0541fe1f986329" id="r_af4af2ac333a64c46fe0541fe1f986329"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#af4af2ac333a64c46fe0541fe1f986329">ToWideStr</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::string &amp;<a class="el" href="classsw_1_1IValueConverter.html">str</a>)</td></tr>
+<tr class="memitem:af4af2ac333a64c46fe0541fe1f986329" id="r_af4af2ac333a64c46fe0541fe1f986329"><td class="memItemLeft" align="right" valign="top">static std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4af2ac333a64c46fe0541fe1f986329">ToWideStr</a> (const std::string &amp;str)</td></tr>
 <tr class="memdesc:af4af2ac333a64c46fe0541fe1f986329"><td class="mdescLeft">&#160;</td><td class="mdescRight">将窄字符串转为宽字符串  <br /></td></tr>
-<tr class="separator:af4af2ac333a64c46fe0541fe1f986329"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac16f5b55420578e20db56b583bf73342" id="r_ac16f5b55420578e20db56b583bf73342"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#ac16f5b55420578e20db56b583bf73342">ToMultiByteStr</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">wstr</a>)</td></tr>
+<tr class="memitem:ac16f5b55420578e20db56b583bf73342" id="r_ac16f5b55420578e20db56b583bf73342"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac16f5b55420578e20db56b583bf73342">ToMultiByteStr</a> (const std::wstring &amp;wstr)</td></tr>
 <tr class="memdesc:ac16f5b55420578e20db56b583bf73342"><td class="mdescLeft">&#160;</td><td class="mdescRight">将宽字符串转为窄字符串  <br /></td></tr>
-<tr class="separator:ac16f5b55420578e20db56b583bf73342"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afe43e742bde591d7a30865ecc56f578b" id="r_afe43e742bde591d7a30865ecc56f578b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#afe43e742bde591d7a30865ecc56f578b">ToWideStr</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::string &amp;<a class="el" href="classsw_1_1IValueConverter.html">str</a>, <a class="el" href="classsw_1_1IValueConverter.html">bool</a> <a class="el" href="classsw_1_1IValueConverter.html">utf8</a>)</td></tr>
+<tr class="memitem:afe43e742bde591d7a30865ecc56f578b" id="r_afe43e742bde591d7a30865ecc56f578b"><td class="memItemLeft" align="right" valign="top">static std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe43e742bde591d7a30865ecc56f578b">ToWideStr</a> (const std::string &amp;str, bool utf8)</td></tr>
 <tr class="memdesc:afe43e742bde591d7a30865ecc56f578b"><td class="mdescLeft">&#160;</td><td class="mdescRight">将窄字符串转为宽字符串  <br /></td></tr>
-<tr class="separator:afe43e742bde591d7a30865ecc56f578b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a55d14e879b588330ce1bfc74beb7584e" id="r_a55d14e879b588330ce1bfc74beb7584e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#a55d14e879b588330ce1bfc74beb7584e">ToMultiByteStr</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">wstr</a>, <a class="el" href="classsw_1_1IValueConverter.html">bool</a> <a class="el" href="classsw_1_1IValueConverter.html">utf8</a>)</td></tr>
+<tr class="memitem:a55d14e879b588330ce1bfc74beb7584e" id="r_a55d14e879b588330ce1bfc74beb7584e"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55d14e879b588330ce1bfc74beb7584e">ToMultiByteStr</a> (const std::wstring &amp;wstr, bool utf8)</td></tr>
 <tr class="memdesc:a55d14e879b588330ce1bfc74beb7584e"><td class="mdescLeft">&#160;</td><td class="mdescRight">将宽字符串转为窄字符串  <br /></td></tr>
-<tr class="separator:a55d14e879b588330ce1bfc74beb7584e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac1a4b590a8f330ca9af3ec557f3c0eac" id="r_ac1a4b590a8f330ca9af3ec557f3c0eac"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#ac1a4b590a8f330ca9af3ec557f3c0eac">Trim</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">str</a>)</td></tr>
+<tr class="memitem:ac1a4b590a8f330ca9af3ec557f3c0eac" id="r_ac1a4b590a8f330ca9af3ec557f3c0eac"><td class="memItemLeft" align="right" valign="top">static std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac1a4b590a8f330ca9af3ec557f3c0eac">Trim</a> (const std::wstring &amp;str)</td></tr>
 <tr class="memdesc:ac1a4b590a8f330ca9af3ec557f3c0eac"><td class="mdescLeft">&#160;</td><td class="mdescRight">删除首尾空白字符  <br /></td></tr>
-<tr class="separator:ac1a4b590a8f330ca9af3ec557f3c0eac"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad19ab16d87c5c8f6ee319b593bf21fc7" id="r_ad19ab16d87c5c8f6ee319b593bf21fc7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#ad19ab16d87c5c8f6ee319b593bf21fc7">TrimStart</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">str</a>)</td></tr>
+<tr class="memitem:ad19ab16d87c5c8f6ee319b593bf21fc7" id="r_ad19ab16d87c5c8f6ee319b593bf21fc7"><td class="memItemLeft" align="right" valign="top">static std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad19ab16d87c5c8f6ee319b593bf21fc7">TrimStart</a> (const std::wstring &amp;str)</td></tr>
 <tr class="memdesc:ad19ab16d87c5c8f6ee319b593bf21fc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">删除串首空白字符  <br /></td></tr>
-<tr class="separator:ad19ab16d87c5c8f6ee319b593bf21fc7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab2e47287405f057170c24ba15d9ebe48" id="r_ab2e47287405f057170c24ba15d9ebe48"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#ab2e47287405f057170c24ba15d9ebe48">TrimEnd</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">str</a>)</td></tr>
+<tr class="memitem:ab2e47287405f057170c24ba15d9ebe48" id="r_ab2e47287405f057170c24ba15d9ebe48"><td class="memItemLeft" align="right" valign="top">static std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2e47287405f057170c24ba15d9ebe48">TrimEnd</a> (const std::wstring &amp;str)</td></tr>
 <tr class="memdesc:ab2e47287405f057170c24ba15d9ebe48"><td class="mdescLeft">&#160;</td><td class="mdescRight">删除串尾空白字符  <br /></td></tr>
-<tr class="separator:ab2e47287405f057170c24ba15d9ebe48"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8f0292de23814b539a4f5db889422a06" id="r_a8f0292de23814b539a4f5db889422a06"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::vector&lt; std::wstring &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#a8f0292de23814b539a4f5db889422a06">Split</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">str</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;<a class="el" href="classsw_1_1IValueConverter.html">delimiter</a>)</td></tr>
+<tr class="memitem:a8f0292de23814b539a4f5db889422a06" id="r_a8f0292de23814b539a4f5db889422a06"><td class="memItemLeft" align="right" valign="top">static std::vector&lt; std::wstring &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f0292de23814b539a4f5db889422a06">Split</a> (const std::wstring &amp;str, const std::wstring &amp;delimiter)</td></tr>
 <tr class="memdesc:a8f0292de23814b539a4f5db889422a06"><td class="mdescLeft">&#160;</td><td class="mdescRight">对字符串按照指定分隔符进行拆分  <br /></td></tr>
-<tr class="separator:a8f0292de23814b539a4f5db889422a06"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5c24af34667f813a9ccaa7ed834606d5" id="r_a5c24af34667f813a9ccaa7ed834606d5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#a5c24af34667f813a9ccaa7ed834606d5">FormatStr</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">wchar_t</a> *<a class="el" href="classsw_1_1IValueConverter.html">fmt</a>,...)</td></tr>
-<tr class="memdesc:a5c24af34667f813a9ccaa7ed834606d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">格式化字符串，类似于 <code>swprintf</code>，但返回一个动态分配的 <code>std::wstring</code>  <br /></td></tr>
-<tr class="separator:a5c24af34667f813a9ccaa7ed834606d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5d57ccafc84e6e41076cca42570132d0" id="r_a5d57ccafc84e6e41076cca42570132d0"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a5d57ccafc84e6e41076cca42570132d0"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">constexpr</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#a5d57ccafc84e6e41076cca42570132d0">Max</a> (<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="el" href="classsw_1_1IValueConverter.html">a</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> b) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_scalar&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::type</td></tr>
+<tr class="memitem:a5c24af34667f813a9ccaa7ed834606d5" id="r_a5c24af34667f813a9ccaa7ed834606d5"><td class="memItemLeft" align="right" valign="top">static std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5c24af34667f813a9ccaa7ed834606d5">FormatStr</a> (const wchar_t *fmt,...)</td></tr>
+<tr class="memdesc:a5c24af34667f813a9ccaa7ed834606d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">格式化字符串，类似于 <span class="tt">swprintf</span>，但返回一个动态分配的 <span class="tt">std::wstring</span>  <br /></td></tr>
+<tr class="memitem:a5d57ccafc84e6e41076cca42570132d0" id="r_a5d57ccafc84e6e41076cca42570132d0"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a5d57ccafc84e6e41076cca42570132d0 template"><td class="memItemLeft" align="right" valign="top">static constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d57ccafc84e6e41076cca42570132d0">Max</a> (T a, T b) noexcept -&gt; typename std::enable_if&lt; std::is_scalar&lt; T &gt;::value, T &gt;::type</td></tr>
 <tr class="memdesc:a5d57ccafc84e6e41076cca42570132d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">取两值中的较大值  <br /></td></tr>
-<tr class="separator:a5d57ccafc84e6e41076cca42570132d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8ddd71344f35bf5f5f795b7e0dc39b3c" id="r_a8ddd71344f35bf5f5f795b7e0dc39b3c"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a8ddd71344f35bf5f5f795b7e0dc39b3c"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#a8ddd71344f35bf5f5f795b7e0dc39b3c">Max</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">a</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;b) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_scalar&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::type</td></tr>
+<tr class="memitem:a8ddd71344f35bf5f5f795b7e0dc39b3c" id="r_a8ddd71344f35bf5f5f795b7e0dc39b3c"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a8ddd71344f35bf5f5f795b7e0dc39b3c template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8ddd71344f35bf5f5f795b7e0dc39b3c">Max</a> (const T &amp;a, const T &amp;b) -&gt; typename std::enable_if&lt;!std::is_scalar&lt; T &gt;::value, T &gt;::type</td></tr>
 <tr class="memdesc:a8ddd71344f35bf5f5f795b7e0dc39b3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">取两值中的较大值  <br /></td></tr>
-<tr class="separator:a8ddd71344f35bf5f5f795b7e0dc39b3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9e5aba56e2b07df5162c9c153a431893" id="r_a9e5aba56e2b07df5162c9c153a431893"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a9e5aba56e2b07df5162c9c153a431893"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">constexpr</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#a9e5aba56e2b07df5162c9c153a431893">Min</a> (<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> <a class="el" href="classsw_1_1IValueConverter.html">a</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> b) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_scalar&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::type</td></tr>
+<tr class="memitem:a9e5aba56e2b07df5162c9c153a431893" id="r_a9e5aba56e2b07df5162c9c153a431893"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a9e5aba56e2b07df5162c9c153a431893 template"><td class="memItemLeft" align="right" valign="top">static constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e5aba56e2b07df5162c9c153a431893">Min</a> (T a, T b) noexcept -&gt; typename std::enable_if&lt; std::is_scalar&lt; T &gt;::value, T &gt;::type</td></tr>
 <tr class="memdesc:a9e5aba56e2b07df5162c9c153a431893"><td class="mdescLeft">&#160;</td><td class="mdescRight">取两值中的较小值  <br /></td></tr>
-<tr class="separator:a9e5aba56e2b07df5162c9c153a431893"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afee6436d943bfdf4d361e6a33a36f264" id="r_afee6436d943bfdf4d361e6a33a36f264"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:afee6436d943bfdf4d361e6a33a36f264"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Utils.html#afee6436d943bfdf4d361e6a33a36f264">Min</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">a</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;b) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_scalar&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::type</td></tr>
+<tr class="memitem:afee6436d943bfdf4d361e6a33a36f264" id="r_afee6436d943bfdf4d361e6a33a36f264"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:afee6436d943bfdf4d361e6a33a36f264 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afee6436d943bfdf4d361e6a33a36f264">Min</a> (const T &amp;a, const T &amp;b) -&gt; typename std::enable_if&lt;!std::is_scalar&lt; T &gt;::value, T &gt;::type</td></tr>
 <tr class="memdesc:afee6436d943bfdf4d361e6a33a36f264"><td class="mdescLeft">&#160;</td><td class="mdescRight">取两值中的较小值  <br /></td></tr>
-<tr class="separator:afee6436d943bfdf4d361e6a33a36f264"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abb9a32e7b7d1fb83832c9a39a84c3452" id="r_abb9a32e7b7d1fb83832c9a39a84c3452"><td class="memTemplParams" colspan="2"><a id="abb9a32e7b7d1fb83832c9a39a84c3452" name="abb9a32e7b7d1fb83832c9a39a84c3452"></a>
 template&lt;typename... Args&gt; </td></tr>
-<tr class="memitem:abb9a32e7b7d1fb83832c9a39a84c3452"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring&#160;</td><td class="memTemplItemRight" valign="bottom"><b>BuildStr</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">Args</a> &amp;...<a class="el" href="classsw_1_1IValueConverter.html">args</a>)</td></tr>
+<tr class="memitem:abb9a32e7b7d1fb83832c9a39a84c3452 template"><td class="memItemLeft" align="right" valign="top">static std::wstring&#160;</td><td class="memItemRight" valign="bottom"><b>BuildStr</b> (const Args &amp;...args)</td></tr>
 <tr class="memdesc:abb9a32e7b7d1fb83832c9a39a84c3452"><td class="mdescLeft">&#160;</td><td class="mdescRight">拼接字符串，也可使用此函数将其他类型转为wstring <br /></td></tr>
-<tr class="separator:abb9a32e7b7d1fb83832c9a39a84c3452"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
 <div class="textblock"><p>工具类 </p>
-</div><h2 class="groupheader">成员函数说明</h2>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
 <a id="a5c24af34667f813a9ccaa7ed834606d5" name="a5c24af34667f813a9ccaa7ed834606d5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5c24af34667f813a9ccaa7ed834606d5">&#9670;&#160;</a></span>FormatStr()</h2>
 
@@ -168,35 +149,28 @@ template&lt;typename... Args&gt; </td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring sw::Utils::FormatStr </td>
+          <td class="memname">std::wstring sw::Utils::FormatStr </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">wchar_t</a> *&#160;</td>
-          <td class="paramname"><em>fmt</em>, </td>
+          <td class="paramtype">const wchar_t *</td>          <td class="paramname"><span class="paramname"><em>fmt</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname"><em>...</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>...</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>格式化字符串，类似于 <code>swprintf</code>，但返回一个动态分配的 <code>std::wstring</code> </p>
+<p>格式化字符串，类似于 <span class="tt">swprintf</span>，但返回一个动态分配的 <span class="tt">std::wstring</span> </p>
 <dl class="params"><dt>参数</dt><dd>
   <table class="params">
     <tr><td class="paramname">fmt</td><td>格式化字符串 </td></tr>
-    <tr><td class="paramname">...</td><td>可变参数，符合 <code>fmt</code> 格式的输入 </td></tr>
+    <tr><td class="paramname">...</td><td>可变参数，符合 <span class="tt">fmt</span> 格式的输入 </td></tr>
   </table>
   </dd>
 </dl>
@@ -210,33 +184,25 @@ template&lt;typename... Args&gt; </td></tr>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Utils::Max </td>
+          <td class="memname">auto sw::Utils::Max </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>b</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_scalar&lt;<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::type
-        </td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)-&gt;typenamestd::enable_if&lt;!std::is_scalar&lt; T &gt;::value, T &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -252,33 +218,25 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">constexpr</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Utils::Max </td>
+          <td class="memname">constexpr auto sw::Utils::Max </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&#160;</td>
-          <td class="paramname"><em>b</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;std::is_scalar&lt;<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::type
-        </td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)-&gt;typenamestd::enable_if&lt; std::is_scalar&lt; T &gt;::value, T &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -294,33 +252,25 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Utils::Min </td>
+          <td class="memname">auto sw::Utils::Min </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>b</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_scalar&lt;<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::type
-        </td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)-&gt;typenamestd::enable_if&lt;!std::is_scalar&lt; T &gt;::value, T &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -336,33 +286,25 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">constexpr</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Utils::Min </td>
+          <td class="memname">constexpr auto sw::Utils::Min </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&#160;</td>
-          <td class="paramname"><em>a</em>, </td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&#160;</td>
-          <td class="paramname"><em>b</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;std::is_scalar&lt;<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::type
-        </td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)-&gt;typenamestd::enable_if&lt; std::is_scalar&lt; T &gt;::value, T &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -382,26 +324,19 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::vector&lt; std::wstring &gt; sw::Utils::Split </td>
+          <td class="memname">std::vector&lt; std::wstring &gt; sw::Utils::Split </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;&#160;</td>
-          <td class="paramname"><em>str</em>, </td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;&#160;</td>
-          <td class="paramname"><em>delimiter</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>delimiter</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -428,16 +363,15 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::string sw::Utils::ToMultiByteStr </td>
+          <td class="memname">std::string sw::Utils::ToMultiByteStr </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;&#160;</td>
-          <td class="paramname"><em>wstr</em></td><td>)</td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>wstr</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -463,26 +397,19 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::string sw::Utils::ToMultiByteStr </td>
+          <td class="memname">std::string sw::Utils::ToMultiByteStr </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;&#160;</td>
-          <td class="paramname"><em>wstr</em>, </td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>wstr</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td>
-          <td class="paramname"><em>utf8</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>utf8</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -509,16 +436,15 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring sw::Utils::ToWideStr </td>
+          <td class="memname">std::wstring sw::Utils::ToWideStr </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> std::string &amp;&#160;</td>
-          <td class="paramname"><em>str</em></td><td>)</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -544,26 +470,19 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring sw::Utils::ToWideStr </td>
+          <td class="memname">std::wstring sw::Utils::ToWideStr </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> std::string &amp;&#160;</td>
-          <td class="paramname"><em>str</em>, </td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td>
-          <td class="paramname"><em>utf8</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>utf8</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -590,16 +509,15 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring sw::Utils::Trim </td>
+          <td class="memname">std::wstring sw::Utils::Trim </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;&#160;</td>
-          <td class="paramname"><em>str</em></td><td>)</td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -625,16 +543,15 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring sw::Utils::TrimEnd </td>
+          <td class="memname">std::wstring sw::Utils::TrimEnd </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;&#160;</td>
-          <td class="paramname"><em>str</em></td><td>)</td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -660,16 +577,15 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> std::wstring sw::Utils::TrimStart </td>
+          <td class="memname">std::wstring sw::Utils::TrimStart </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;&#160;</td>
-          <td class="paramname"><em>str</em></td><td>)</td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -695,16 +611,15 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">void</a> sw::Utils::UseUtf8Encoding </td>
+          <td class="memname">void sw::Utils::UseUtf8Encoding </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td>
-          <td class="paramname"><em>useUtf8</em></td><td>)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>useUtf8</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -724,11 +639,19 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="namespacesw.html">sw</a></li><li class="navelem"><a class="el" href="classsw_1_1Utils.html">Utils</a></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="namespacesw.html">sw</a></li><li class="navelem"><a href="classsw_1_1Utils.html">Utils</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: sw::ImageList类 参考</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classsw_1_1ImageList.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classsw_1_1ImageList.html','','classsw_1_1ImageList-members'); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,169 +88,119 @@ $(document).ready(function(){initNavTree('classsw_1_1ImageList.html',''); initRe
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Public 成员函数</a> &#124;
-<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
-<a href="#pro-methods">Protected 成员函数</a> &#124;
-<a href="classsw_1_1ImageList-members.html">所有成员列表</a>  </div>
   <div class="headertitle"><div class="title">sw::ImageList类 参考</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>Win32图像列表句柄的RAII包装  
- <a href="classsw_1_1ImageList.html#details">更多...</a></p>
+ <a href="#details">更多...</a></p>
 
 <p><code>#include &lt;<a class="el" href="ImageList_8h_source.html">ImageList.h</a>&gt;</code></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public 成员函数</h2></td></tr>
-<tr class="memitem:af9cbe8ce1d545825e4203ef3e4a7745f" id="r_af9cbe8ce1d545825e4203ef3e4a7745f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#af9cbe8ce1d545825e4203ef3e4a7745f">ImageList</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cx</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cy</a>, <a class="el" href="classsw_1_1IValueConverter.html">UINT</a> flags, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cInitial</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cGrow</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:af9cbe8ce1d545825e4203ef3e4a7745f" id="r_af9cbe8ce1d545825e4203ef3e4a7745f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af9cbe8ce1d545825e4203ef3e4a7745f">ImageList</a> (int cx, int cy, UINT flags, int cInitial, int cGrow) noexcept</td></tr>
 <tr class="memdesc:af9cbe8ce1d545825e4203ef3e4a7745f"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建图像列表，该函数调用ImageList_Create  <br /></td></tr>
-<tr class="separator:af9cbe8ce1d545825e4203ef3e4a7745f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8a895ce53c5a103503feba2f28ff4dd2" id="r_a8a895ce53c5a103503feba2f28ff4dd2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a8a895ce53c5a103503feba2f28ff4dd2">ImageList</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">other</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a8a895ce53c5a103503feba2f28ff4dd2" id="r_a8a895ce53c5a103503feba2f28ff4dd2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a895ce53c5a103503feba2f28ff4dd2">ImageList</a> (const ImageList &amp;other) noexcept</td></tr>
 <tr class="memdesc:a8a895ce53c5a103503feba2f28ff4dd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">拷贝构造图像列表对象  <br /></td></tr>
-<tr class="separator:a8a895ce53c5a103503feba2f28ff4dd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab041f30fc1f1ce061d3356e797318b5f" id="r_ab041f30fc1f1ce061d3356e797318b5f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#ab041f30fc1f1ce061d3356e797318b5f">ImageList</a> (<a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&amp;<a class="el" href="classsw_1_1IValueConverter.html">other</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:ab041f30fc1f1ce061d3356e797318b5f" id="r_ab041f30fc1f1ce061d3356e797318b5f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab041f30fc1f1ce061d3356e797318b5f">ImageList</a> (ImageList &amp;&amp;other) noexcept</td></tr>
 <tr class="memdesc:ab041f30fc1f1ce061d3356e797318b5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">移动构造图像列表对象  <br /></td></tr>
-<tr class="separator:ab041f30fc1f1ce061d3356e797318b5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a63a7f1d3af0b1f7f281322ae4d7276d2" id="r_a63a7f1d3af0b1f7f281322ae4d7276d2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a63a7f1d3af0b1f7f281322ae4d7276d2">~ImageList</a> () <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a63a7f1d3af0b1f7f281322ae4d7276d2" id="r_a63a7f1d3af0b1f7f281322ae4d7276d2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63a7f1d3af0b1f7f281322ae4d7276d2">~ImageList</a> () noexcept</td></tr>
 <tr class="memdesc:a63a7f1d3af0b1f7f281322ae4d7276d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">析构图像列表对象  <br /></td></tr>
-<tr class="separator:a63a7f1d3af0b1f7f281322ae4d7276d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a658a41bc168a5dbcae6bc4683ebcc5a2" id="r_a658a41bc168a5dbcae6bc4683ebcc5a2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a658a41bc168a5dbcae6bc4683ebcc5a2">operator=</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">other</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a658a41bc168a5dbcae6bc4683ebcc5a2" id="r_a658a41bc168a5dbcae6bc4683ebcc5a2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a658a41bc168a5dbcae6bc4683ebcc5a2">operator=</a> (const <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;other) noexcept</td></tr>
 <tr class="memdesc:a658a41bc168a5dbcae6bc4683ebcc5a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">拷贝赋值图像列表对象  <br /></td></tr>
-<tr class="separator:a658a41bc168a5dbcae6bc4683ebcc5a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad307bc21b93d86e6356226cc7fdde36b" id="r_ad307bc21b93d86e6356226cc7fdde36b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#ad307bc21b93d86e6356226cc7fdde36b">operator=</a> (<a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&amp;<a class="el" href="classsw_1_1IValueConverter.html">other</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:ad307bc21b93d86e6356226cc7fdde36b" id="r_ad307bc21b93d86e6356226cc7fdde36b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad307bc21b93d86e6356226cc7fdde36b">operator=</a> (<a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;&amp;other) noexcept</td></tr>
 <tr class="memdesc:ad307bc21b93d86e6356226cc7fdde36b"><td class="mdescLeft">&#160;</td><td class="mdescRight">移动赋值图像列表对象  <br /></td></tr>
-<tr class="separator:ad307bc21b93d86e6356226cc7fdde36b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acf6674a7c74b460e4df116b05606068a" id="r_acf6674a7c74b460e4df116b05606068a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">HIMAGELIST</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#acf6674a7c74b460e4df116b05606068a">GetHandle</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:acf6674a7c74b460e4df116b05606068a" id="r_acf6674a7c74b460e4df116b05606068a"><td class="memItemLeft" align="right" valign="top">HIMAGELIST&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf6674a7c74b460e4df116b05606068a">GetHandle</a> () const noexcept</td></tr>
 <tr class="memdesc:acf6674a7c74b460e4df116b05606068a"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取图像列表句柄  <br /></td></tr>
-<tr class="separator:acf6674a7c74b460e4df116b05606068a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a34736ef48a58060efe5a39209234af96" id="r_a34736ef48a58060efe5a39209234af96"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a34736ef48a58060efe5a39209234af96">IsWrap</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a34736ef48a58060efe5a39209234af96" id="r_a34736ef48a58060efe5a39209234af96"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34736ef48a58060efe5a39209234af96">IsWrap</a> () const noexcept</td></tr>
 <tr class="memdesc:a34736ef48a58060efe5a39209234af96"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断当前对象是否为包装对象  <br /></td></tr>
-<tr class="separator:a34736ef48a58060efe5a39209234af96"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9aaa493d993dd3923cba4c8e08cf6d8a" id="r_a9aaa493d993dd3923cba4c8e08cf6d8a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">HIMAGELIST</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a9aaa493d993dd3923cba4c8e08cf6d8a">ReleaseHandle</a> () <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a9aaa493d993dd3923cba4c8e08cf6d8a" id="r_a9aaa493d993dd3923cba4c8e08cf6d8a"><td class="memItemLeft" align="right" valign="top">HIMAGELIST&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9aaa493d993dd3923cba4c8e08cf6d8a">ReleaseHandle</a> () noexcept</td></tr>
 <tr class="memdesc:a9aaa493d993dd3923cba4c8e08cf6d8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取图像列表句柄并取消对句柄的托管  <br /></td></tr>
-<tr class="separator:a9aaa493d993dd3923cba4c8e08cf6d8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aeebba92e6208813d0fcbd8caea7f8ca5" id="r_aeebba92e6208813d0fcbd8caea7f8ca5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#aeebba92e6208813d0fcbd8caea7f8ca5">Add</a> (<a class="el" href="classsw_1_1IValueConverter.html">HBITMAP</a> <a class="el" href="classsw_1_1IValueConverter.html">hbmImage</a>, <a class="el" href="classsw_1_1IValueConverter.html">HBITMAP</a> <a class="el" href="classsw_1_1IValueConverter.html">hbmMask</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:aeebba92e6208813d0fcbd8caea7f8ca5" id="r_aeebba92e6208813d0fcbd8caea7f8ca5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeebba92e6208813d0fcbd8caea7f8ca5">Add</a> (HBITMAP hbmImage, HBITMAP hbmMask) noexcept</td></tr>
 <tr class="memdesc:aeebba92e6208813d0fcbd8caea7f8ca5"><td class="mdescLeft">&#160;</td><td class="mdescRight">添加图像，该函数调用ImageList_Add  <br /></td></tr>
-<tr class="separator:aeebba92e6208813d0fcbd8caea7f8ca5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a45a730073afb844c7f40d31c138a51f6" id="r_a45a730073afb844c7f40d31c138a51f6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a45a730073afb844c7f40d31c138a51f6">AddIcon</a> (<a class="el" href="classsw_1_1IValueConverter.html">HICON</a> <a class="el" href="classsw_1_1IValueConverter.html">hIcon</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a45a730073afb844c7f40d31c138a51f6" id="r_a45a730073afb844c7f40d31c138a51f6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a45a730073afb844c7f40d31c138a51f6">AddIcon</a> (HICON hIcon) noexcept</td></tr>
 <tr class="memdesc:a45a730073afb844c7f40d31c138a51f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">添加图标，该函数调用ImageList_AddIcon  <br /></td></tr>
-<tr class="separator:a45a730073afb844c7f40d31c138a51f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9082d138eb2231783d85929f08447952" id="r_a9082d138eb2231783d85929f08447952"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a9082d138eb2231783d85929f08447952">AddMasked</a> (<a class="el" href="classsw_1_1IValueConverter.html">HBITMAP</a> <a class="el" href="classsw_1_1IValueConverter.html">hbmImage</a>, <a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a> <a class="el" href="classsw_1_1IValueConverter.html">crMask</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a9082d138eb2231783d85929f08447952" id="r_a9082d138eb2231783d85929f08447952"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9082d138eb2231783d85929f08447952">AddMasked</a> (HBITMAP hbmImage, COLORREF crMask) noexcept</td></tr>
 <tr class="memdesc:a9082d138eb2231783d85929f08447952"><td class="mdescLeft">&#160;</td><td class="mdescRight">添加图像，指定颜色为mask，该函数调用ImageList_AddMasked  <br /></td></tr>
-<tr class="separator:a9082d138eb2231783d85929f08447952"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0ea14ef880e1925bddc1636581dc3075" id="r_a0ea14ef880e1925bddc1636581dc3075"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a0ea14ef880e1925bddc1636581dc3075">BeginDrag</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">iTrack</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">dxHotspot</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">dyHotspot</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a0ea14ef880e1925bddc1636581dc3075" id="r_a0ea14ef880e1925bddc1636581dc3075"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ea14ef880e1925bddc1636581dc3075">BeginDrag</a> (int iTrack, int dxHotspot, int dyHotspot) noexcept</td></tr>
 <tr class="memdesc:a0ea14ef880e1925bddc1636581dc3075"><td class="mdescLeft">&#160;</td><td class="mdescRight">开始拖拽图像，该函数调用ImageList_BeginDrag  <br /></td></tr>
-<tr class="separator:a0ea14ef880e1925bddc1636581dc3075"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5b866ed66f37760b3408b9104de86a7e" id="r_a5b866ed66f37760b3408b9104de86a7e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a5b866ed66f37760b3408b9104de86a7e">Draw</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">i</a>, <a class="el" href="classsw_1_1IValueConverter.html">HDC</a> <a class="el" href="classsw_1_1IValueConverter.html">hdcDst</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> x, <a class="el" href="classsw_1_1IValueConverter.html">int</a> y, <a class="el" href="classsw_1_1IValueConverter.html">UINT</a> <a class="el" href="classsw_1_1IValueConverter.html">fStyle</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a5b866ed66f37760b3408b9104de86a7e" id="r_a5b866ed66f37760b3408b9104de86a7e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b866ed66f37760b3408b9104de86a7e">Draw</a> (int i, HDC hdcDst, int x, int y, UINT fStyle) noexcept</td></tr>
 <tr class="memdesc:a5b866ed66f37760b3408b9104de86a7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">在指定上下文DC下绘制图像，该函数调用ImageList_Draw  <br /></td></tr>
-<tr class="separator:a5b866ed66f37760b3408b9104de86a7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afb6beba9d36119a43e17ef8ceb43c6b4" id="r_afb6beba9d36119a43e17ef8ceb43c6b4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#afb6beba9d36119a43e17ef8ceb43c6b4">Draw</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">i</a>, <a class="el" href="classsw_1_1IValueConverter.html">HDC</a> <a class="el" href="classsw_1_1IValueConverter.html">hdcDst</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> x, <a class="el" href="classsw_1_1IValueConverter.html">int</a> y, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">dx</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">dy</a>, <a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a> <a class="el" href="classsw_1_1IValueConverter.html">rgbBk</a>, <a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a> <a class="el" href="classsw_1_1IValueConverter.html">rgbFg</a>, <a class="el" href="classsw_1_1IValueConverter.html">UINT</a> <a class="el" href="classsw_1_1IValueConverter.html">fStyle</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:afb6beba9d36119a43e17ef8ceb43c6b4" id="r_afb6beba9d36119a43e17ef8ceb43c6b4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb6beba9d36119a43e17ef8ceb43c6b4">Draw</a> (int i, HDC hdcDst, int x, int y, int dx, int dy, COLORREF rgbBk, COLORREF rgbFg, UINT fStyle) noexcept</td></tr>
 <tr class="memdesc:afb6beba9d36119a43e17ef8ceb43c6b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">在指定上下文DC下绘制图像，该函数调用ImageList_DrawEx  <br /></td></tr>
-<tr class="separator:afb6beba9d36119a43e17ef8ceb43c6b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abda9900cb8d72b1212300943b0c8b137" id="r_abda9900cb8d72b1212300943b0c8b137"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1ImageList.html">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#abda9900cb8d72b1212300943b0c8b137">Duplicate</a> () <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:abda9900cb8d72b1212300943b0c8b137" id="r_abda9900cb8d72b1212300943b0c8b137"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abda9900cb8d72b1212300943b0c8b137">Duplicate</a> () noexcept</td></tr>
 <tr class="memdesc:abda9900cb8d72b1212300943b0c8b137"><td class="mdescLeft">&#160;</td><td class="mdescRight">复制当前图像列表，该函数调用ImageList_Duplicate  <br /></td></tr>
-<tr class="separator:abda9900cb8d72b1212300943b0c8b137"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9c5f80ff77ec2342a27d817a7d4dda12" id="r_a9c5f80ff77ec2342a27d817a7d4dda12"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a9c5f80ff77ec2342a27d817a7d4dda12">GetBkColor</a> () <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a9c5f80ff77ec2342a27d817a7d4dda12" id="r_a9c5f80ff77ec2342a27d817a7d4dda12"><td class="memItemLeft" align="right" valign="top">COLORREF&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c5f80ff77ec2342a27d817a7d4dda12">GetBkColor</a> () noexcept</td></tr>
 <tr class="memdesc:a9c5f80ff77ec2342a27d817a7d4dda12"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取背景颜色，该函数调用ImageList_GetBkColor  <br /></td></tr>
-<tr class="separator:a9c5f80ff77ec2342a27d817a7d4dda12"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a76eef627859c6cbc4ef2e3385bc198c0" id="r_a76eef627859c6cbc4ef2e3385bc198c0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">HICON</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a76eef627859c6cbc4ef2e3385bc198c0">GetIcon</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">i</a>, <a class="el" href="classsw_1_1IValueConverter.html">UINT</a> flags) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a76eef627859c6cbc4ef2e3385bc198c0" id="r_a76eef627859c6cbc4ef2e3385bc198c0"><td class="memItemLeft" align="right" valign="top">HICON&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76eef627859c6cbc4ef2e3385bc198c0">GetIcon</a> (int i, UINT flags) noexcept</td></tr>
 <tr class="memdesc:a76eef627859c6cbc4ef2e3385bc198c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">通过指定位置的图像创建图标句柄，该函数调用ImageList_GetIcon  <br /></td></tr>
-<tr class="separator:a76eef627859c6cbc4ef2e3385bc198c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a580ad20a16bdca71f942861f577d3c12" id="r_a580ad20a16bdca71f942861f577d3c12"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a580ad20a16bdca71f942861f577d3c12">GetIconSize</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">cx</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">cy</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a580ad20a16bdca71f942861f577d3c12" id="r_a580ad20a16bdca71f942861f577d3c12"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a580ad20a16bdca71f942861f577d3c12">GetIconSize</a> (int &amp;cx, int &amp;cy) noexcept</td></tr>
 <tr class="memdesc:a580ad20a16bdca71f942861f577d3c12"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取图标大小，该函数调用ImageList_GetIconSize  <br /></td></tr>
-<tr class="separator:a580ad20a16bdca71f942861f577d3c12"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1e866fde614eed279e49aabeb32572ed" id="r_a1e866fde614eed279e49aabeb32572ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a1e866fde614eed279e49aabeb32572ed">GetImageCount</a> () <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a1e866fde614eed279e49aabeb32572ed" id="r_a1e866fde614eed279e49aabeb32572ed"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e866fde614eed279e49aabeb32572ed">GetImageCount</a> () noexcept</td></tr>
 <tr class="memdesc:a1e866fde614eed279e49aabeb32572ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取图像个数，该函数调用ImageList_GetImageCount  <br /></td></tr>
-<tr class="separator:a1e866fde614eed279e49aabeb32572ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1668eb4960cbb9f9a20bc33644572532" id="r_a1668eb4960cbb9f9a20bc33644572532"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a1668eb4960cbb9f9a20bc33644572532">GetImageInfo</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">i</a>, <a class="el" href="classsw_1_1IValueConverter.html">IMAGEINFO</a> *<a class="el" href="classsw_1_1IValueConverter.html">pImageInfo</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a1668eb4960cbb9f9a20bc33644572532" id="r_a1668eb4960cbb9f9a20bc33644572532"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1668eb4960cbb9f9a20bc33644572532">GetImageInfo</a> (int i, IMAGEINFO *pImageInfo) noexcept</td></tr>
 <tr class="memdesc:a1668eb4960cbb9f9a20bc33644572532"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取图像信息，该函数调用ImageList_GetImageInfo  <br /></td></tr>
-<tr class="separator:a1668eb4960cbb9f9a20bc33644572532"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6186c6ff2ce808f80dd3d4bfae8dd77d" id="r_a6186c6ff2ce808f80dd3d4bfae8dd77d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a6186c6ff2ce808f80dd3d4bfae8dd77d">Remove</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">i</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a6186c6ff2ce808f80dd3d4bfae8dd77d" id="r_a6186c6ff2ce808f80dd3d4bfae8dd77d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6186c6ff2ce808f80dd3d4bfae8dd77d">Remove</a> (int i) noexcept</td></tr>
 <tr class="memdesc:a6186c6ff2ce808f80dd3d4bfae8dd77d"><td class="mdescLeft">&#160;</td><td class="mdescRight">移除指定图像，该函数调用ImageList_Remove  <br /></td></tr>
-<tr class="separator:a6186c6ff2ce808f80dd3d4bfae8dd77d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9c8f141ad89dbdd3b733e127657060a9" id="r_a9c8f141ad89dbdd3b733e127657060a9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a9c8f141ad89dbdd3b733e127657060a9">RemoveAll</a> () <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a9c8f141ad89dbdd3b733e127657060a9" id="r_a9c8f141ad89dbdd3b733e127657060a9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c8f141ad89dbdd3b733e127657060a9">RemoveAll</a> () noexcept</td></tr>
 <tr class="memdesc:a9c8f141ad89dbdd3b733e127657060a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">移除所有图像，该函数调用ImageList_Remove  <br /></td></tr>
-<tr class="separator:a9c8f141ad89dbdd3b733e127657060a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a66c525b2464c658d3639c65f0b440e8e" id="r_a66c525b2464c658d3639c65f0b440e8e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a66c525b2464c658d3639c65f0b440e8e">Replace</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">i</a>, <a class="el" href="classsw_1_1IValueConverter.html">HBITMAP</a> <a class="el" href="classsw_1_1IValueConverter.html">hbmImage</a>, <a class="el" href="classsw_1_1IValueConverter.html">HBITMAP</a> <a class="el" href="classsw_1_1IValueConverter.html">hbmMask</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a66c525b2464c658d3639c65f0b440e8e" id="r_a66c525b2464c658d3639c65f0b440e8e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a66c525b2464c658d3639c65f0b440e8e">Replace</a> (int i, HBITMAP hbmImage, HBITMAP hbmMask) noexcept</td></tr>
 <tr class="memdesc:a66c525b2464c658d3639c65f0b440e8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">更换指定位置的图像，该函数调用ImageList_Replace  <br /></td></tr>
-<tr class="separator:a66c525b2464c658d3639c65f0b440e8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a052b71e78061ed4c0273c4a697a825f5" id="r_a052b71e78061ed4c0273c4a697a825f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a052b71e78061ed4c0273c4a697a825f5">ReplaceIcon</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">i</a>, <a class="el" href="classsw_1_1IValueConverter.html">HICON</a> <a class="el" href="classsw_1_1IValueConverter.html">hicon</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a052b71e78061ed4c0273c4a697a825f5" id="r_a052b71e78061ed4c0273c4a697a825f5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a052b71e78061ed4c0273c4a697a825f5">ReplaceIcon</a> (int i, HICON hicon) noexcept</td></tr>
 <tr class="memdesc:a052b71e78061ed4c0273c4a697a825f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">更换图标，该函数调用ImageList_ReplaceIcon  <br /></td></tr>
-<tr class="separator:a052b71e78061ed4c0273c4a697a825f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8d1aaa2aa83bfd690ca2b61d1121100c" id="r_a8d1aaa2aa83bfd690ca2b61d1121100c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a8d1aaa2aa83bfd690ca2b61d1121100c">SetBkColor</a> (<a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a> <a class="el" href="classsw_1_1IValueConverter.html">clrBk</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a8d1aaa2aa83bfd690ca2b61d1121100c" id="r_a8d1aaa2aa83bfd690ca2b61d1121100c"><td class="memItemLeft" align="right" valign="top">COLORREF&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d1aaa2aa83bfd690ca2b61d1121100c">SetBkColor</a> (COLORREF clrBk) noexcept</td></tr>
 <tr class="memdesc:a8d1aaa2aa83bfd690ca2b61d1121100c"><td class="mdescLeft">&#160;</td><td class="mdescRight">设置背景颜色，该函数调用ImageList_SetBkColor  <br /></td></tr>
-<tr class="separator:a8d1aaa2aa83bfd690ca2b61d1121100c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8c2e30e8dfb3b5b30b692dd7d90cc6e9" id="r_a8c2e30e8dfb3b5b30b692dd7d90cc6e9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a8c2e30e8dfb3b5b30b692dd7d90cc6e9">SetDragCursorImage</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">iDrag</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">dxHotspot</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">dyHotspot</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a8c2e30e8dfb3b5b30b692dd7d90cc6e9" id="r_a8c2e30e8dfb3b5b30b692dd7d90cc6e9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c2e30e8dfb3b5b30b692dd7d90cc6e9">SetDragCursorImage</a> (int iDrag, int dxHotspot, int dyHotspot) noexcept</td></tr>
 <tr class="memdesc:a8c2e30e8dfb3b5b30b692dd7d90cc6e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">设置拖拽图标为指定图标与当前拖拽图标的结合，该函数调用ImageList_SetDragCursorImage  <br /></td></tr>
-<tr class="separator:a8c2e30e8dfb3b5b30b692dd7d90cc6e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8193402a5874ed639c1608b01a3dd41f" id="r_a8193402a5874ed639c1608b01a3dd41f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a8193402a5874ed639c1608b01a3dd41f">SetIconSize</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cx</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cy</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a8193402a5874ed639c1608b01a3dd41f" id="r_a8193402a5874ed639c1608b01a3dd41f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8193402a5874ed639c1608b01a3dd41f">SetIconSize</a> (int cx, int cy) noexcept</td></tr>
 <tr class="memdesc:a8193402a5874ed639c1608b01a3dd41f"><td class="mdescLeft">&#160;</td><td class="mdescRight">设置图像大小并移除所有图像，该函数调用ImageList_SetIconSize  <br /></td></tr>
-<tr class="separator:a8193402a5874ed639c1608b01a3dd41f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6c5145f72d33f69d3f7ad85e36692f71" id="r_a6c5145f72d33f69d3f7ad85e36692f71"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a6c5145f72d33f69d3f7ad85e36692f71">SetImageCount</a> (<a class="el" href="classsw_1_1IValueConverter.html">UINT</a> <a class="el" href="classsw_1_1IValueConverter.html">uNewCount</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a6c5145f72d33f69d3f7ad85e36692f71" id="r_a6c5145f72d33f69d3f7ad85e36692f71"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c5145f72d33f69d3f7ad85e36692f71">SetImageCount</a> (UINT uNewCount) noexcept</td></tr>
 <tr class="memdesc:a6c5145f72d33f69d3f7ad85e36692f71"><td class="mdescLeft">&#160;</td><td class="mdescRight">设置图像个数，该函数调用ImageList_SetImageCount  <br /></td></tr>
-<tr class="separator:a6c5145f72d33f69d3f7ad85e36692f71"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1337b1edfac3827843e973a93fc00182" id="r_a1337b1edfac3827843e973a93fc00182"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a1337b1edfac3827843e973a93fc00182">SetOverlayImage</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">iImage</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">iOverlay</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a1337b1edfac3827843e973a93fc00182" id="r_a1337b1edfac3827843e973a93fc00182"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1337b1edfac3827843e973a93fc00182">SetOverlayImage</a> (int iImage, int iOverlay) noexcept</td></tr>
 <tr class="memdesc:a1337b1edfac3827843e973a93fc00182"><td class="mdescLeft">&#160;</td><td class="mdescRight">将指定的图像添加到要用作覆盖遮罩的图像列表中，该函数调用ImageList_SetOverlayImage  <br /></td></tr>
-<tr class="separator:a1337b1edfac3827843e973a93fc00182"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acddbe0bfb32d8ff0516dd4f463a3b82b" id="r_acddbe0bfb32d8ff0516dd4f463a3b82b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#acddbe0bfb32d8ff0516dd4f463a3b82b">Write</a> (<a class="el" href="classsw_1_1IValueConverter.html">IStream</a> *<a class="el" href="classsw_1_1IValueConverter.html">pstm</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:acddbe0bfb32d8ff0516dd4f463a3b82b" id="r_acddbe0bfb32d8ff0516dd4f463a3b82b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acddbe0bfb32d8ff0516dd4f463a3b82b">Write</a> (IStream *pstm) noexcept</td></tr>
 <tr class="memdesc:acddbe0bfb32d8ff0516dd4f463a3b82b"><td class="mdescLeft">&#160;</td><td class="mdescRight">写图像列表，该函数调用ImageList_Write  <br /></td></tr>
-<tr class="separator:acddbe0bfb32d8ff0516dd4f463a3b82b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 静态 Public 成员函数</h2></td></tr>
-<tr class="memitem:a219f8b3955ffb9742d4c0b9fe88dcc1c" id="r_a219f8b3955ffb9742d4c0b9fe88dcc1c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a219f8b3955ffb9742d4c0b9fe88dcc1c">Create</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cx</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cy</a>, <a class="el" href="classsw_1_1IValueConverter.html">UINT</a> flags, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cInitial</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cGrow</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a219f8b3955ffb9742d4c0b9fe88dcc1c" id="r_a219f8b3955ffb9742d4c0b9fe88dcc1c"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a219f8b3955ffb9742d4c0b9fe88dcc1c">Create</a> (int cx, int cy, UINT flags, int cInitial, int cGrow) noexcept</td></tr>
 <tr class="memdesc:a219f8b3955ffb9742d4c0b9fe88dcc1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建图像列表，该函数调用ImageList_Create  <br /></td></tr>
-<tr class="separator:a219f8b3955ffb9742d4c0b9fe88dcc1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9b7e4a117987946cc5371017f5ba5bb6" id="r_a9b7e4a117987946cc5371017f5ba5bb6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a9b7e4a117987946cc5371017f5ba5bb6">Wrap</a> (<a class="el" href="classsw_1_1IValueConverter.html">HIMAGELIST</a> <a class="el" href="classsw_1_1IValueConverter.html">hImageList</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a9b7e4a117987946cc5371017f5ba5bb6" id="r_a9b7e4a117987946cc5371017f5ba5bb6"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b7e4a117987946cc5371017f5ba5bb6">Wrap</a> (HIMAGELIST hImageList) noexcept</td></tr>
 <tr class="memdesc:a9b7e4a117987946cc5371017f5ba5bb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">将已有图像列表句柄包装为ImageList对象  <br /></td></tr>
-<tr class="separator:a9b7e4a117987946cc5371017f5ba5bb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0599fd81c0f285544bde0fb4ef11fc1f" id="r_a0599fd81c0f285544bde0fb4ef11fc1f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a0599fd81c0f285544bde0fb4ef11fc1f">Copy</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">dst</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">iDst</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">src</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">iSrc</a>, <a class="el" href="classsw_1_1IValueConverter.html">UINT</a> <a class="el" href="classsw_1_1IValueConverter.html">uFlags</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a0599fd81c0f285544bde0fb4ef11fc1f" id="r_a0599fd81c0f285544bde0fb4ef11fc1f"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0599fd81c0f285544bde0fb4ef11fc1f">Copy</a> (const <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;dst, int iDst, const <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;src, int iSrc, UINT uFlags) noexcept</td></tr>
 <tr class="memdesc:a0599fd81c0f285544bde0fb4ef11fc1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">复制图像，该函数调用ImageList_Copy  <br /></td></tr>
-<tr class="separator:a0599fd81c0f285544bde0fb4ef11fc1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7a641c555405dafdef527dd82fc74bc1" id="r_a7a641c555405dafdef527dd82fc74bc1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a7a641c555405dafdef527dd82fc74bc1">DragEnter</a> (<a class="el" href="classsw_1_1IValueConverter.html">HWND</a> <a class="el" href="classsw_1_1IValueConverter.html">hwndLock</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> x, <a class="el" href="classsw_1_1IValueConverter.html">int</a> y) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a7a641c555405dafdef527dd82fc74bc1" id="r_a7a641c555405dafdef527dd82fc74bc1"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a641c555405dafdef527dd82fc74bc1">DragEnter</a> (HWND hwndLock, int x, int y) noexcept</td></tr>
 <tr class="memdesc:a7a641c555405dafdef527dd82fc74bc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">锁定窗口并在指定窗口内显示拖拽图像，该函数调用ImageList_DragEnter  <br /></td></tr>
-<tr class="separator:a7a641c555405dafdef527dd82fc74bc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7150a9f6a08c6d3ea9633fc4698f23f5" id="r_a7150a9f6a08c6d3ea9633fc4698f23f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a7150a9f6a08c6d3ea9633fc4698f23f5">DragLeave</a> (<a class="el" href="classsw_1_1IValueConverter.html">HWND</a> <a class="el" href="classsw_1_1IValueConverter.html">hwndLock</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a7150a9f6a08c6d3ea9633fc4698f23f5" id="r_a7150a9f6a08c6d3ea9633fc4698f23f5"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7150a9f6a08c6d3ea9633fc4698f23f5">DragLeave</a> (HWND hwndLock) noexcept</td></tr>
 <tr class="memdesc:a7150a9f6a08c6d3ea9633fc4698f23f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">解除窗口锁定并隐藏显示的拖拽图像，该函数调用ImageList_DragLeave  <br /></td></tr>
-<tr class="separator:a7150a9f6a08c6d3ea9633fc4698f23f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4ac770db57d59ee7f02f55eba03421a3" id="r_a4ac770db57d59ee7f02f55eba03421a3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a4ac770db57d59ee7f02f55eba03421a3">DragMove</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> x, <a class="el" href="classsw_1_1IValueConverter.html">int</a> y) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a4ac770db57d59ee7f02f55eba03421a3" id="r_a4ac770db57d59ee7f02f55eba03421a3"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ac770db57d59ee7f02f55eba03421a3">DragMove</a> (int x, int y) noexcept</td></tr>
 <tr class="memdesc:a4ac770db57d59ee7f02f55eba03421a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">拖拽移动，一般在WM_MOUSEMOVE函数中调用，该函数调用ImageList_DragMove  <br /></td></tr>
-<tr class="separator:a4ac770db57d59ee7f02f55eba03421a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5b2a0e2d7f33bf42a69b71c12a1b760a" id="r_a5b2a0e2d7f33bf42a69b71c12a1b760a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a5b2a0e2d7f33bf42a69b71c12a1b760a">DragShowNolock</a> (<a class="el" href="classsw_1_1IValueConverter.html">bool</a> <a class="el" href="classsw_1_1IValueConverter.html">fShow</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a5b2a0e2d7f33bf42a69b71c12a1b760a" id="r_a5b2a0e2d7f33bf42a69b71c12a1b760a"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b2a0e2d7f33bf42a69b71c12a1b760a">DragShowNolock</a> (bool fShow) noexcept</td></tr>
 <tr class="memdesc:a5b2a0e2d7f33bf42a69b71c12a1b760a"><td class="mdescLeft">&#160;</td><td class="mdescRight">拖拽时显示或隐藏图像，该函数调用ImageList_DragShowNolock  <br /></td></tr>
-<tr class="separator:a5b2a0e2d7f33bf42a69b71c12a1b760a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a39533bc8f72d5b0740438a95b5e27d95" id="r_a39533bc8f72d5b0740438a95b5e27d95"><td class="memItemLeft" align="right" valign="top"><a id="a39533bc8f72d5b0740438a95b5e27d95" name="a39533bc8f72d5b0740438a95b5e27d95"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">void</a>&#160;</td><td class="memItemRight" valign="bottom"><b>EndDrag</b> () <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>EndDrag</b> () noexcept</td></tr>
 <tr class="memdesc:a39533bc8f72d5b0740438a95b5e27d95"><td class="mdescLeft">&#160;</td><td class="mdescRight">结束拖拽操作并销毁临时拖拽图像列表，该函数调用ImageList_EndDrag <br /></td></tr>
-<tr class="separator:a39533bc8f72d5b0740438a95b5e27d95"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af8e7f8423170f7e248de42ce782cbcfb" id="r_af8e7f8423170f7e248de42ce782cbcfb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#af8e7f8423170f7e248de42ce782cbcfb">GetDragImage</a> (<a class="el" href="classsw_1_1IValueConverter.html">POINT</a> *<a class="el" href="classsw_1_1IValueConverter.html">ppt</a>, <a class="el" href="classsw_1_1IValueConverter.html">POINT</a> *<a class="el" href="classsw_1_1IValueConverter.html">pptHotspot</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:af8e7f8423170f7e248de42ce782cbcfb" id="r_af8e7f8423170f7e248de42ce782cbcfb"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8e7f8423170f7e248de42ce782cbcfb">GetDragImage</a> (POINT *ppt, POINT *pptHotspot) noexcept</td></tr>
 <tr class="memdesc:af8e7f8423170f7e248de42ce782cbcfb"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取拖拽中的临时图像列表，该函数调用ImageList_GetDragImage  <br /></td></tr>
-<tr class="separator:af8e7f8423170f7e248de42ce782cbcfb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa3506c8ee700f14c853317c27aed076a" id="r_aa3506c8ee700f14c853317c27aed076a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#aa3506c8ee700f14c853317c27aed076a">LoadImageA</a> (<a class="el" href="classsw_1_1IValueConverter.html">HINSTANCE</a> <a class="el" href="classsw_1_1IValueConverter.html">hi</a>, <a class="el" href="classsw_1_1IValueConverter.html">LPCSTR</a> <a class="el" href="classsw_1_1IValueConverter.html">lpbmp</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cx</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cGrow</a>, <a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a> <a class="el" href="classsw_1_1IValueConverter.html">crMask</a>, <a class="el" href="classsw_1_1IValueConverter.html">UINT</a> <a class="el" href="classsw_1_1IValueConverter.html">uType</a>, <a class="el" href="classsw_1_1IValueConverter.html">UINT</a> <a class="el" href="classsw_1_1IValueConverter.html">uFlags</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:aa3506c8ee700f14c853317c27aed076a" id="r_aa3506c8ee700f14c853317c27aed076a"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3506c8ee700f14c853317c27aed076a">LoadImageA</a> (HINSTANCE hi, LPCSTR lpbmp, int cx, int cGrow, COLORREF crMask, UINT uType, UINT uFlags) noexcept</td></tr>
 <tr class="memdesc:aa3506c8ee700f14c853317c27aed076a"><td class="mdescLeft">&#160;</td><td class="mdescRight">加载图像列表，该函数调用ImageList_LoadImageA  <br /></td></tr>
-<tr class="separator:aa3506c8ee700f14c853317c27aed076a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af99bb038c14059c04356d82a0e4436f2" id="r_af99bb038c14059c04356d82a0e4436f2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#af99bb038c14059c04356d82a0e4436f2">LoadImageW</a> (<a class="el" href="classsw_1_1IValueConverter.html">HINSTANCE</a> <a class="el" href="classsw_1_1IValueConverter.html">hi</a>, <a class="el" href="classsw_1_1IValueConverter.html">LPCWSTR</a> <a class="el" href="classsw_1_1IValueConverter.html">lpbmp</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cx</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">cGrow</a>, <a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a> <a class="el" href="classsw_1_1IValueConverter.html">crMask</a>, <a class="el" href="classsw_1_1IValueConverter.html">UINT</a> <a class="el" href="classsw_1_1IValueConverter.html">uType</a>, <a class="el" href="classsw_1_1IValueConverter.html">UINT</a> <a class="el" href="classsw_1_1IValueConverter.html">uFlags</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:af99bb038c14059c04356d82a0e4436f2" id="r_af99bb038c14059c04356d82a0e4436f2"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af99bb038c14059c04356d82a0e4436f2">LoadImageW</a> (HINSTANCE hi, LPCWSTR lpbmp, int cx, int cGrow, COLORREF crMask, UINT uType, UINT uFlags) noexcept</td></tr>
 <tr class="memdesc:af99bb038c14059c04356d82a0e4436f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">加载图像列表，该函数调用ImageList_LoadImageW  <br /></td></tr>
-<tr class="separator:af99bb038c14059c04356d82a0e4436f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a72a564b1846bd012b53067b81616dd88" id="r_a72a564b1846bd012b53067b81616dd88"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#a72a564b1846bd012b53067b81616dd88">Merge</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">iml1</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">i1</a>, <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">iml2</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">i2</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">dx</a>, <a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">dy</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a72a564b1846bd012b53067b81616dd88" id="r_a72a564b1846bd012b53067b81616dd88"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a72a564b1846bd012b53067b81616dd88">Merge</a> (const <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;iml1, int i1, const <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;iml2, int i2, int dx, int dy) noexcept</td></tr>
 <tr class="memdesc:a72a564b1846bd012b53067b81616dd88"><td class="mdescLeft">&#160;</td><td class="mdescRight">合并两个图像列表，该函数调用ImageList_Merge  <br /></td></tr>
-<tr class="separator:a72a564b1846bd012b53067b81616dd88"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af1f9bb98547d35d2a9a3a3aec07d83fc" id="r_af1f9bb98547d35d2a9a3a3aec07d83fc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#af1f9bb98547d35d2a9a3a3aec07d83fc">Read</a> (<a class="el" href="classsw_1_1IValueConverter.html">IStream</a> *<a class="el" href="classsw_1_1IValueConverter.html">pstm</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:af1f9bb98547d35d2a9a3a3aec07d83fc" id="r_af1f9bb98547d35d2a9a3a3aec07d83fc"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1f9bb98547d35d2a9a3a3aec07d83fc">Read</a> (IStream *pstm) noexcept</td></tr>
 <tr class="memdesc:af1f9bb98547d35d2a9a3a3aec07d83fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">读取图像列表，该函数调用ImageList_Read  <br /></td></tr>
-<tr class="separator:af1f9bb98547d35d2a9a3a3aec07d83fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected 成员函数</h2></td></tr>
-<tr class="memitem:ae0612947774a3f5f36cb7a2a28b9c0e3" id="r_ae0612947774a3f5f36cb7a2a28b9c0e3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1ImageList.html#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> (<a class="el" href="classsw_1_1IValueConverter.html">HIMAGELIST</a> <a class="el" href="classsw_1_1IValueConverter.html">hImageList</a>, <a class="el" href="classsw_1_1IValueConverter.html">bool</a> <a class="el" href="classsw_1_1IValueConverter.html">isWrap</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:ae0612947774a3f5f36cb7a2a28b9c0e3" id="r_ae0612947774a3f5f36cb7a2a28b9c0e3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> (HIMAGELIST hImageList, bool isWrap) noexcept</td></tr>
 <tr class="memdesc:ae0612947774a3f5f36cb7a2a28b9c0e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">使用已有句柄初始化图像列表对象  <br /></td></tr>
-<tr class="separator:ae0612947774a3f5f36cb7a2a28b9c0e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
 <div class="textblock"><p>Win32图像列表句柄的RAII包装 </p>
 <dl class="section note"><dt>注解</dt><dd>非包装对象在析构时会调用ImageList_Destroy；通过Wrap创建的包装对象不负责销毁句柄。 </dd></dl>
-</div><h2 class="groupheader">构造及析构函数说明</h2>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
 <a id="ae0612947774a3f5f36cb7a2a28b9c0e3" name="ae0612947774a3f5f36cb7a2a28b9c0e3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae0612947774a3f5f36cb7a2a28b9c0e3">&#9670;&#160;</a></span>ImageList() <span class="overload">[1/4]</span></h2>
 
@@ -264,24 +213,17 @@ Protected 成员函数</h2></td></tr>
         <tr>
           <td class="memname">sw::ImageList::ImageList </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HIMAGELIST</a>&#160;</td>
-          <td class="paramname"><em>hImageList</em>, </td>
+          <td class="paramtype">HIMAGELIST</td>          <td class="paramname"><span class="paramname"><em>hImageList</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td>
-          <td class="paramname"><em>isWrap</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>isWrap</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -309,42 +251,32 @@ Protected 成员函数</h2></td></tr>
         <tr>
           <td class="memname">sw::ImageList::ImageList </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cx</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cx</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cy</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cy</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">UINT</a>&#160;</td>
-          <td class="paramname"><em>flags</em>, </td>
+          <td class="paramtype">UINT</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cInitial</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cInitial</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cGrow</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cGrow</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -375,14 +307,13 @@ Protected 成员函数</h2></td></tr>
         <tr>
           <td class="memname">sw::ImageList::ImageList </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&#160;</td>
-          <td class="paramname"><em>other</em></td><td>)</td>
+          <td class="paramtype">const ImageList &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -410,14 +341,13 @@ Protected 成员函数</h2></td></tr>
         <tr>
           <td class="memname">sw::ImageList::ImageList </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&amp;&#160;</td>
-          <td class="paramname"><em>other</em></td><td>)</td>
+          <td class="paramtype">ImageList &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -444,13 +374,13 @@ Protected 成员函数</h2></td></tr>
         <tr>
           <td class="memname">sw::ImageList::~ImageList </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -460,7 +390,7 @@ Protected 成员函数</h2></td></tr>
 
 </div>
 </div>
-<h2 class="groupheader">成员函数说明</h2>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
 <a id="aeebba92e6208813d0fcbd8caea7f8ca5" name="aeebba92e6208813d0fcbd8caea7f8ca5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aeebba92e6208813d0fcbd8caea7f8ca5">&#9670;&#160;</a></span>Add()</h2>
 
@@ -471,26 +401,19 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">int</a> sw::ImageList::Add </td>
+          <td class="memname">int sw::ImageList::Add </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HBITMAP</a>&#160;</td>
-          <td class="paramname"><em>hbmImage</em>, </td>
+          <td class="paramtype">HBITMAP</td>          <td class="paramname"><span class="paramname"><em>hbmImage</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HBITMAP</a>&#160;</td>
-          <td class="paramname"><em>hbmMask</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">HBITMAP</td>          <td class="paramname"><span class="paramname"><em>hbmMask</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -517,16 +440,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">int</a> sw::ImageList::AddIcon </td>
+          <td class="memname">int sw::ImageList::AddIcon </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HICON</a>&#160;</td>
-          <td class="paramname"><em>hIcon</em></td><td>)</td>
+          <td class="paramtype">HICON</td>          <td class="paramname"><span class="paramname"><em>hIcon</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -552,26 +474,19 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">int</a> sw::ImageList::AddMasked </td>
+          <td class="memname">int sw::ImageList::AddMasked </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HBITMAP</a>&#160;</td>
-          <td class="paramname"><em>hbmImage</em>, </td>
+          <td class="paramtype">HBITMAP</td>          <td class="paramname"><span class="paramname"><em>hbmImage</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a>&#160;</td>
-          <td class="paramname"><em>crMask</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">COLORREF</td>          <td class="paramname"><span class="paramname"><em>crMask</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -598,32 +513,24 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::BeginDrag </td>
+          <td class="memname">bool sw::ImageList::BeginDrag </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>iTrack</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>iTrack</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>dxHotspot</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dxHotspot</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>dyHotspot</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dyHotspot</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -651,44 +558,34 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::Copy </td>
+          <td class="memname">bool sw::ImageList::Copy </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&#160;</td>
-          <td class="paramname"><em>dst</em>, </td>
+          <td class="paramtype">const <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>dst</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>iDst</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>iDst</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&#160;</td>
-          <td class="paramname"><em>src</em>, </td>
+          <td class="paramtype">const <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>src</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>iSrc</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>iSrc</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">UINT</a>&#160;</td>
-          <td class="paramname"><em>uFlags</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">UINT</td>          <td class="paramname"><span class="paramname"><em>uFlags</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -718,44 +615,34 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> sw::ImageList::Create </td>
+          <td class="memname"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> sw::ImageList::Create </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cx</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cx</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cy</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cy</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">UINT</a>&#160;</td>
-          <td class="paramname"><em>flags</em>, </td>
+          <td class="paramtype">UINT</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cInitial</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cInitial</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cGrow</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cGrow</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -785,32 +672,24 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::DragEnter </td>
+          <td class="memname">bool sw::ImageList::DragEnter </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HWND</a>&#160;</td>
-          <td class="paramname"><em>hwndLock</em>, </td>
+          <td class="paramtype">HWND</td>          <td class="paramname"><span class="paramname"><em>hwndLock</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>x</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>y</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -839,16 +718,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::DragLeave </td>
+          <td class="memname">bool sw::ImageList::DragLeave </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HWND</a>&#160;</td>
-          <td class="paramname"><em>hwndLock</em></td><td>)</td>
+          <td class="paramtype">HWND</td>          <td class="paramname"><span class="paramname"><em>hwndLock</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -874,26 +752,19 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::DragMove </td>
+          <td class="memname">bool sw::ImageList::DragMove </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>x</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>y</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -921,16 +792,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::DragShowNolock </td>
+          <td class="memname">bool sw::ImageList::DragShowNolock </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td>
-          <td class="paramname"><em>fShow</em></td><td>)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>fShow</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -956,68 +826,54 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::Draw </td>
+          <td class="memname">bool sw::ImageList::Draw </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>i</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HDC</a>&#160;</td>
-          <td class="paramname"><em>hdcDst</em>, </td>
+          <td class="paramtype">HDC</td>          <td class="paramname"><span class="paramname"><em>hdcDst</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>x</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>y</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>dx</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dx</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>dy</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dy</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a>&#160;</td>
-          <td class="paramname"><em>rgbBk</em>, </td>
+          <td class="paramtype">COLORREF</td>          <td class="paramname"><span class="paramname"><em>rgbBk</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a>&#160;</td>
-          <td class="paramname"><em>rgbFg</em>, </td>
+          <td class="paramtype">COLORREF</td>          <td class="paramname"><span class="paramname"><em>rgbFg</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">UINT</a>&#160;</td>
-          <td class="paramname"><em>fStyle</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">UINT</td>          <td class="paramname"><span class="paramname"><em>fStyle</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1051,44 +907,34 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::Draw </td>
+          <td class="memname">bool sw::ImageList::Draw </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>i</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HDC</a>&#160;</td>
-          <td class="paramname"><em>hdcDst</em>, </td>
+          <td class="paramtype">HDC</td>          <td class="paramname"><span class="paramname"><em>hdcDst</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>x</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>y</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">UINT</a>&#160;</td>
-          <td class="paramname"><em>fStyle</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">UINT</td>          <td class="paramname"><span class="paramname"><em>fStyle</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1118,15 +964,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1ImageList.html">ImageList</a> sw::ImageList::Duplicate </td>
+          <td class="memname"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> sw::ImageList::Duplicate </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1146,15 +992,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a> sw::ImageList::GetBkColor </td>
+          <td class="memname">COLORREF sw::ImageList::GetBkColor </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1174,26 +1020,19 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> sw::ImageList::GetDragImage </td>
+          <td class="memname"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> sw::ImageList::GetDragImage </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">POINT</a> *&#160;</td>
-          <td class="paramname"><em>ppt</em>, </td>
+          <td class="paramtype">POINT *</td>          <td class="paramname"><span class="paramname"><em>ppt</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">POINT</a> *&#160;</td>
-          <td class="paramname"><em>pptHotspot</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">POINT *</td>          <td class="paramname"><span class="paramname"><em>pptHotspot</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1220,15 +1059,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">HIMAGELIST</a> sw::ImageList::GetHandle </td>
+          <td class="memname">HIMAGELIST sw::ImageList::GetHandle </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1248,26 +1087,19 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">HICON</a> sw::ImageList::GetIcon </td>
+          <td class="memname">HICON sw::ImageList::GetIcon </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>i</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">UINT</a>&#160;</td>
-          <td class="paramname"><em>flags</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">UINT</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1294,26 +1126,19 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::GetIconSize </td>
+          <td class="memname">bool sw::ImageList::GetIconSize </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a> &amp;&#160;</td>
-          <td class="paramname"><em>cx</em>, </td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>cx</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a> &amp;&#160;</td>
-          <td class="paramname"><em>cy</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>cy</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1340,15 +1165,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">int</a> sw::ImageList::GetImageCount </td>
+          <td class="memname">int sw::ImageList::GetImageCount </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1368,26 +1193,19 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::GetImageInfo </td>
+          <td class="memname">bool sw::ImageList::GetImageInfo </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>i</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">IMAGEINFO</a> *&#160;</td>
-          <td class="paramname"><em>pImageInfo</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">IMAGEINFO *</td>          <td class="paramname"><span class="paramname"><em>pImageInfo</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1414,15 +1232,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::IsWrap </td>
+          <td class="memname">bool sw::ImageList::IsWrap </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1442,56 +1260,44 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> sw::ImageList::LoadImageA </td>
+          <td class="memname"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> sw::ImageList::LoadImageA </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HINSTANCE</a>&#160;</td>
-          <td class="paramname"><em>hi</em>, </td>
+          <td class="paramtype">HINSTANCE</td>          <td class="paramname"><span class="paramname"><em>hi</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">LPCSTR</a>&#160;</td>
-          <td class="paramname"><em>lpbmp</em>, </td>
+          <td class="paramtype">LPCSTR</td>          <td class="paramname"><span class="paramname"><em>lpbmp</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cx</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cx</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cGrow</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cGrow</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a>&#160;</td>
-          <td class="paramname"><em>crMask</em>, </td>
+          <td class="paramtype">COLORREF</td>          <td class="paramname"><span class="paramname"><em>crMask</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">UINT</a>&#160;</td>
-          <td class="paramname"><em>uType</em>, </td>
+          <td class="paramtype">UINT</td>          <td class="paramname"><span class="paramname"><em>uType</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">UINT</a>&#160;</td>
-          <td class="paramname"><em>uFlags</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">UINT</td>          <td class="paramname"><span class="paramname"><em>uFlags</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1523,56 +1329,44 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> sw::ImageList::LoadImageW </td>
+          <td class="memname"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> sw::ImageList::LoadImageW </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HINSTANCE</a>&#160;</td>
-          <td class="paramname"><em>hi</em>, </td>
+          <td class="paramtype">HINSTANCE</td>          <td class="paramname"><span class="paramname"><em>hi</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">LPCWSTR</a>&#160;</td>
-          <td class="paramname"><em>lpbmp</em>, </td>
+          <td class="paramtype">LPCWSTR</td>          <td class="paramname"><span class="paramname"><em>lpbmp</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cx</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cx</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cGrow</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cGrow</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a>&#160;</td>
-          <td class="paramname"><em>crMask</em>, </td>
+          <td class="paramtype">COLORREF</td>          <td class="paramname"><span class="paramname"><em>crMask</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">UINT</a>&#160;</td>
-          <td class="paramname"><em>uType</em>, </td>
+          <td class="paramtype">UINT</td>          <td class="paramname"><span class="paramname"><em>uType</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">UINT</a>&#160;</td>
-          <td class="paramname"><em>uFlags</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">UINT</td>          <td class="paramname"><span class="paramname"><em>uFlags</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1604,50 +1398,39 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> sw::ImageList::Merge </td>
+          <td class="memname"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> sw::ImageList::Merge </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&#160;</td>
-          <td class="paramname"><em>iml1</em>, </td>
+          <td class="paramtype">const <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>iml1</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>i1</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i1</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&#160;</td>
-          <td class="paramname"><em>iml2</em>, </td>
+          <td class="paramtype">const <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>iml2</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>i2</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i2</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>dx</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dx</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>dy</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dy</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1678,16 +1461,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp; sw::ImageList::operator= </td>
+          <td class="memname"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp; sw::ImageList::operator= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&#160;</td>
-          <td class="paramname"><em>other</em></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1714,16 +1496,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp; sw::ImageList::operator= </td>
+          <td class="memname"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp; sw::ImageList::operator= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1ImageList.html">ImageList</a> &amp;&amp;&#160;</td>
-          <td class="paramname"><em>other</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1749,16 +1530,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> sw::ImageList::Read </td>
+          <td class="memname"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> sw::ImageList::Read </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">IStream</a> *&#160;</td>
-          <td class="paramname"><em>pstm</em></td><td>)</td>
+          <td class="paramtype">IStream *</td>          <td class="paramname"><span class="paramname"><em>pstm</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1784,15 +1564,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">HIMAGELIST</a> sw::ImageList::ReleaseHandle </td>
+          <td class="memname">HIMAGELIST sw::ImageList::ReleaseHandle </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1813,16 +1593,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::Remove </td>
+          <td class="memname">bool sw::ImageList::Remove </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>i</em></td><td>)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1848,15 +1627,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::RemoveAll </td>
+          <td class="memname">bool sw::ImageList::RemoveAll </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1876,32 +1655,24 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::Replace </td>
+          <td class="memname">bool sw::ImageList::Replace </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>i</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HBITMAP</a>&#160;</td>
-          <td class="paramname"><em>hbmImage</em>, </td>
+          <td class="paramtype">HBITMAP</td>          <td class="paramname"><span class="paramname"><em>hbmImage</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HBITMAP</a>&#160;</td>
-          <td class="paramname"><em>hbmMask</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">HBITMAP</td>          <td class="paramname"><span class="paramname"><em>hbmMask</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1929,26 +1700,19 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">int</a> sw::ImageList::ReplaceIcon </td>
+          <td class="memname">int sw::ImageList::ReplaceIcon </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>i</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HICON</a>&#160;</td>
-          <td class="paramname"><em>hicon</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">HICON</td>          <td class="paramname"><span class="paramname"><em>hicon</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1975,16 +1739,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a> sw::ImageList::SetBkColor </td>
+          <td class="memname">COLORREF sw::ImageList::SetBkColor </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">COLORREF</a>&#160;</td>
-          <td class="paramname"><em>clrBk</em></td><td>)</td>
+          <td class="paramtype">COLORREF</td>          <td class="paramname"><span class="paramname"><em>clrBk</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -2010,32 +1773,24 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::SetDragCursorImage </td>
+          <td class="memname">bool sw::ImageList::SetDragCursorImage </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>iDrag</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>iDrag</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>dxHotspot</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dxHotspot</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>dyHotspot</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dyHotspot</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -2063,26 +1818,19 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::SetIconSize </td>
+          <td class="memname">bool sw::ImageList::SetIconSize </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cx</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cx</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>cy</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>cy</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -2109,16 +1857,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::SetImageCount </td>
+          <td class="memname">bool sw::ImageList::SetImageCount </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">UINT</a>&#160;</td>
-          <td class="paramname"><em>uNewCount</em></td><td>)</td>
+          <td class="paramtype">UINT</td>          <td class="paramname"><span class="paramname"><em>uNewCount</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -2144,26 +1891,19 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::SetOverlayImage </td>
+          <td class="memname">bool sw::ImageList::SetOverlayImage </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>iImage</em>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>iImage</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>iOverlay</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>iOverlay</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -2190,16 +1930,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1ImageList.html">ImageList</a> sw::ImageList::Wrap </td>
+          <td class="memname"><a class="el" href="#ae0612947774a3f5f36cb7a2a28b9c0e3">ImageList</a> sw::ImageList::Wrap </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">HIMAGELIST</a>&#160;</td>
-          <td class="paramname"><em>hImageList</em></td><td>)</td>
+          <td class="paramtype">HIMAGELIST</td>          <td class="paramname"><span class="paramname"><em>hImageList</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -2225,16 +1964,15 @@ Protected 成员函数</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::ImageList::Write </td>
+          <td class="memname">bool sw::ImageList::Write </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">IStream</a> *&#160;</td>
-          <td class="paramname"><em>pstm</em></td><td>)</td>
+          <td class="paramtype">IStream *</td>          <td class="paramname"><span class="paramname"><em>pstm</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -2255,11 +1993,19 @@ Protected 成员函数</h2></td></tr>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="namespacesw.html">sw</a></li><li class="navelem"><a class="el" href="classsw_1_1ImageList.html">ImageList</a></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="namespacesw.html">sw</a></li><li class="navelem"><a href="classsw_1_1ImageList.html">ImageList</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

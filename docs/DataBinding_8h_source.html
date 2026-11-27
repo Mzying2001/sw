@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: DataBinding.h 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,28 +34,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function() { init_codefold(0); });
-/* @license-end */
-</script>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -67,10 +62,9 @@ $(document).ready(function() { init_codefold(0); });
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('DataBinding_8h_source.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('DataBinding_8h_source.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -104,16 +98,16 @@ $(document).ready(function(){initNavTree('DataBinding_8h_source.html',''); initR
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacesw.html">sw</a></div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span>{</div>
 <div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html">   10</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classsw_1_1DataBinding.html">DataBinding</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">final</a> : <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1BindingBase.html">BindingBase</a></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html">   10</a></span>    <span class="keyword">class </span>DataBinding final : <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1BindingBase.html">BindingBase</a></div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    {</div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="keyword">private</span>:</div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        <a class="code hl_class" href="classsw_1_1FrameworkElement.html">FrameworkElement</a> *_targetElement;</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        std::unique_ptr&lt;Binding&gt; _innerBinding;</div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keyword">private</span>:</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <a class="code hl_class" href="classsw_1_1DataBinding.html">DataBinding</a>(<a class="code hl_class" href="classsw_1_1FrameworkElement.html">FrameworkElement</a> *<a class="code hl_class" href="classsw_1_1IValueConverter.html">targetElement</a>, <a class="code hl_class" href="classsw_1_1Binding.html">Binding</a> *<a class="code hl_class" href="classsw_1_1IValueConverter.html">binding</a>)</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>            : _targetElement(<a class="code hl_class" href="classsw_1_1IValueConverter.html">targetElement</a>), _innerBinding(<a class="code hl_class" href="classsw_1_1IValueConverter.html">binding</a>)</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        DataBinding(<a class="code hl_class" href="classsw_1_1FrameworkElement.html">FrameworkElement</a> *targetElement, <a class="code hl_class" href="classsw_1_1Binding.html">Binding</a> *binding)</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>            : _targetElement(targetElement), _innerBinding(binding)</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        {</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>            UpdateDataContextBinding();</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>            RegisterNotifications();</div>
@@ -126,62 +120,62 @@ $(document).ready(function(){initNavTree('DataBinding_8h_source.html',''); initR
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>            UnregisterNotifications();</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        }</div>
 </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span></div>
 <div class="foldopen" id="foldopen00049" data-start="{" data-end="}">
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#afa089b7f40160cc7ca8547f0ed05ddbe">   49</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1DataBinding.html#afa089b7f40160cc7ca8547f0ed05ddbe">UpdateTarget</a>()<span class="keyword"> override</span></div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="keyword">        </span>{</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>            <span class="keywordflow">return</span> _innerBinding-&gt;UpdateTarget();</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        }</div>
 </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span></div>
 <div class="foldopen" id="foldopen00058" data-start="{" data-end="}">
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#a38d951f6c4ec7a382a538e0e2dab9799">   58</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1DataBinding.html#a38d951f6c4ec7a382a538e0e2dab9799">UpdateSource</a>()<span class="keyword"> override</span></div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="keyword">        </span>{</div>
 <div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>            <span class="keywordflow">return</span> _innerBinding-&gt;UpdateSource();</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        }</div>
 </div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span></div>
 <div class="foldopen" id="foldopen00066" data-start="{" data-end="}">
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#a02499b5e3f9de479e09e6df17f3325a3">   66</a></span>        <span class="keyword">virtual</span> <a class="code hl_struct" href="structsw_1_1FieldId.html">FieldId</a> <a class="code hl_function" href="classsw_1_1DataBinding.html#a02499b5e3f9de479e09e6df17f3325a3">GetTargetPropertyId</a>()<span class="keyword"> const override</span></div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="keyword">        </span>{</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>            <span class="keywordflow">return</span> _innerBinding-&gt;GetTargetPropertyId();</div>
 <div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        }</div>
 </div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span></div>
 <div class="foldopen" id="foldopen00074" data-start="{" data-end="}">
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#abfe8f2b88559173078cd0df00669974a">   74</a></span>        <span class="keyword">virtual</span> <a class="code hl_struct" href="structsw_1_1FieldId.html">FieldId</a> <a class="code hl_function" href="classsw_1_1DataBinding.html#abfe8f2b88559173078cd0df00669974a">GetSourcePropertyId</a>()<span class="keyword"> const override</span></div>
 <div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="keyword">        </span>{</div>
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>            <span class="keywordflow">return</span> _innerBinding-&gt;GetSourcePropertyId();</div>
 <div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        }</div>
 </div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span></div>
 <div class="foldopen" id="foldopen00082" data-start="{" data-end="}">
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#a2a10131c7347aa6d45ee5f27513b5f40">   82</a></span>        <a class="code hl_enumeration" href="namespacesw.html#ab49c2fac99d3b8658a9e4a8f56f7daf5">BindingMode</a> <a class="code hl_function" href="classsw_1_1DataBinding.html#a2a10131c7347aa6d45ee5f27513b5f40">GetBindingMode</a>()<span class="keyword"> const</span></div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="keyword">        </span>{</div>
 <div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>            <span class="keywordflow">return</span> _innerBinding-&gt;GetBindingMode();</div>
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>        }</div>
 </div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span></div>
 <div class="foldopen" id="foldopen00090" data-start="{" data-end="}">
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#a0f3021549c09ef0d4cf73e9a7dcb717f">   90</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1DataBinding.html#a0f3021549c09ef0d4cf73e9a7dcb717f">SetBindingMode</a>(<a class="code hl_enumeration" href="namespacesw.html#ab49c2fac99d3b8658a9e4a8f56f7daf5">BindingMode</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">mode</a>)</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#a0f3021549c09ef0d4cf73e9a7dcb717f">   90</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1DataBinding.html#a0f3021549c09ef0d4cf73e9a7dcb717f">SetBindingMode</a>(<a class="code hl_enumeration" href="namespacesw.html#ab49c2fac99d3b8658a9e4a8f56f7daf5">BindingMode</a> mode)</div>
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        {</div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>            _innerBinding-&gt;SetBindingMode(<a class="code hl_class" href="classsw_1_1IValueConverter.html">mode</a>);</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>            _innerBinding-&gt;SetBindingMode(mode);</div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>        }</div>
 </div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span></div>
 <div class="foldopen" id="foldopen00099" data-start="{" data-end="}">
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#a7dd867f8625669f0353bbd3d79bf77dc">   99</a></span>        <a class="code hl_class" href="classsw_1_1FrameworkElement.html">FrameworkElement</a> *<a class="code hl_function" href="classsw_1_1DataBinding.html#a7dd867f8625669f0353bbd3d79bf77dc">GetTargetObject</a>()<span class="keyword"> const</span></div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="keyword">        </span>{</div>
 <div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>            <span class="keywordflow">return</span> _targetElement;</div>
 <div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>        }</div>
 </div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span></div>
 <div class="foldopen" id="foldopen00108" data-start="{" data-end="}">
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#aab22bd3be7ac786f0b471e6dcf182dde">  108</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1DataBinding.html#aab22bd3be7ac786f0b471e6dcf182dde">SetTargetObject</a>(<a class="code hl_class" href="classsw_1_1FrameworkElement.html">FrameworkElement</a> *<a class="code hl_class" href="classsw_1_1IValueConverter.html">element</a>)</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#aab22bd3be7ac786f0b471e6dcf182dde">  108</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1DataBinding.html#aab22bd3be7ac786f0b471e6dcf182dde">SetTargetObject</a>(<a class="code hl_class" href="classsw_1_1FrameworkElement.html">FrameworkElement</a> *element)</div>
 <div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        {</div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>            <span class="keywordflow">if</span> (_targetElement != <a class="code hl_class" href="classsw_1_1IValueConverter.html">element</a>) {</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>            <span class="keywordflow">if</span> (_targetElement != element) {</div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>                UnregisterNotifications();</div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>                _targetElement = <a class="code hl_class" href="classsw_1_1IValueConverter.html">element</a>;</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>                _targetElement = element;</div>
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>                UpdateDataContextBinding();</div>
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>                RegisterNotifications();</div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>            }</div>
@@ -196,39 +190,39 @@ $(document).ready(function(){initNavTree('DataBinding_8h_source.html',''); initR
 <div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>            }</div>
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>            _targetElement-&gt;<a class="code hl_variable" href="classsw_1_1INotifyObjectDead.html#a1fc7f2d5ecbba9397b05e05bbccb3f70">ObjectDead</a> +=</div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>                <a class="code hl_typedef" href="namespacesw.html#aab92e46942fae40080eb40f4657e029d">ObjectDeadEventHandler</a>(*<span class="keyword">this</span>, &amp;DataBinding::OnTargetElementDead);</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>                <a class="code hl_typedef" href="namespacesw.html#ac25de4edb23b49ae83096192112aae1d">ObjectDeadEventHandler</a>(*<span class="keyword">this</span>, &amp;DataBinding::OnTargetElementDead);</div>
 <div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span> </div>
 <div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>            _targetElement-&gt;<a class="code hl_variable" href="classsw_1_1FrameworkElement.html#a316adf470818d610d9a8d77f85178cb2">DataContextChanged</a> +=</div>
-<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>                <a class="code hl_typedef" href="namespacesw.html#ac164be0192986b2e97f47bac93081058">DataContextChangedEventHandler</a>(*<span class="keyword">this</span>, &amp;DataBinding::OnTargetElementDataContextChanged);</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>                <a class="code hl_typedef" href="namespacesw.html#a3ad40c83c243c3ad8fa08cb96e7867f4">DataContextChangedEventHandler</a>(*<span class="keyword">this</span>, &amp;DataBinding::OnTargetElementDataContextChanged);</div>
 <div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>        }</div>
-<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span> </div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span></div>
 <div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>        <span class="keywordtype">void</span> UnregisterNotifications()</div>
 <div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>        {</div>
 <div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>            <span class="keywordflow">if</span> (_targetElement == <span class="keyword">nullptr</span>) {</div>
 <div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>                <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>            }</div>
 <div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span> </div>
-<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>            _targetElement-&gt;<a class="code hl_variable" href="classsw_1_1INotifyObjectDead.html#a1fc7f2d5ecbba9397b05e05bbccb3f70">ObjectDead</a> -=</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>                <a class="code hl_typedef" href="namespacesw.html#aab92e46942fae40080eb40f4657e029d">ObjectDeadEventHandler</a>(*<span class="keyword">this</span>, &amp;DataBinding::OnTargetElementDead);</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>            _targetElement-&gt;ObjectDead -=</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>                <a class="code hl_typedef" href="namespacesw.html#ac25de4edb23b49ae83096192112aae1d">ObjectDeadEventHandler</a>(*<span class="keyword">this</span>, &amp;DataBinding::OnTargetElementDead);</div>
 <div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span> </div>
-<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>            _targetElement-&gt;<a class="code hl_variable" href="classsw_1_1FrameworkElement.html#a316adf470818d610d9a8d77f85178cb2">DataContextChanged</a> -=</div>
-<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>                <a class="code hl_typedef" href="namespacesw.html#ac164be0192986b2e97f47bac93081058">DataContextChangedEventHandler</a>(*<span class="keyword">this</span>, &amp;DataBinding::OnTargetElementDataContextChanged);</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>            _targetElement-&gt;DataContextChanged -=</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>                <a class="code hl_typedef" href="namespacesw.html#a3ad40c83c243c3ad8fa08cb96e7867f4">DataContextChangedEventHandler</a>(*<span class="keyword">this</span>, &amp;DataBinding::OnTargetElementDataContextChanged);</div>
 <div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>        }</div>
-<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span> </div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span></div>
 <div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>        <span class="keywordtype">void</span> UpdateDataContextBinding()</div>
 <div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>        {</div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>            <span class="keywordflow">if</span> (_targetElement == <span class="keyword">nullptr</span>) {</div>
 <div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>                _innerBinding-&gt;SetBindingObjects(<span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>            } <span class="keywordflow">else</span> {</div>
-<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>                _innerBinding-&gt;SetBindingObjects(_targetElement, _targetElement-&gt;<a class="code hl_variable" href="classsw_1_1FrameworkElement.html#ab77c416fec20b6a14e8723743b2f3d6a">CurrentDataContext</a>);</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>                _innerBinding-&gt;SetBindingObjects(_targetElement, _targetElement-&gt;CurrentDataContext);</div>
 <div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>            }</div>
 <div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>        }</div>
-<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span> </div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span></div>
 <div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>        <span class="keywordtype">void</span> OnTargetElementDead(INotifyObjectDead &amp;sender, EventArgs &amp;e)</div>
 <div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>        {</div>
 <div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>            <a class="code hl_function" href="classsw_1_1DataBinding.html#aab22bd3be7ac786f0b471e6dcf182dde">SetTargetObject</a>(<span class="keyword">nullptr</span>);</div>
 <div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>        }</div>
-<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span> </div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span></div>
 <div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>        <span class="keywordtype">void</span> OnTargetElementDataContextChanged(FrameworkElement &amp;sender, DataContextChangedEventArgs &amp;e)</div>
 <div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>        {</div>
 <div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>            UpdateDataContextBinding();</div>
@@ -236,94 +230,92 @@ $(document).ready(function(){initNavTree('DataBinding_8h_source.html',''); initR
 <div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span> </div>
 <div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    <span class="keyword">public</span>:</div>
 <div class="foldopen" id="foldopen00187" data-start="{" data-end="}">
-<div class="line"><a id="l00187" name="l00187"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#a77a1c1abaf7bcf1ea97c21a0898bce70">  187</a></span>        <span class="keyword">static</span> <a class="code hl_class" href="classsw_1_1DataBinding.html">DataBinding</a> *<a class="code hl_function" href="classsw_1_1DataBinding.html#a77a1c1abaf7bcf1ea97c21a0898bce70">Create</a>(<a class="code hl_class" href="classsw_1_1FrameworkElement.html">FrameworkElement</a> *<a class="code hl_class" href="classsw_1_1IValueConverter.html">targetElement</a>, <a class="code hl_class" href="classsw_1_1Binding.html">Binding</a> *<a class="code hl_class" href="classsw_1_1IValueConverter.html">binding</a>)</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#a77a1c1abaf7bcf1ea97c21a0898bce70">  187</a></span>        <span class="keyword">static</span> DataBinding *<a class="code hl_function" href="classsw_1_1DataBinding.html#a77a1c1abaf7bcf1ea97c21a0898bce70">Create</a>(<a class="code hl_class" href="classsw_1_1FrameworkElement.html">FrameworkElement</a> *targetElement, <a class="code hl_class" href="classsw_1_1Binding.html">Binding</a> *binding)</div>
 <div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>        {</div>
-<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>            <a class="code hl_class" href="classsw_1_1IValueConverter.html">assert</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">binding</a> != <span class="keyword">nullptr</span>);</div>
-<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> <a class="code hl_class" href="classsw_1_1DataBinding.html">DataBinding</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">targetElement</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">binding</a>);</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>            assert(binding != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> DataBinding(targetElement, binding);</div>
 <div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>        }</div>
 </div>
-<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span> </div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span></div>
 <div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>        <span class="keyword">template</span> &lt;</div>
-<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>            <span class="keyword">typename</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetObject</a>,</div>
-<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>            <span class="keyword">typename</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetProperty</a>,</div>
-<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>            <span class="keyword">typename</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceObject</a>,</div>
-<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>            <span class="keyword">typename</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceProperty</a>&gt;</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>            <span class="keyword">typename</span> TTargetObject,</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>            <span class="keyword">typename</span> TTargetProperty,</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>            <span class="keyword">typename</span> TSourceObject,</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>            <span class="keyword">typename</span> TSourceProperty&gt;</div>
 <div class="foldopen" id="foldopen00207" data-start="{" data-end="}">
-<div class="line"><a id="l00207" name="l00207"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#aeb3f4aef89ef5f5f445df97f2f6ff929">  207</a></span>        <span class="keyword">static</span> <span class="keyword">auto</span> <a class="code hl_function" href="classsw_1_1DataBinding.html#aeb3f4aef89ef5f5f445df97f2f6ff929">Create</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetProperty</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetObject</a>::*<a class="code hl_class" href="classsw_1_1IValueConverter.html">targetProperty</a>,</div>
-<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>                           <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceProperty</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceObject</a>::*<a class="code hl_class" href="classsw_1_1IValueConverter.html">sourceProperty</a>,</div>
-<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>                           <a class="code hl_enumeration" href="namespacesw.html#ab49c2fac99d3b8658a9e4a8f56f7daf5">BindingMode</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">mode</a>,</div>
-<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>                           <a class="code hl_class" href="classsw_1_1IValueConverter.html">IValueConverter</a>&lt;<a class="code hl_class" href="classsw_1_1IValueConverter.html">typename</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceProperty</a>::TValue, <a class="code hl_class" href="classsw_1_1IValueConverter.html">typename</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetProperty</a>::TValue&gt; *<a class="code hl_class" href="classsw_1_1IValueConverter.html">converter</a> = <a class="code hl_class" href="classsw_1_1IValueConverter.html">nullptr</a>)</div>
-<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>            -&gt; <a class="code hl_class" href="classsw_1_1IValueConverter.html">typename</a> std::<a class="code hl_class" href="classsw_1_1IValueConverter.html">enable_if</a>&lt;</div>
-<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>                <a class="code hl_struct" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt;<a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetProperty</a>&gt;::value &amp;&amp;</div>
-<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>                    <a class="code hl_struct" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt;<a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceProperty</a>&gt;::value &amp;&amp;</div>
-<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>                    std::<a class="code hl_class" href="classsw_1_1IValueConverter.html">is_base_of</a>&lt;<a class="code hl_class" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetObject</a>&gt;::value &amp;&amp;</div>
-<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>                    std::<a class="code hl_class" href="classsw_1_1IValueConverter.html">is_base_of</a>&lt;<a class="code hl_class" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceObject</a>&gt;::value &amp;&amp;</div>
-<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>                    <a class="code hl_struct" href="structsw_1_1BindingCastHelper.html">BindingCastHelper</a>&lt;<a class="code hl_class" href="classsw_1_1IValueConverter.html">typename</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceProperty</a>::TValue, <a class="code hl_class" href="classsw_1_1IValueConverter.html">typename</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetProperty</a>::TValue&gt;::value,</div>
-<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>                <a class="code hl_class" href="classsw_1_1DataBinding.html">DataBinding</a> *&gt;::type</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#aeb3f4aef89ef5f5f445df97f2f6ff929">  207</a></span>        <span class="keyword">static</span> <span class="keyword">auto</span> <a class="code hl_function" href="classsw_1_1DataBinding.html#aeb3f4aef89ef5f5f445df97f2f6ff929">Create</a>(TTargetProperty TTargetObject::*targetProperty,</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>                           TSourceProperty TSourceObject::*sourceProperty,</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>                           <a class="code hl_enumeration" href="namespacesw.html#ab49c2fac99d3b8658a9e4a8f56f7daf5">BindingMode</a> mode,</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>                           <a class="code hl_class" href="classsw_1_1IValueConverter.html">IValueConverter&lt;typename TSourceProperty::TValue, typename TTargetProperty::TValue&gt;</a> *converter = <span class="keyword">nullptr</span>)</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>            -&gt; <span class="keyword">typename</span> std::enable_if&lt;</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>                <a class="code hl_struct" href="structsw_1_1__IsProperty.html">_IsProperty&lt;TTargetProperty&gt;::value</a> &amp;&amp;</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>                    <a class="code hl_struct" href="structsw_1_1__IsProperty.html">_IsProperty&lt;TSourceProperty&gt;::value</a> &amp;&amp;</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>                    std::is_base_of&lt;DynamicObject, TTargetObject&gt;::value &amp;&amp;</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>                    std::is_base_of&lt;DynamicObject, TSourceObject&gt;::value &amp;&amp;</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>                    <a class="code hl_struct" href="structsw_1_1BindingCastHelper.html">BindingCastHelper&lt;typename TSourceProperty::TValue, typename TTargetProperty::TValue&gt;::value</a>,</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>                DataBinding *&gt;::type</div>
 <div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>        {</div>
-<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> <a class="code hl_class" href="classsw_1_1DataBinding.html">DataBinding</a>(<span class="keyword">nullptr</span>, Binding::Create(<a class="code hl_class" href="classsw_1_1IValueConverter.html">targetProperty</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">sourceProperty</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">mode</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">converter</a>));</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> DataBinding(<span class="keyword">nullptr</span>, Binding::Create(targetProperty, sourceProperty, mode, converter));</div>
 <div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>        }</div>
 </div>
-<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span> </div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span></div>
 <div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>        <span class="keyword">template</span> &lt;</div>
-<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>            <span class="keyword">typename</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetObject</a>,</div>
-<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>            <span class="keyword">typename</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetProperty</a>,</div>
-<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>            <span class="keyword">typename</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceObject</a>,</div>
-<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>            <span class="keyword">typename</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceProperty</a>&gt;</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>            <span class="keyword">typename</span> TTargetObject,</div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>            <span class="keyword">typename</span> TTargetProperty,</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>            <span class="keyword">typename</span> TSourceObject,</div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>            <span class="keyword">typename</span> TSourceProperty&gt;</div>
 <div class="foldopen" id="foldopen00236" data-start="{" data-end="}">
-<div class="line"><a id="l00236" name="l00236"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#aac1f8f365539be2210995d0006254807">  236</a></span>        <span class="keyword">static</span> <span class="keyword">auto</span> <a class="code hl_function" href="classsw_1_1DataBinding.html#aac1f8f365539be2210995d0006254807">Create</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetProperty</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetObject</a>::*<a class="code hl_class" href="classsw_1_1IValueConverter.html">targetProperty</a>,</div>
-<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>                           <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceProperty</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceObject</a>::*<a class="code hl_class" href="classsw_1_1IValueConverter.html">sourceProperty</a>,</div>
-<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>                           <a class="code hl_enumeration" href="namespacesw.html#ab49c2fac99d3b8658a9e4a8f56f7daf5">BindingMode</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">mode</a>,</div>
-<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>                           <a class="code hl_class" href="classsw_1_1IValueConverter.html">IValueConverter</a>&lt;<a class="code hl_class" href="classsw_1_1IValueConverter.html">typename</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceProperty</a>::TValue, <a class="code hl_class" href="classsw_1_1IValueConverter.html">typename</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetProperty</a>::TValue&gt; *<a class="code hl_class" href="classsw_1_1IValueConverter.html">converter</a>)</div>
-<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>            -&gt; <a class="code hl_class" href="classsw_1_1IValueConverter.html">typename</a> std::<a class="code hl_class" href="classsw_1_1IValueConverter.html">enable_if</a>&lt;</div>
-<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>                <a class="code hl_struct" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt;<a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetProperty</a>&gt;::value &amp;&amp;</div>
-<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>                    <a class="code hl_struct" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt;<a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceProperty</a>&gt;::value &amp;&amp;</div>
-<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>                    std::<a class="code hl_class" href="classsw_1_1IValueConverter.html">is_base_of</a>&lt;<a class="code hl_class" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetObject</a>&gt;::value &amp;&amp;</div>
-<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>                    std::<a class="code hl_class" href="classsw_1_1IValueConverter.html">is_base_of</a>&lt;<a class="code hl_class" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceObject</a>&gt;::value &amp;&amp;</div>
-<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>                    !<a class="code hl_struct" href="structsw_1_1BindingCastHelper.html">BindingCastHelper</a>&lt;<a class="code hl_class" href="classsw_1_1IValueConverter.html">typename</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TSourceProperty</a>::TValue, <a class="code hl_class" href="classsw_1_1IValueConverter.html">typename</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">TTargetProperty</a>::TValue&gt;::value,</div>
-<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>                <a class="code hl_class" href="classsw_1_1DataBinding.html">DataBinding</a> *&gt;::type</div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno"><a class="line" href="classsw_1_1DataBinding.html#aac1f8f365539be2210995d0006254807">  236</a></span>        <span class="keyword">static</span> <span class="keyword">auto</span> <a class="code hl_function" href="classsw_1_1DataBinding.html#aac1f8f365539be2210995d0006254807">Create</a>(TTargetProperty TTargetObject::*targetProperty,</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>                           TSourceProperty TSourceObject::*sourceProperty,</div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>                           <a class="code hl_enumeration" href="namespacesw.html#ab49c2fac99d3b8658a9e4a8f56f7daf5">BindingMode</a> mode,</div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>                           <a class="code hl_class" href="classsw_1_1IValueConverter.html">IValueConverter&lt;typename TSourceProperty::TValue, typename TTargetProperty::TValue&gt;</a> *converter)</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>            -&gt; <span class="keyword">typename</span> std::enable_if&lt;</div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>                <a class="code hl_struct" href="structsw_1_1__IsProperty.html">_IsProperty&lt;TTargetProperty&gt;::value</a> &amp;&amp;</div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>                    <a class="code hl_struct" href="structsw_1_1__IsProperty.html">_IsProperty&lt;TSourceProperty&gt;::value</a> &amp;&amp;</div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>                    std::is_base_of&lt;DynamicObject, TTargetObject&gt;::value &amp;&amp;</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>                    std::is_base_of&lt;DynamicObject, TSourceObject&gt;::value &amp;&amp;</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>                    !<a class="code hl_struct" href="structsw_1_1BindingCastHelper.html">BindingCastHelper&lt;typename TSourceProperty::TValue, typename TTargetProperty::TValue&gt;::value</a>,</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>                DataBinding *&gt;::type</div>
 <div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>        {</div>
-<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> <a class="code hl_class" href="classsw_1_1DataBinding.html">DataBinding</a>(<span class="keyword">nullptr</span>, Binding::Create(<a class="code hl_class" href="classsw_1_1IValueConverter.html">targetProperty</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">sourceProperty</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">mode</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">converter</a>));</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>            <span class="keywordflow">return</span> <span class="keyword">new</span> DataBinding(<span class="keyword">nullptr</span>, Binding::Create(targetProperty, sourceProperty, mode, converter));</div>
 <div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>        }</div>
 </div>
 <div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>    };</div>
 </div>
 <div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>}</div>
-<div class="ttc" id="aclasssw_1_1BindingBase_html"><div class="ttname"><a href="classsw_1_1BindingBase.html">sw::BindingBase</a></div><div class="ttdoc">数据绑定基类</div><div class="ttdef"><b>Definition</b> Binding.h:31</div></div>
-<div class="ttc" id="aclasssw_1_1Binding_html"><div class="ttname"><a href="classsw_1_1Binding.html">sw::Binding</a></div><div class="ttdoc">数据绑定类</div><div class="ttdef"><b>Definition</b> Binding.h:66</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html"><div class="ttname"><a href="classsw_1_1DataBinding.html">sw::DataBinding</a></div><div class="ttdoc">数据绑定，用于UI元素与DataContext之间的属性绑定</div><div class="ttdef"><b>Definition</b> DataBinding.h:11</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_a02499b5e3f9de479e09e6df17f3325a3"><div class="ttname"><a href="classsw_1_1DataBinding.html#a02499b5e3f9de479e09e6df17f3325a3">sw::DataBinding::GetTargetPropertyId</a></div><div class="ttdeci">virtual FieldId GetTargetPropertyId() const override</div><div class="ttdoc">获取目标属性ID</div><div class="ttdef"><b>Definition</b> DataBinding.h:66</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_a0f3021549c09ef0d4cf73e9a7dcb717f"><div class="ttname"><a href="classsw_1_1DataBinding.html#a0f3021549c09ef0d4cf73e9a7dcb717f">sw::DataBinding::SetBindingMode</a></div><div class="ttdeci">void SetBindingMode(BindingMode mode)</div><div class="ttdoc">设置绑定模式</div><div class="ttdef"><b>Definition</b> DataBinding.h:90</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_a2a10131c7347aa6d45ee5f27513b5f40"><div class="ttname"><a href="classsw_1_1DataBinding.html#a2a10131c7347aa6d45ee5f27513b5f40">sw::DataBinding::GetBindingMode</a></div><div class="ttdeci">BindingMode GetBindingMode() const</div><div class="ttdoc">获取绑定模式</div><div class="ttdef"><b>Definition</b> DataBinding.h:82</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_a38d951f6c4ec7a382a538e0e2dab9799"><div class="ttname"><a href="classsw_1_1DataBinding.html#a38d951f6c4ec7a382a538e0e2dab9799">sw::DataBinding::UpdateSource</a></div><div class="ttdeci">virtual bool UpdateSource() override</div><div class="ttdoc">更新源属性的值</div><div class="ttdef"><b>Definition</b> DataBinding.h:58</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_a3d7673db5f2a1eacfd6b1c5c7cc9cb75"><div class="ttname"><a href="classsw_1_1DataBinding.html#a3d7673db5f2a1eacfd6b1c5c7cc9cb75">sw::DataBinding::~DataBinding</a></div><div class="ttdeci">virtual ~DataBinding()</div><div class="ttdoc">析构函数</div><div class="ttdef"><b>Definition</b> DataBinding.h:40</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_a77a1c1abaf7bcf1ea97c21a0898bce70"><div class="ttname"><a href="classsw_1_1DataBinding.html#a77a1c1abaf7bcf1ea97c21a0898bce70">sw::DataBinding::Create</a></div><div class="ttdeci">static DataBinding * Create(FrameworkElement *targetElement, Binding *binding)</div><div class="ttdoc">创建数据绑定对象</div><div class="ttdef"><b>Definition</b> DataBinding.h:187</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_a7dd867f8625669f0353bbd3d79bf77dc"><div class="ttname"><a href="classsw_1_1DataBinding.html#a7dd867f8625669f0353bbd3d79bf77dc">sw::DataBinding::GetTargetObject</a></div><div class="ttdeci">FrameworkElement * GetTargetObject() const</div><div class="ttdoc">获取目标元素</div><div class="ttdef"><b>Definition</b> DataBinding.h:99</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_aab22bd3be7ac786f0b471e6dcf182dde"><div class="ttname"><a href="classsw_1_1DataBinding.html#aab22bd3be7ac786f0b471e6dcf182dde">sw::DataBinding::SetTargetObject</a></div><div class="ttdeci">void SetTargetObject(FrameworkElement *element)</div><div class="ttdoc">设置目标元素</div><div class="ttdef"><b>Definition</b> DataBinding.h:108</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_aac1f8f365539be2210995d0006254807"><div class="ttname"><a href="classsw_1_1DataBinding.html#aac1f8f365539be2210995d0006254807">sw::DataBinding::Create</a></div><div class="ttdeci">static auto Create(TTargetProperty TTargetObject::*targetProperty, TSourceProperty TSourceObject::*sourceProperty, BindingMode mode, IValueConverter&lt; typename TSourceProperty::TValue, typename TTargetProperty::TValue &gt; *converter) -&gt; typename std::enable_if&lt; _IsProperty&lt; TTargetProperty &gt;::value &amp;&amp;_IsProperty&lt; TSourceProperty &gt;::value &amp;&amp;std::is_base_of&lt; DynamicObject, TTargetObject &gt;::value &amp;&amp;std::is_base_of&lt; DynamicObject, TSourceObject &gt;::value &amp;&amp;!BindingCastHelper&lt; typename TSourceProperty::TValue, typename TTargetProperty::TValue &gt;::value, DataBinding * &gt;::type</div><div class="ttdoc">创建数据绑定对象</div><div class="ttdef"><b>Definition</b> DataBinding.h:236</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_abfe8f2b88559173078cd0df00669974a"><div class="ttname"><a href="classsw_1_1DataBinding.html#abfe8f2b88559173078cd0df00669974a">sw::DataBinding::GetSourcePropertyId</a></div><div class="ttdeci">virtual FieldId GetSourcePropertyId() const override</div><div class="ttdoc">获取源属性ID</div><div class="ttdef"><b>Definition</b> DataBinding.h:74</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_aeb3f4aef89ef5f5f445df97f2f6ff929"><div class="ttname"><a href="classsw_1_1DataBinding.html#aeb3f4aef89ef5f5f445df97f2f6ff929">sw::DataBinding::Create</a></div><div class="ttdeci">static auto Create(TTargetProperty TTargetObject::*targetProperty, TSourceProperty TSourceObject::*sourceProperty, BindingMode mode, IValueConverter&lt; typename TSourceProperty::TValue, typename TTargetProperty::TValue &gt; *converter=nullptr) -&gt; typename std::enable_if&lt; _IsProperty&lt; TTargetProperty &gt;::value &amp;&amp;_IsProperty&lt; TSourceProperty &gt;::value &amp;&amp;std::is_base_of&lt; DynamicObject, TTargetObject &gt;::value &amp;&amp;std::is_base_of&lt; DynamicObject, TSourceObject &gt;::value &amp;&amp;BindingCastHelper&lt; typename TSourceProperty::TValue, typename TTargetProperty::TValue &gt;::value, DataBinding * &gt;::type</div><div class="ttdoc">创建数据绑定对象</div><div class="ttdef"><b>Definition</b> DataBinding.h:207</div></div>
-<div class="ttc" id="aclasssw_1_1DataBinding_html_afa089b7f40160cc7ca8547f0ed05ddbe"><div class="ttname"><a href="classsw_1_1DataBinding.html#afa089b7f40160cc7ca8547f0ed05ddbe">sw::DataBinding::UpdateTarget</a></div><div class="ttdeci">virtual bool UpdateTarget() override</div><div class="ttdoc">更新目标属性的值</div><div class="ttdef"><b>Definition</b> DataBinding.h:49</div></div>
-<div class="ttc" id="aclasssw_1_1DynamicObject_html"><div class="ttname"><a href="classsw_1_1DynamicObject.html">sw::DynamicObject</a></div><div class="ttdoc">动态对象基类</div><div class="ttdef"><b>Definition</b> Reflection.h:27</div></div>
-<div class="ttc" id="aclasssw_1_1FrameworkElement_html"><div class="ttname"><a href="classsw_1_1FrameworkElement.html">sw::FrameworkElement</a></div><div class="ttdoc">框架元素类，提供数据上下文和绑定功能</div><div class="ttdef"><b>Definition</b> FrameworkElement.h:37</div></div>
-<div class="ttc" id="aclasssw_1_1FrameworkElement_html_a316adf470818d610d9a8d77f85178cb2"><div class="ttname"><a href="classsw_1_1FrameworkElement.html#a316adf470818d610d9a8d77f85178cb2">sw::FrameworkElement::DataContextChanged</a></div><div class="ttdeci">const Event&lt; DataContextChangedEventHandler &gt; DataContextChanged</div><div class="ttdoc">数据上下文改变时触发该事件</div><div class="ttdef"><b>Definition</b> FrameworkElement.h:63</div></div>
-<div class="ttc" id="aclasssw_1_1FrameworkElement_html_ab77c416fec20b6a14e8723743b2f3d6a"><div class="ttname"><a href="classsw_1_1FrameworkElement.html#ab77c416fec20b6a14e8723743b2f3d6a">sw::FrameworkElement::CurrentDataContext</a></div><div class="ttdeci">const ReadOnlyProperty&lt; DynamicObject * &gt; CurrentDataContext</div><div class="ttdoc">当前元素的有效数据上下文</div><div class="ttdef"><b>Definition</b> FrameworkElement.h:82</div></div>
-<div class="ttc" id="aclasssw_1_1INotifyObjectDead_html_a1fc7f2d5ecbba9397b05e05bbccb3f70"><div class="ttname"><a href="classsw_1_1INotifyObjectDead.html#a1fc7f2d5ecbba9397b05e05bbccb3f70">sw::INotifyObjectDead::ObjectDead</a></div><div class="ttdeci">const Event&lt; ObjectDeadEventHandler &gt; ObjectDead</div><div class="ttdoc">对象销毁时触发该事件</div><div class="ttdef"><b>Definition</b> INotifyObjectDead.h:25</div></div>
-<div class="ttc" id="aclasssw_1_1IValueConverter_html"><div class="ttname"><a href="classsw_1_1IValueConverter.html">sw::IValueConverter</a></div><div class="ttdoc">值转换器接口</div><div class="ttdef"><b>Definition</b> IValueConverter.h:14</div></div>
-<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>Definition</b> Alignment.h:4</div></div>
-<div class="ttc" id="anamespacesw_html_aab92e46942fae40080eb40f4657e029d"><div class="ttname"><a href="namespacesw.html#aab92e46942fae40080eb40f4657e029d">sw::ObjectDeadEventHandler</a></div><div class="ttdeci">EventHandler&lt; INotifyObjectDead &gt; ObjectDeadEventHandler</div><div class="ttdoc">对象销毁事件处理程序类型</div><div class="ttdef"><b>Definition</b> INotifyObjectDead.h:14</div></div>
-<div class="ttc" id="anamespacesw_html_ab49c2fac99d3b8658a9e4a8f56f7daf5"><div class="ttname"><a href="namespacesw.html#ab49c2fac99d3b8658a9e4a8f56f7daf5">sw::BindingMode</a></div><div class="ttdeci">BindingMode</div><div class="ttdoc">绑定模式枚举</div><div class="ttdef"><b>Definition</b> Binding.h:13</div></div>
-<div class="ttc" id="anamespacesw_html_ac164be0192986b2e97f47bac93081058"><div class="ttname"><a href="namespacesw.html#ac164be0192986b2e97f47bac93081058">sw::DataContextChangedEventHandler</a></div><div class="ttdeci">EventHandler&lt; FrameworkElement, DataContextChangedEventArgs &gt; DataContextChangedEventHandler</div><div class="ttdoc">数据上下文更改事件处理函数类型</div><div class="ttdef"><b>Definition</b> FrameworkElement.h:30</div></div>
-<div class="ttc" id="astructsw_1_1BindingCastHelper_html"><div class="ttname"><a href="structsw_1_1BindingCastHelper.html">sw::BindingCastHelper</a></div><div class="ttdoc">Binding默认转换辅助模板</div><div class="ttdef"><b>Definition</b> BindingCastHelper.h:20</div></div>
-<div class="ttc" id="astructsw_1_1FieldId_html"><div class="ttname"><a href="structsw_1_1FieldId.html">sw::FieldId</a></div><div class="ttdoc">表示字段的唯一标识符</div><div class="ttdef"><b>Definition</b> Reflection.h:1167</div></div>
-<div class="ttc" id="astructsw_1_1__IsProperty_html"><div class="ttname"><a href="structsw_1_1__IsProperty.html">sw::_IsProperty</a></div><div class="ttdoc">判断类型是否为属性的辅助模板</div><div class="ttdef"><b>Definition</b> Property.h:95</div></div>
+<div class="ttc" id="aclasssw_1_1BindingBase_html"><div class="ttname"><a href="classsw_1_1BindingBase.html">sw::BindingBase</a></div><div class="ttdoc">数据绑定基类</div><div class="ttdef"><b>定义</b> Binding.h:31</div></div>
+<div class="ttc" id="aclasssw_1_1Binding_html"><div class="ttname"><a href="classsw_1_1Binding.html">sw::Binding</a></div><div class="ttdoc">数据绑定类</div><div class="ttdef"><b>定义</b> Binding.h:66</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_a02499b5e3f9de479e09e6df17f3325a3"><div class="ttname"><a href="classsw_1_1DataBinding.html#a02499b5e3f9de479e09e6df17f3325a3">sw::DataBinding::GetTargetPropertyId</a></div><div class="ttdeci">virtual FieldId GetTargetPropertyId() const override</div><div class="ttdoc">获取目标属性ID</div><div class="ttdef"><b>定义</b> DataBinding.h:66</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_a0f3021549c09ef0d4cf73e9a7dcb717f"><div class="ttname"><a href="classsw_1_1DataBinding.html#a0f3021549c09ef0d4cf73e9a7dcb717f">sw::DataBinding::SetBindingMode</a></div><div class="ttdeci">void SetBindingMode(BindingMode mode)</div><div class="ttdoc">设置绑定模式</div><div class="ttdef"><b>定义</b> DataBinding.h:90</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_a2a10131c7347aa6d45ee5f27513b5f40"><div class="ttname"><a href="classsw_1_1DataBinding.html#a2a10131c7347aa6d45ee5f27513b5f40">sw::DataBinding::GetBindingMode</a></div><div class="ttdeci">BindingMode GetBindingMode() const</div><div class="ttdoc">获取绑定模式</div><div class="ttdef"><b>定义</b> DataBinding.h:82</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_a38d951f6c4ec7a382a538e0e2dab9799"><div class="ttname"><a href="classsw_1_1DataBinding.html#a38d951f6c4ec7a382a538e0e2dab9799">sw::DataBinding::UpdateSource</a></div><div class="ttdeci">virtual bool UpdateSource() override</div><div class="ttdoc">更新源属性的值</div><div class="ttdef"><b>定义</b> DataBinding.h:58</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_a3d7673db5f2a1eacfd6b1c5c7cc9cb75"><div class="ttname"><a href="classsw_1_1DataBinding.html#a3d7673db5f2a1eacfd6b1c5c7cc9cb75">sw::DataBinding::~DataBinding</a></div><div class="ttdeci">virtual ~DataBinding()</div><div class="ttdoc">析构函数</div><div class="ttdef"><b>定义</b> DataBinding.h:40</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_a77a1c1abaf7bcf1ea97c21a0898bce70"><div class="ttname"><a href="classsw_1_1DataBinding.html#a77a1c1abaf7bcf1ea97c21a0898bce70">sw::DataBinding::Create</a></div><div class="ttdeci">static DataBinding * Create(FrameworkElement *targetElement, Binding *binding)</div><div class="ttdoc">创建数据绑定对象</div><div class="ttdef"><b>定义</b> DataBinding.h:187</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_a7dd867f8625669f0353bbd3d79bf77dc"><div class="ttname"><a href="classsw_1_1DataBinding.html#a7dd867f8625669f0353bbd3d79bf77dc">sw::DataBinding::GetTargetObject</a></div><div class="ttdeci">FrameworkElement * GetTargetObject() const</div><div class="ttdoc">获取目标元素</div><div class="ttdef"><b>定义</b> DataBinding.h:99</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_aab22bd3be7ac786f0b471e6dcf182dde"><div class="ttname"><a href="classsw_1_1DataBinding.html#aab22bd3be7ac786f0b471e6dcf182dde">sw::DataBinding::SetTargetObject</a></div><div class="ttdeci">void SetTargetObject(FrameworkElement *element)</div><div class="ttdoc">设置目标元素</div><div class="ttdef"><b>定义</b> DataBinding.h:108</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_aac1f8f365539be2210995d0006254807"><div class="ttname"><a href="classsw_1_1DataBinding.html#aac1f8f365539be2210995d0006254807">sw::DataBinding::Create</a></div><div class="ttdeci">static auto Create(TTargetProperty TTargetObject::*targetProperty, TSourceProperty TSourceObject::*sourceProperty, BindingMode mode, IValueConverter&lt; typename TSourceProperty::TValue, typename TTargetProperty::TValue &gt; *converter) -&gt; typename std::enable_if&lt; _IsProperty&lt; TTargetProperty &gt;::value &amp;&amp;_IsProperty&lt; TSourceProperty &gt;::value &amp;&amp;std::is_base_of&lt; DynamicObject, TTargetObject &gt;::value &amp;&amp;std::is_base_of&lt; DynamicObject, TSourceObject &gt;::value &amp;&amp;!BindingCastHelper&lt; typename TSourceProperty::TValue, typename TTargetProperty::TValue &gt;::value, DataBinding * &gt;::type</div><div class="ttdoc">创建数据绑定对象</div><div class="ttdef"><b>定义</b> DataBinding.h:236</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_abfe8f2b88559173078cd0df00669974a"><div class="ttname"><a href="classsw_1_1DataBinding.html#abfe8f2b88559173078cd0df00669974a">sw::DataBinding::GetSourcePropertyId</a></div><div class="ttdeci">virtual FieldId GetSourcePropertyId() const override</div><div class="ttdoc">获取源属性ID</div><div class="ttdef"><b>定义</b> DataBinding.h:74</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_aeb3f4aef89ef5f5f445df97f2f6ff929"><div class="ttname"><a href="classsw_1_1DataBinding.html#aeb3f4aef89ef5f5f445df97f2f6ff929">sw::DataBinding::Create</a></div><div class="ttdeci">static auto Create(TTargetProperty TTargetObject::*targetProperty, TSourceProperty TSourceObject::*sourceProperty, BindingMode mode, IValueConverter&lt; typename TSourceProperty::TValue, typename TTargetProperty::TValue &gt; *converter=nullptr) -&gt; typename std::enable_if&lt; _IsProperty&lt; TTargetProperty &gt;::value &amp;&amp;_IsProperty&lt; TSourceProperty &gt;::value &amp;&amp;std::is_base_of&lt; DynamicObject, TTargetObject &gt;::value &amp;&amp;std::is_base_of&lt; DynamicObject, TSourceObject &gt;::value &amp;&amp;BindingCastHelper&lt; typename TSourceProperty::TValue, typename TTargetProperty::TValue &gt;::value, DataBinding * &gt;::type</div><div class="ttdoc">创建数据绑定对象</div><div class="ttdef"><b>定义</b> DataBinding.h:207</div></div>
+<div class="ttc" id="aclasssw_1_1DataBinding_html_afa089b7f40160cc7ca8547f0ed05ddbe"><div class="ttname"><a href="classsw_1_1DataBinding.html#afa089b7f40160cc7ca8547f0ed05ddbe">sw::DataBinding::UpdateTarget</a></div><div class="ttdeci">virtual bool UpdateTarget() override</div><div class="ttdoc">更新目标属性的值</div><div class="ttdef"><b>定义</b> DataBinding.h:49</div></div>
+<div class="ttc" id="aclasssw_1_1FrameworkElement_html"><div class="ttname"><a href="classsw_1_1FrameworkElement.html">sw::FrameworkElement</a></div><div class="ttdoc">框架元素类，提供数据上下文和绑定功能</div><div class="ttdef"><b>定义</b> FrameworkElement.h:37</div></div>
+<div class="ttc" id="aclasssw_1_1FrameworkElement_html_a316adf470818d610d9a8d77f85178cb2"><div class="ttname"><a href="classsw_1_1FrameworkElement.html#a316adf470818d610d9a8d77f85178cb2">sw::FrameworkElement::DataContextChanged</a></div><div class="ttdeci">const Event&lt; DataContextChangedEventHandler &gt; DataContextChanged</div><div class="ttdoc">数据上下文改变时触发该事件</div><div class="ttdef"><b>定义</b> FrameworkElement.h:63</div></div>
+<div class="ttc" id="aclasssw_1_1INotifyObjectDead_html_a1fc7f2d5ecbba9397b05e05bbccb3f70"><div class="ttname"><a href="classsw_1_1INotifyObjectDead.html#a1fc7f2d5ecbba9397b05e05bbccb3f70">sw::INotifyObjectDead::ObjectDead</a></div><div class="ttdeci">const Event&lt; ObjectDeadEventHandler &gt; ObjectDead</div><div class="ttdoc">对象销毁时触发该事件</div><div class="ttdef"><b>定义</b> INotifyObjectDead.h:25</div></div>
+<div class="ttc" id="aclasssw_1_1IValueConverter_html"><div class="ttname"><a href="classsw_1_1IValueConverter.html">sw::IValueConverter</a></div><div class="ttdoc">值转换器接口</div><div class="ttdef"><b>定义</b> IValueConverter.h:14</div></div>
+<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>定义</b> Alignment.h:4</div></div>
+<div class="ttc" id="anamespacesw_html_a3ad40c83c243c3ad8fa08cb96e7867f4"><div class="ttname"><a href="namespacesw.html#a3ad40c83c243c3ad8fa08cb96e7867f4">sw::DataContextChangedEventHandler</a></div><div class="ttdeci">EventHandler&lt; FrameworkElement, DataContextChangedEventArgs &gt; DataContextChangedEventHandler</div><div class="ttdoc">数据上下文更改事件处理函数类型</div><div class="ttdef"><b>定义</b> FrameworkElement.h:29</div></div>
+<div class="ttc" id="anamespacesw_html_ab49c2fac99d3b8658a9e4a8f56f7daf5"><div class="ttname"><a href="namespacesw.html#ab49c2fac99d3b8658a9e4a8f56f7daf5">sw::BindingMode</a></div><div class="ttdeci">BindingMode</div><div class="ttdoc">绑定模式枚举</div><div class="ttdef"><b>定义</b> Binding.h:13</div></div>
+<div class="ttc" id="anamespacesw_html_ac25de4edb23b49ae83096192112aae1d"><div class="ttname"><a href="namespacesw.html#ac25de4edb23b49ae83096192112aae1d">sw::ObjectDeadEventHandler</a></div><div class="ttdeci">EventHandler&lt; INotifyObjectDead &gt; ObjectDeadEventHandler</div><div class="ttdoc">对象销毁事件处理程序类型</div><div class="ttdef"><b>定义</b> INotifyObjectDead.h:13</div></div>
+<div class="ttc" id="astructsw_1_1BindingCastHelper_html"><div class="ttname"><a href="structsw_1_1BindingCastHelper.html">sw::BindingCastHelper</a></div><div class="ttdoc">Binding默认转换辅助模板</div><div class="ttdef"><b>定义</b> BindingCastHelper.h:20</div></div>
+<div class="ttc" id="astructsw_1_1FieldId_html"><div class="ttname"><a href="structsw_1_1FieldId.html">sw::FieldId</a></div><div class="ttdoc">表示字段的唯一标识符</div><div class="ttdef"><b>定义</b> Reflection.h:1167</div></div>
+<div class="ttc" id="astructsw_1_1__IsProperty_html"><div class="ttname"><a href="structsw_1_1__IsProperty.html">sw::_IsProperty</a></div><div class="ttdoc">判断类型是否为属性的辅助模板</div><div class="ttdef"><b>定义</b> Property.h:95</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_01fcd3835fb4e7d9331b722d86291b65.html">sw</a></li><li class="navelem"><a class="el" href="dir_ed5f6ece24ffcc4307a76d27c2494db3.html">inc</a></li><li class="navelem"><b>DataBinding.h</b></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><b>sw</b></li><li class="navelem"><b>inc</b></li><li class="navelem"><b>DataBinding.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

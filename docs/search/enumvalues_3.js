@@ -23,7 +23,7 @@ var searchData=
   ['decorative_20',['Decorative',['../namespacesw.html#a566edd50626539faf757d437dcc2e5e8ac830fbfb2e5085792d8abe7553533b1e',1,'sw']]],
   ['deeppink_21',['DeepPink',['../namespacesw.html#aa971d1c6faca9536f660056782c49f19ab4fe342f44f5359f9ee0a3a4319e239f',1,'sw']]],
   ['deepskyblue_22',['DeepSkyBlue',['../namespacesw.html#aa971d1c6faca9536f660056782c49f19a13fc0b1c9f0187ed4eb2f99508626207',1,'sw']]],
-  ['default_23',['default',['../namespacesw.html#ae74d5219af14bfa850d533c3c7c5156ea7a1920d61156abc05a60135aefe8bc67',1,'sw::Default'],['../namespacesw.html#a5be2499bb0599c8050838b662e8e5fa1a7a1920d61156abc05a60135aefe8bc67',1,'sw::Default'],['../namespacesw.html#a3b3eb9af7de875f9a8e53ef146a9bd9ca7a1920d61156abc05a60135aefe8bc67',1,'sw::Default'],['../namespacesw.html#a3c584bc6111208cf86395d10d790d412a7a1920d61156abc05a60135aefe8bc67',1,'sw::Default']]],
+  ['default_23',['Default',['../namespacesw.html#ae74d5219af14bfa850d533c3c7c5156ea7a1920d61156abc05a60135aefe8bc67',1,'sw::Default'],['../namespacesw.html#a5be2499bb0599c8050838b662e8e5fa1a7a1920d61156abc05a60135aefe8bc67',1,'sw::Default'],['../namespacesw.html#a3b3eb9af7de875f9a8e53ef146a9bd9ca7a1920d61156abc05a60135aefe8bc67',1,'sw::Default'],['../namespacesw.html#a3c584bc6111208cf86395d10d790d412a7a1920d61156abc05a60135aefe8bc67',1,'sw::Default']]],
   ['defaultprecis_24',['DefaultPrecis',['../namespacesw.html#abb93f424c1675e2e2d7722e4af00264fa58521a1391390455280d4ea61473f0a1',1,'sw']]],
   ['delete_25',['Delete',['../namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0af2a6c498fb90ee345d997f888fce3b18',1,'sw']]],
   ['demibold_26',['DemiBold',['../namespacesw.html#aa339b1447a18854cd65020a0f25543faa0e73ea484cb5ebe394f2c1ff013e5879',1,'sw']]],
@@ -33,7 +33,7 @@ var searchData=
   ['divide_30',['Divide',['../namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a0b914e196182d02615487e9793ecff3d',1,'sw']]],
   ['dodgerblue_31',['DodgerBlue',['../namespacesw.html#aa971d1c6faca9536f660056782c49f19a14c99de4b8f6ed71efd50e28fab3eeca',1,'sw']]],
   ['dontaddtorecent_32',['DontAddTorecent',['../namespacesw.html#ac4dcf0d2a487e02ca4fca93d1bbe33fba9f696c6d48abb1b369b539eff69e5cec',1,'sw']]],
-  ['dontcare_33',['dontcare',['../namespacesw.html#aa339b1447a18854cd65020a0f25543faa60a3629ef6a8f991f45d7a85f2458544',1,'sw::DontCare'],['../namespacesw.html#a566edd50626539faf757d437dcc2e5e8a60a3629ef6a8f991f45d7a85f2458544',1,'sw::DontCare']]],
+  ['dontcare_33',['DontCare',['../namespacesw.html#aa339b1447a18854cd65020a0f25543faa60a3629ef6a8f991f45d7a85f2458544',1,'sw::DontCare'],['../namespacesw.html#a566edd50626539faf757d437dcc2e5e8a60a3629ef6a8f991f45d7a85f2458544',1,'sw::DontCare']]],
   ['dontgobelowdomain_34',['DontGoBelowDomain',['../namespacesw.html#ae701cae891e27ca058472a7c58e77f2ba88e2ad84fea5e668d7e760b811003925',1,'sw']]],
   ['down_35',['Down',['../namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a08a38277b0309070706f6652eeae9a53',1,'sw']]],
   ['draft_36',['Draft',['../namespacesw.html#a3b3eb9af7de875f9a8e53ef146a9bd9caf03ab16cd58372c77ba45a3d9a5a1cb9',1,'sw']]]

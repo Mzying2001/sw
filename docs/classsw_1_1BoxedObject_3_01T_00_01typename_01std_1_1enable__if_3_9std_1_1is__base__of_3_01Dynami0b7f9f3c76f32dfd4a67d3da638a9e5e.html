@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: sw::BoxedObject&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; DynamicObject, T &gt;::value &gt;::type &gt; 模板类 参考</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html','','classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami20a7bcbf7923043fb2c9a94615b0ec9e'); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,189 +88,145 @@ $(document).ready(function(){initNavTree('classsw_1_1BoxedObject_3_01T_00_01type
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#nested-classes">类</a> &#124;
-<a href="#pub-methods">Public 成员函数</a> &#124;
-<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
-<a href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami20a7bcbf7923043fb2c9a94615b0ec9e.html">所有成员列表</a>  </div>
-  <div class="headertitle"><div class="title">sw::BoxedObject&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; DynamicObject, T &gt;::value &gt;::type &gt; 模板类 参考<span class="mlabels"><span class="mlabel">final</span></span></div></div>
+  <div class="headertitle"><div class="title">sw::BoxedObject&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; DynamicObject, T &gt;::value &gt;::type &gt; 模板类 参考<span class="mlabels"><span class="mlabel final">final</span></span></div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>装箱对象，用于将任意类型封装为DynamicObject对象  
- <a href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#details">更多...</a></p>
+ <a href="#details">更多...</a></p>
 
 <p><code>#include &lt;<a class="el" href="Reflection_8h_source.html">Reflection.h</a>&gt;</code></p>
 <div class="dynheader">
 类 sw::BoxedObject&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; DynamicObject, T &gt;::value &gt;::type &gt; 继承关系图:</div>
 <div class="dyncontent">
  <div class="center">
-  <img src="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.png" usemap="#sw::BoxedObject_3C_20T_2C_20typename_20std::enable_5Fif_3C_21std::is_5Fbase_5Fof_3C_20DynamicObject_2C_20T_20_3E::value_20_3E::type_20_3E_map" alt=""/>
-  <map id="sw::BoxedObject_3C_20T_2C_20typename_20std::enable_5Fif_3C_21std::is_5Fbase_5Fof_3C_20DynamicObject_2C_20T_20_3E::value_20_3E::type_20_3E_map" name="sw::BoxedObject_3C_20T_2C_20typename_20std::enable_5Fif_3C_21std::is_5Fbase_5Fof_3C_20DynamicObject_2C_20T_20_3E::value_20_3E::type_20_3E_map">
+  <img src="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.png" usemap="#sw_3A_3ABoxedObject_3C_20T_2C_20typename_20std_3A_3Aenable_5Fif_3C_21std_3A_3Ais_5Fbase_5Fof_3C_20DynamicObject_2C_20T_20_3E_3A_3Avalue_20_3E_3A_3Atype_20_3E_map" alt=""/>
+  <map id="sw_3A_3ABoxedObject_3C_20T_2C_20typename_20std_3A_3Aenable_5Fif_3C_21std_3A_3Ais_5Fbase_5Fof_3C_20DynamicObject_2C_20T_20_3E_3A_3Avalue_20_3E_3A_3Atype_20_3E_map" name="sw_3A_3ABoxedObject_3C_20T_2C_20typename_20std_3A_3Aenable_5Fif_3C_21std_3A_3Ais_5Fbase_5Fof_3C_20DynamicObject_2C_20T_20_3E_3A_3Avalue_20_3E_3A_3Atype_20_3E_map">
 <area href="classsw_1_1DynamicObject.html" title="动态对象基类" alt="sw::DynamicObject" shape="rect" coords="0,0,576,24"/>
   </map>
 </div></div>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public 成员函数</h2></td></tr>
 <tr class="memitem:a431646ac069ff2e969c057cce6ed3952" id="r_a431646ac069ff2e969c057cce6ed3952"><td class="memTemplParams" colspan="2">template&lt;typename... Args&gt; </td></tr>
-<tr class="memitem:a431646ac069ff2e969c057cce6ed3952"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#a431646ac069ff2e969c057cce6ed3952">BoxedObject</a> (<a class="el" href="classsw_1_1IValueConverter.html">Args</a> &amp;&amp;...<a class="el" href="classsw_1_1IValueConverter.html">args</a>)</td></tr>
+<tr class="memitem:a431646ac069ff2e969c057cce6ed3952 template"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a431646ac069ff2e969c057cce6ed3952">BoxedObject</a> (Args &amp;&amp;...args)</td></tr>
 <tr class="memdesc:a431646ac069ff2e969c057cce6ed3952"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造值类型的装箱对象  <br /></td></tr>
-<tr class="separator:a431646ac069ff2e969c057cce6ed3952"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad398d5377538aede4236f5fcc602d382" id="r_ad398d5377538aede4236f5fcc602d382"><td class="memItemLeft" align="right" valign="top"><a id="ad398d5377538aede4236f5fcc602d382" name="ad398d5377538aede4236f5fcc602d382"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">virtual</a>&#160;</td><td class="memItemRight" valign="bottom"><b>~BoxedObject</b> ()</td></tr>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~BoxedObject</b> ()</td></tr>
 <tr class="memdesc:ad398d5377538aede4236f5fcc602d382"><td class="mdescLeft">&#160;</td><td class="mdescRight">析构函数 <br /></td></tr>
-<tr class="separator:ad398d5377538aede4236f5fcc602d382"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a072f73f8546eb3efb3d7c3240fabf7fd" id="r_a072f73f8546eb3efb3d7c3240fabf7fd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#a072f73f8546eb3efb3d7c3240fabf7fd">BoxedObject</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">other</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a>(std::is_nothrow_copy_constructible&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value)</td></tr>
+<tr class="memitem:a072f73f8546eb3efb3d7c3240fabf7fd" id="r_a072f73f8546eb3efb3d7c3240fabf7fd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a072f73f8546eb3efb3d7c3240fabf7fd">BoxedObject</a> (const BoxedObject &amp;other) noexcept(std::is_nothrow_copy_constructible&lt; T &gt;::value)</td></tr>
 <tr class="memdesc:a072f73f8546eb3efb3d7c3240fabf7fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">拷贝构造函数  <br /></td></tr>
-<tr class="separator:a072f73f8546eb3efb3d7c3240fabf7fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a152e38aae0d405deab23ba8a657c461a" id="r_a152e38aae0d405deab23ba8a657c461a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#a152e38aae0d405deab23ba8a657c461a">BoxedObject</a> (<a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a> &amp;&amp;<a class="el" href="classsw_1_1IValueConverter.html">other</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a>(std::is_nothrow_move_constructible&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value)</td></tr>
+<tr class="memitem:a152e38aae0d405deab23ba8a657c461a" id="r_a152e38aae0d405deab23ba8a657c461a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a152e38aae0d405deab23ba8a657c461a">BoxedObject</a> (BoxedObject &amp;&amp;other) noexcept(std::is_nothrow_move_constructible&lt; T &gt;::value)</td></tr>
 <tr class="memdesc:a152e38aae0d405deab23ba8a657c461a"><td class="mdescLeft">&#160;</td><td class="mdescRight">移动构造函数  <br /></td></tr>
-<tr class="separator:a152e38aae0d405deab23ba8a657c461a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae7a9e57f139ddaa01d50f30f9085f089" id="r_ae7a9e57f139ddaa01d50f30f9085f089"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#ae7a9e57f139ddaa01d50f30f9085f089">operator=</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">other</a>)</td></tr>
+<tr class="memitem:ae7a9e57f139ddaa01d50f30f9085f089" id="r_ae7a9e57f139ddaa01d50f30f9085f089"><td class="memItemLeft" align="right" valign="top">BoxedObject &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7a9e57f139ddaa01d50f30f9085f089">operator=</a> (const BoxedObject &amp;other)</td></tr>
 <tr class="memdesc:ae7a9e57f139ddaa01d50f30f9085f089"><td class="mdescLeft">&#160;</td><td class="mdescRight">拷贝赋值运算符  <br /></td></tr>
-<tr class="separator:ae7a9e57f139ddaa01d50f30f9085f089"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9fbea8123c0a3a932ab1a07699b551e0" id="r_a9fbea8123c0a3a932ab1a07699b551e0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#a9fbea8123c0a3a932ab1a07699b551e0">operator=</a> (<a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a> &amp;&amp;<a class="el" href="classsw_1_1IValueConverter.html">other</a>)</td></tr>
+<tr class="memitem:a9fbea8123c0a3a932ab1a07699b551e0" id="r_a9fbea8123c0a3a932ab1a07699b551e0"><td class="memItemLeft" align="right" valign="top">BoxedObject &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9fbea8123c0a3a932ab1a07699b551e0">operator=</a> (BoxedObject &amp;&amp;other)</td></tr>
 <tr class="memdesc:a9fbea8123c0a3a932ab1a07699b551e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">移动赋值运算符  <br /></td></tr>
-<tr class="separator:a9fbea8123c0a3a932ab1a07699b551e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a93916779f3a55665e0e5ef4ee3a537e7" id="r_a93916779f3a55665e0e5ef4ee3a537e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#a93916779f3a55665e0e5ef4ee3a537e7">IsRef</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a93916779f3a55665e0e5ef4ee3a537e7" id="r_a93916779f3a55665e0e5ef4ee3a537e7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93916779f3a55665e0e5ef4ee3a537e7">IsRef</a> () const noexcept</td></tr>
 <tr class="memdesc:a93916779f3a55665e0e5ef4ee3a537e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断当前装箱对象是否为引用类型  <br /></td></tr>
-<tr class="separator:a93916779f3a55665e0e5ef4ee3a537e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac20d355ecbd6beb4bbb354a11535aa55" id="r_ac20d355ecbd6beb4bbb354a11535aa55"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#ac20d355ecbd6beb4bbb354a11535aa55">IsNullRef</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:ac20d355ecbd6beb4bbb354a11535aa55" id="r_ac20d355ecbd6beb4bbb354a11535aa55"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac20d355ecbd6beb4bbb354a11535aa55">IsNullRef</a> () const noexcept</td></tr>
 <tr class="memdesc:ac20d355ecbd6beb4bbb354a11535aa55"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断当前装箱对象是否为空引用  <br /></td></tr>
-<tr class="separator:ac20d355ecbd6beb4bbb354a11535aa55"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8e8451b7c8c9b9cab8d2784cde08b4a2" id="r_a8e8451b7c8c9b9cab8d2784cde08b4a2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#a8e8451b7c8c9b9cab8d2784cde08b4a2">HasValue</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a8e8451b7c8c9b9cab8d2784cde08b4a2" id="r_a8e8451b7c8c9b9cab8d2784cde08b4a2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e8451b7c8c9b9cab8d2784cde08b4a2">HasValue</a> () const noexcept</td></tr>
 <tr class="memdesc:a8e8451b7c8c9b9cab8d2784cde08b4a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断当前装箱对象是否包含有效值  <br /></td></tr>
-<tr class="separator:a8e8451b7c8c9b9cab8d2784cde08b4a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a284c3ceaeecb198609cf0d48b95f5f9c" id="r_a284c3ceaeecb198609cf0d48b95f5f9c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#a284c3ceaeecb198609cf0d48b95f5f9c">Unbox</a> () <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a284c3ceaeecb198609cf0d48b95f5f9c" id="r_a284c3ceaeecb198609cf0d48b95f5f9c"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a284c3ceaeecb198609cf0d48b95f5f9c">Unbox</a> () noexcept</td></tr>
 <tr class="memdesc:a284c3ceaeecb198609cf0d48b95f5f9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取装箱对象中的值  <br /></td></tr>
-<tr class="separator:a284c3ceaeecb198609cf0d48b95f5f9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ada691c9d225062b43d5b5ad3390a0600" id="r_ada691c9d225062b43d5b5ad3390a0600"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#ada691c9d225062b43d5b5ad3390a0600">Unbox</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:ada691c9d225062b43d5b5ad3390a0600" id="r_ada691c9d225062b43d5b5ad3390a0600"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada691c9d225062b43d5b5ad3390a0600">Unbox</a> () const noexcept</td></tr>
 <tr class="memdesc:ada691c9d225062b43d5b5ad3390a0600"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取装箱对象中的值  <br /></td></tr>
-<tr class="separator:ada691c9d225062b43d5b5ad3390a0600"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="inherit_header pub_methods_classsw_1_1DynamicObject"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classsw_1_1DynamicObject')"><img src="closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="classsw_1_1DynamicObject.html">sw::DynamicObject</a></td></tr>
+<tr class="inherit_header pub_methods_classsw_1_1DynamicObject"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classsw_1_1DynamicObject')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public 成员函数 继承自 <a class="el" href="classsw_1_1DynamicObject.html">sw::DynamicObject</a></td></tr>
 <tr class="memitem:ada115a99218f4336685fbb6a7c4b71f7 inherit pub_methods_classsw_1_1DynamicObject" id="r_ada115a99218f4336685fbb6a7c4b71f7"><td class="memItemLeft" align="right" valign="top">
-&#160;</td><td class="memItemRight" valign="bottom"><b>DynamicObject</b> () <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+&#160;</td><td class="memItemRight" valign="bottom"><b>DynamicObject</b> () noexcept</td></tr>
 <tr class="memdesc:ada115a99218f4336685fbb6a7c4b71f7 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">默认构造函数 <br /></td></tr>
-<tr class="separator:ada115a99218f4336685fbb6a7c4b71f7 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a90071aaa312791e8fb64c4dd4c601f31 inherit pub_methods_classsw_1_1DynamicObject" id="r_a90071aaa312791e8fb64c4dd4c601f31"><td class="memItemLeft" align="right" valign="top">
-<a class="el" href="classsw_1_1IValueConverter.html">virtual</a>&#160;</td><td class="memItemRight" valign="bottom"><b>~DynamicObject</b> ()</td></tr>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~DynamicObject</b> ()</td></tr>
 <tr class="memdesc:a90071aaa312791e8fb64c4dd4c601f31 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">析构函数 <br /></td></tr>
-<tr class="separator:a90071aaa312791e8fb64c4dd4c601f31 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae60438349991563193cab03dc1af4875 inherit pub_methods_classsw_1_1DynamicObject" id="r_ae60438349991563193cab03dc1af4875"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#ae60438349991563193cab03dc1af4875">IsBoxedObject</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:ae60438349991563193cab03dc1af4875 inherit pub_methods_classsw_1_1DynamicObject" id="r_ae60438349991563193cab03dc1af4875"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#ae60438349991563193cab03dc1af4875">IsBoxedObject</a> () const noexcept</td></tr>
 <tr class="memdesc:ae60438349991563193cab03dc1af4875 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断对象是否为装箱对象  <br /></td></tr>
-<tr class="separator:ae60438349991563193cab03dc1af4875 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a69da399b726fd71ca62d1717209314e4 inherit pub_methods_classsw_1_1DynamicObject" id="r_a69da399b726fd71ca62d1717209314e4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a69da399b726fd71ca62d1717209314e4">ReferenceEquals</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">other</a>) <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a69da399b726fd71ca62d1717209314e4 inherit pub_methods_classsw_1_1DynamicObject" id="r_a69da399b726fd71ca62d1717209314e4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a69da399b726fd71ca62d1717209314e4">ReferenceEquals</a> (const <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> &amp;other) const noexcept</td></tr>
 <tr class="memdesc:a69da399b726fd71ca62d1717209314e4 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断与另一DynamicObject是否引用同一对象  <br /></td></tr>
-<tr class="separator:a69da399b726fd71ca62d1717209314e4 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a38fecdbce0a9e7c2672cdd0eea2537a0 inherit pub_methods_classsw_1_1DynamicObject" id="r_a38fecdbce0a9e7c2672cdd0eea2537a0"><td class="memItemLeft" align="right" valign="top">std::type_index&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a38fecdbce0a9e7c2672cdd0eea2537a0">GetType</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a38fecdbce0a9e7c2672cdd0eea2537a0 inherit pub_methods_classsw_1_1DynamicObject" id="r_a38fecdbce0a9e7c2672cdd0eea2537a0"><td class="memItemLeft" align="right" valign="top">std::type_index&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a38fecdbce0a9e7c2672cdd0eea2537a0">GetType</a> () const noexcept</td></tr>
 <tr class="memdesc:a38fecdbce0a9e7c2672cdd0eea2537a0 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取对象的类型信息  <br /></td></tr>
-<tr class="separator:a38fecdbce0a9e7c2672cdd0eea2537a0 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acb57fde90efb426823b9fc4a2b0e1465 inherit pub_methods_classsw_1_1DynamicObject" id="r_acb57fde90efb426823b9fc4a2b0e1465"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:acb57fde90efb426823b9fc4a2b0e1465 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#acb57fde90efb426823b9fc4a2b0e1465">IsType</a> (<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> **<a class="el" href="classsw_1_1IValueConverter.html">pout</a>=<a class="el" href="classsw_1_1IValueConverter.html">nullptr</a>) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">bool</a> &gt;::type</td></tr>
+<tr class="memitem:acb57fde90efb426823b9fc4a2b0e1465 inherit pub_methods_classsw_1_1DynamicObject" id="r_acb57fde90efb426823b9fc4a2b0e1465"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:acb57fde90efb426823b9fc4a2b0e1465 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#acb57fde90efb426823b9fc4a2b0e1465">IsType</a> (T **pout=nullptr) -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value, bool &gt;::type</td></tr>
 <tr class="memdesc:acb57fde90efb426823b9fc4a2b0e1465 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断对象是否为指定类型  <br /></td></tr>
-<tr class="separator:acb57fde90efb426823b9fc4a2b0e1465 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0a2831642c258675e2f1aaca68d917a4 inherit pub_methods_classsw_1_1DynamicObject" id="r_a0a2831642c258675e2f1aaca68d917a4"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a0a2831642c258675e2f1aaca68d917a4 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a0a2831642c258675e2f1aaca68d917a4">IsType</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> **<a class="el" href="classsw_1_1IValueConverter.html">pout</a>=<a class="el" href="classsw_1_1IValueConverter.html">nullptr</a>) <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">bool</a> &gt;::type</td></tr>
+<tr class="memitem:a0a2831642c258675e2f1aaca68d917a4 inherit pub_methods_classsw_1_1DynamicObject" id="r_a0a2831642c258675e2f1aaca68d917a4"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a0a2831642c258675e2f1aaca68d917a4 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a0a2831642c258675e2f1aaca68d917a4">IsType</a> (const T **pout=nullptr) const -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value, bool &gt;::type</td></tr>
 <tr class="memdesc:a0a2831642c258675e2f1aaca68d917a4 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断对象是否为指定类型  <br /></td></tr>
-<tr class="separator:a0a2831642c258675e2f1aaca68d917a4 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a95269d00df7132cd0e93ffda5bec52df inherit pub_methods_classsw_1_1DynamicObject" id="r_a95269d00df7132cd0e93ffda5bec52df"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a95269d00df7132cd0e93ffda5bec52df inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a95269d00df7132cd0e93ffda5bec52df">DynamicCast</a> () -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:a95269d00df7132cd0e93ffda5bec52df inherit pub_methods_classsw_1_1DynamicObject" id="r_a95269d00df7132cd0e93ffda5bec52df"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a95269d00df7132cd0e93ffda5bec52df inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a95269d00df7132cd0e93ffda5bec52df">DynamicCast</a> () -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value, T &amp; &gt;::type</td></tr>
 <tr class="memdesc:a95269d00df7132cd0e93ffda5bec52df inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象动态转换为指定类型的引用  <br /></td></tr>
-<tr class="separator:a95269d00df7132cd0e93ffda5bec52df inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa95d23195bf431431b373d6d396ef2ce inherit pub_methods_classsw_1_1DynamicObject" id="r_aa95d23195bf431431b373d6d396ef2ce"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:aa95d23195bf431431b373d6d396ef2ce inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#aa95d23195bf431431b373d6d396ef2ce">DynamicCast</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:aa95d23195bf431431b373d6d396ef2ce inherit pub_methods_classsw_1_1DynamicObject" id="r_aa95d23195bf431431b373d6d396ef2ce"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:aa95d23195bf431431b373d6d396ef2ce inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#aa95d23195bf431431b373d6d396ef2ce">DynamicCast</a> () const -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value, const T &amp; &gt;::type</td></tr>
 <tr class="memdesc:aa95d23195bf431431b373d6d396ef2ce inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象动态转换为指定类型的常量引用  <br /></td></tr>
-<tr class="separator:aa95d23195bf431431b373d6d396ef2ce inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a069419cf5cc9ba541bd89002ff6ecd59 inherit pub_methods_classsw_1_1DynamicObject" id="r_a069419cf5cc9ba541bd89002ff6ecd59"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a069419cf5cc9ba541bd89002ff6ecd59 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a069419cf5cc9ba541bd89002ff6ecd59">UnsafeCast</a> () -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;<a class="el" href="namespacesw.html#abb53f1281f10eddcbef2cd0d6f1d0763">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:a069419cf5cc9ba541bd89002ff6ecd59 inherit pub_methods_classsw_1_1DynamicObject" id="r_a069419cf5cc9ba541bd89002ff6ecd59"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a069419cf5cc9ba541bd89002ff6ecd59 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a069419cf5cc9ba541bd89002ff6ecd59">UnsafeCast</a> () -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;<a class="el" href="namespacesw.html#ad7c39f463b1a2ebb4ffed85d422f7735">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, T &amp; &gt;::type</td></tr>
 <tr class="memdesc:a069419cf5cc9ba541bd89002ff6ecd59 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象不安全地转换为指定类型的引用  <br /></td></tr>
-<tr class="separator:a069419cf5cc9ba541bd89002ff6ecd59 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4da79ecaa6e4b45aac865eda4e44bbb1 inherit pub_methods_classsw_1_1DynamicObject" id="r_a4da79ecaa6e4b45aac865eda4e44bbb1"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a4da79ecaa6e4b45aac865eda4e44bbb1 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a4da79ecaa6e4b45aac865eda4e44bbb1">UnsafeCast</a> () -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;!<a class="el" href="namespacesw.html#abb53f1281f10eddcbef2cd0d6f1d0763">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:a4da79ecaa6e4b45aac865eda4e44bbb1 inherit pub_methods_classsw_1_1DynamicObject" id="r_a4da79ecaa6e4b45aac865eda4e44bbb1"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a4da79ecaa6e4b45aac865eda4e44bbb1 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a4da79ecaa6e4b45aac865eda4e44bbb1">UnsafeCast</a> () -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;!<a class="el" href="namespacesw.html#ad7c39f463b1a2ebb4ffed85d422f7735">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, T &amp; &gt;::type</td></tr>
 <tr class="memdesc:a4da79ecaa6e4b45aac865eda4e44bbb1 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象不安全地转换为指定类型的引用  <br /></td></tr>
-<tr class="separator:a4da79ecaa6e4b45aac865eda4e44bbb1 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a691c461c73d7fd2524f046dcbf6961c5 inherit pub_methods_classsw_1_1DynamicObject" id="r_a691c461c73d7fd2524f046dcbf6961c5"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a691c461c73d7fd2524f046dcbf6961c5 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a691c461c73d7fd2524f046dcbf6961c5">UnsafeCast</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;<a class="el" href="namespacesw.html#abb53f1281f10eddcbef2cd0d6f1d0763">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:a691c461c73d7fd2524f046dcbf6961c5 inherit pub_methods_classsw_1_1DynamicObject" id="r_a691c461c73d7fd2524f046dcbf6961c5"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a691c461c73d7fd2524f046dcbf6961c5 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a691c461c73d7fd2524f046dcbf6961c5">UnsafeCast</a> () const -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;<a class="el" href="namespacesw.html#ad7c39f463b1a2ebb4ffed85d422f7735">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, const T &amp; &gt;::type</td></tr>
 <tr class="memdesc:a691c461c73d7fd2524f046dcbf6961c5 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象不安全地转换为指定类型的引用  <br /></td></tr>
-<tr class="separator:a691c461c73d7fd2524f046dcbf6961c5 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8d12025a50b1c1b3462925d976d1fb0b inherit pub_methods_classsw_1_1DynamicObject" id="r_a8d12025a50b1c1b3462925d976d1fb0b"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a8d12025a50b1c1b3462925d976d1fb0b inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a8d12025a50b1c1b3462925d976d1fb0b">UnsafeCast</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;!<a class="el" href="namespacesw.html#abb53f1281f10eddcbef2cd0d6f1d0763">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:a8d12025a50b1c1b3462925d976d1fb0b inherit pub_methods_classsw_1_1DynamicObject" id="r_a8d12025a50b1c1b3462925d976d1fb0b"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a8d12025a50b1c1b3462925d976d1fb0b inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a8d12025a50b1c1b3462925d976d1fb0b">UnsafeCast</a> () const -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;!<a class="el" href="namespacesw.html#ad7c39f463b1a2ebb4ffed85d422f7735">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, const T &amp; &gt;::type</td></tr>
 <tr class="memdesc:a8d12025a50b1c1b3462925d976d1fb0b inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象不安全地转换为指定类型的引用  <br /></td></tr>
-<tr class="separator:a8d12025a50b1c1b3462925d976d1fb0b inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa9aa42dd259714b0fc24f62197ff3f88 inherit pub_methods_classsw_1_1DynamicObject" id="r_aa9aa42dd259714b0fc24f62197ff3f88"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:aa9aa42dd259714b0fc24f62197ff3f88 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#aa9aa42dd259714b0fc24f62197ff3f88">IsType</a> (<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> **<a class="el" href="classsw_1_1IValueConverter.html">pout</a>=<a class="el" href="classsw_1_1IValueConverter.html">nullptr</a>) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">bool</a> &gt;::type</td></tr>
+<tr class="memitem:aa9aa42dd259714b0fc24f62197ff3f88 inherit pub_methods_classsw_1_1DynamicObject" id="r_aa9aa42dd259714b0fc24f62197ff3f88"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:aa9aa42dd259714b0fc24f62197ff3f88 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#aa9aa42dd259714b0fc24f62197ff3f88">IsType</a> (T **pout=nullptr) -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, bool &gt;::type</td></tr>
 <tr class="memdesc:aa9aa42dd259714b0fc24f62197ff3f88 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断对象是否为指定类型  <br /></td></tr>
-<tr class="separator:aa9aa42dd259714b0fc24f62197ff3f88 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af619f977238e3601d6708ed44559dd33 inherit pub_methods_classsw_1_1DynamicObject" id="r_af619f977238e3601d6708ed44559dd33"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:af619f977238e3601d6708ed44559dd33 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#af619f977238e3601d6708ed44559dd33">IsType</a> (<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> **<a class="el" href="classsw_1_1IValueConverter.html">pout</a>=<a class="el" href="classsw_1_1IValueConverter.html">nullptr</a>) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">bool</a> &gt;::type</td></tr>
+<tr class="memitem:af619f977238e3601d6708ed44559dd33 inherit pub_methods_classsw_1_1DynamicObject" id="r_af619f977238e3601d6708ed44559dd33"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:af619f977238e3601d6708ed44559dd33 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#af619f977238e3601d6708ed44559dd33">IsType</a> (T **pout=nullptr) -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, bool &gt;::type</td></tr>
 <tr class="memdesc:af619f977238e3601d6708ed44559dd33 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断对象是否为指定类型  <br /></td></tr>
-<tr class="separator:af619f977238e3601d6708ed44559dd33 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a99b46fdd88e12227cab55a3bbf49e830 inherit pub_methods_classsw_1_1DynamicObject" id="r_a99b46fdd88e12227cab55a3bbf49e830"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a99b46fdd88e12227cab55a3bbf49e830 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a99b46fdd88e12227cab55a3bbf49e830">IsType</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> **<a class="el" href="classsw_1_1IValueConverter.html">pout</a>=<a class="el" href="classsw_1_1IValueConverter.html">nullptr</a>) <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">bool</a> &gt;::type</td></tr>
+<tr class="memitem:a99b46fdd88e12227cab55a3bbf49e830 inherit pub_methods_classsw_1_1DynamicObject" id="r_a99b46fdd88e12227cab55a3bbf49e830"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a99b46fdd88e12227cab55a3bbf49e830 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a99b46fdd88e12227cab55a3bbf49e830">IsType</a> (const T **pout=nullptr) const -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, bool &gt;::type</td></tr>
 <tr class="memdesc:a99b46fdd88e12227cab55a3bbf49e830 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断对象是否为指定类型  <br /></td></tr>
-<tr class="separator:a99b46fdd88e12227cab55a3bbf49e830 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3e0fbc02c81fae81cea6f9158a1e393a inherit pub_methods_classsw_1_1DynamicObject" id="r_a3e0fbc02c81fae81cea6f9158a1e393a"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a3e0fbc02c81fae81cea6f9158a1e393a inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a3e0fbc02c81fae81cea6f9158a1e393a">IsType</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> **<a class="el" href="classsw_1_1IValueConverter.html">pout</a>=<a class="el" href="classsw_1_1IValueConverter.html">nullptr</a>) <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">bool</a> &gt;::type</td></tr>
+<tr class="memitem:a3e0fbc02c81fae81cea6f9158a1e393a inherit pub_methods_classsw_1_1DynamicObject" id="r_a3e0fbc02c81fae81cea6f9158a1e393a"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a3e0fbc02c81fae81cea6f9158a1e393a inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a3e0fbc02c81fae81cea6f9158a1e393a">IsType</a> (const T **pout=nullptr) const -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, bool &gt;::type</td></tr>
 <tr class="memdesc:a3e0fbc02c81fae81cea6f9158a1e393a inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">判断对象是否为指定类型  <br /></td></tr>
-<tr class="separator:a3e0fbc02c81fae81cea6f9158a1e393a inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aab393b4fa4e65e53494981168d9e7111 inherit pub_methods_classsw_1_1DynamicObject" id="r_aab393b4fa4e65e53494981168d9e7111"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:aab393b4fa4e65e53494981168d9e7111 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#aab393b4fa4e65e53494981168d9e7111">DynamicCast</a> () -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:aab393b4fa4e65e53494981168d9e7111 inherit pub_methods_classsw_1_1DynamicObject" id="r_aab393b4fa4e65e53494981168d9e7111"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:aab393b4fa4e65e53494981168d9e7111 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#aab393b4fa4e65e53494981168d9e7111">DynamicCast</a> () -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, T &amp; &gt;::type</td></tr>
 <tr class="memdesc:aab393b4fa4e65e53494981168d9e7111 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象动态转换为指定类型的引用  <br /></td></tr>
-<tr class="separator:aab393b4fa4e65e53494981168d9e7111 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5aa955aac00674450a5d5d94e94a8941 inherit pub_methods_classsw_1_1DynamicObject" id="r_a5aa955aac00674450a5d5d94e94a8941"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a5aa955aac00674450a5d5d94e94a8941 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a5aa955aac00674450a5d5d94e94a8941">DynamicCast</a> () -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:a5aa955aac00674450a5d5d94e94a8941 inherit pub_methods_classsw_1_1DynamicObject" id="r_a5aa955aac00674450a5d5d94e94a8941"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a5aa955aac00674450a5d5d94e94a8941 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a5aa955aac00674450a5d5d94e94a8941">DynamicCast</a> () -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, T &amp; &gt;::type</td></tr>
 <tr class="memdesc:a5aa955aac00674450a5d5d94e94a8941 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象动态转换为指定类型的引用  <br /></td></tr>
-<tr class="separator:a5aa955aac00674450a5d5d94e94a8941 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab9efcf0958219f162363235227ab73a6 inherit pub_methods_classsw_1_1DynamicObject" id="r_ab9efcf0958219f162363235227ab73a6"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:ab9efcf0958219f162363235227ab73a6 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#ab9efcf0958219f162363235227ab73a6">DynamicCast</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:ab9efcf0958219f162363235227ab73a6 inherit pub_methods_classsw_1_1DynamicObject" id="r_ab9efcf0958219f162363235227ab73a6"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:ab9efcf0958219f162363235227ab73a6 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#ab9efcf0958219f162363235227ab73a6">DynamicCast</a> () const -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, const T &amp; &gt;::type</td></tr>
 <tr class="memdesc:ab9efcf0958219f162363235227ab73a6 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象动态转换为指定类型的常量引用  <br /></td></tr>
-<tr class="separator:ab9efcf0958219f162363235227ab73a6 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ada69c970de8f21e01ac8542693c2e56e inherit pub_methods_classsw_1_1DynamicObject" id="r_ada69c970de8f21e01ac8542693c2e56e"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:ada69c970de8f21e01ac8542693c2e56e inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#ada69c970de8f21e01ac8542693c2e56e">DynamicCast</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:ada69c970de8f21e01ac8542693c2e56e inherit pub_methods_classsw_1_1DynamicObject" id="r_ada69c970de8f21e01ac8542693c2e56e"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:ada69c970de8f21e01ac8542693c2e56e inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#ada69c970de8f21e01ac8542693c2e56e">DynamicCast</a> () const -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsDynamicCastable.html">_IsDynamicCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, const T &amp; &gt;::type</td></tr>
 <tr class="memdesc:ada69c970de8f21e01ac8542693c2e56e inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象动态转换为指定类型的常量引用  <br /></td></tr>
-<tr class="separator:ada69c970de8f21e01ac8542693c2e56e inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a110257e172449a84e2a041e1069adb28 inherit pub_methods_classsw_1_1DynamicObject" id="r_a110257e172449a84e2a041e1069adb28"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a110257e172449a84e2a041e1069adb28 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a110257e172449a84e2a041e1069adb28">UnsafeCast</a> () -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;<a class="el" href="namespacesw.html#abb53f1281f10eddcbef2cd0d6f1d0763">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:a110257e172449a84e2a041e1069adb28 inherit pub_methods_classsw_1_1DynamicObject" id="r_a110257e172449a84e2a041e1069adb28"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a110257e172449a84e2a041e1069adb28 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#a110257e172449a84e2a041e1069adb28">UnsafeCast</a> () -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;<a class="el" href="namespacesw.html#ad7c39f463b1a2ebb4ffed85d422f7735">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, T &amp; &gt;::type</td></tr>
 <tr class="memdesc:a110257e172449a84e2a041e1069adb28 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象不安全地转换为指定类型的引用  <br /></td></tr>
-<tr class="separator:a110257e172449a84e2a041e1069adb28 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af301cce53128622687bd44cb5be2a8b7 inherit pub_methods_classsw_1_1DynamicObject" id="r_af301cce53128622687bd44cb5be2a8b7"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:af301cce53128622687bd44cb5be2a8b7 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#af301cce53128622687bd44cb5be2a8b7">UnsafeCast</a> () -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;!<a class="el" href="namespacesw.html#abb53f1281f10eddcbef2cd0d6f1d0763">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:af301cce53128622687bd44cb5be2a8b7 inherit pub_methods_classsw_1_1DynamicObject" id="r_af301cce53128622687bd44cb5be2a8b7"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:af301cce53128622687bd44cb5be2a8b7 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#af301cce53128622687bd44cb5be2a8b7">UnsafeCast</a> () -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;!<a class="el" href="namespacesw.html#ad7c39f463b1a2ebb4ffed85d422f7735">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, T &amp; &gt;::type</td></tr>
 <tr class="memdesc:af301cce53128622687bd44cb5be2a8b7 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象不安全地转换为指定类型的引用  <br /></td></tr>
-<tr class="separator:af301cce53128622687bd44cb5be2a8b7 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afc3ca2084966ec8b436e15bc6364bb55 inherit pub_methods_classsw_1_1DynamicObject" id="r_afc3ca2084966ec8b436e15bc6364bb55"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:afc3ca2084966ec8b436e15bc6364bb55 inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#afc3ca2084966ec8b436e15bc6364bb55">UnsafeCast</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;<a class="el" href="namespacesw.html#abb53f1281f10eddcbef2cd0d6f1d0763">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:afc3ca2084966ec8b436e15bc6364bb55 inherit pub_methods_classsw_1_1DynamicObject" id="r_afc3ca2084966ec8b436e15bc6364bb55"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:afc3ca2084966ec8b436e15bc6364bb55 inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#afc3ca2084966ec8b436e15bc6364bb55">UnsafeCast</a> () const -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;<a class="el" href="namespacesw.html#ad7c39f463b1a2ebb4ffed85d422f7735">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, const T &amp; &gt;::type</td></tr>
 <tr class="memdesc:afc3ca2084966ec8b436e15bc6364bb55 inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象不安全地转换为指定类型的引用  <br /></td></tr>
-<tr class="separator:afc3ca2084966ec8b436e15bc6364bb55 inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af37eac90acf0c8beda67e7aa95b05f7a inherit pub_methods_classsw_1_1DynamicObject" id="r_af37eac90acf0c8beda67e7aa95b05f7a"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:af37eac90acf0c8beda67e7aa95b05f7a inherit pub_methods_classsw_1_1DynamicObject"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#af37eac90acf0c8beda67e7aa95b05f7a">UnsafeCast</a> () <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &amp;&amp;!<a class="el" href="namespacesw.html#abb53f1281f10eddcbef2cd0d6f1d0763">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> *, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> * &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:af37eac90acf0c8beda67e7aa95b05f7a inherit pub_methods_classsw_1_1DynamicObject" id="r_af37eac90acf0c8beda67e7aa95b05f7a"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:af37eac90acf0c8beda67e7aa95b05f7a inherit pub_methods_classsw_1_1DynamicObject template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1DynamicObject.html#af37eac90acf0c8beda67e7aa95b05f7a">UnsafeCast</a> () const -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &amp;&amp;!<a class="el" href="namespacesw.html#ad7c39f463b1a2ebb4ffed85d422f7735">_IsStaticCastable</a>&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a> *, T * &gt;::value, const T &amp; &gt;::type</td></tr>
 <tr class="memdesc:af37eac90acf0c8beda67e7aa95b05f7a inherit pub_methods_classsw_1_1DynamicObject"><td class="mdescLeft">&#160;</td><td class="mdescRight">将对象不安全地转换为指定类型的引用  <br /></td></tr>
-<tr class="separator:af37eac90acf0c8beda67e7aa95b05f7a inherit pub_methods_classsw_1_1DynamicObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 静态 Public 成员函数</h2></td></tr>
-<tr class="memitem:a302bad8a50c4372bab9e9b9170459e10" id="r_a302bad8a50c4372bab9e9b9170459e10"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#a302bad8a50c4372bab9e9b9170459e10">MakeRef</a> (<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> *ptr) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a302bad8a50c4372bab9e9b9170459e10" id="r_a302bad8a50c4372bab9e9b9170459e10"><td class="memItemLeft" align="right" valign="top">static BoxedObject&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a302bad8a50c4372bab9e9b9170459e10">MakeRef</a> (T *ptr) noexcept</td></tr>
 <tr class="memdesc:a302bad8a50c4372bab9e9b9170459e10"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建引用类型的装箱对象  <br /></td></tr>
-<tr class="separator:a302bad8a50c4372bab9e9b9170459e10"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abff3d94e513ecf8c73968032320f4996" id="r_abff3d94e513ecf8c73968032320f4996"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#abff3d94e513ecf8c73968032320f4996">MakeRef</a> (<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;<a class="el" href="classsw_1_1IValueConverter.html">ref</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:abff3d94e513ecf8c73968032320f4996" id="r_abff3d94e513ecf8c73968032320f4996"><td class="memItemLeft" align="right" valign="top">static BoxedObject&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abff3d94e513ecf8c73968032320f4996">MakeRef</a> (T &amp;ref) noexcept</td></tr>
 <tr class="memdesc:abff3d94e513ecf8c73968032320f4996"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建引用类型的装箱对象  <br /></td></tr>
-<tr class="separator:abff3d94e513ecf8c73968032320f4996"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a138eeb6cf0407615905a21ee0f76ba1e" id="r_a138eeb6cf0407615905a21ee0f76ba1e"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a4c614360da93c0a041b22e537de151eb">U</a> &gt; </td></tr>
-<tr class="memitem:a138eeb6cf0407615905a21ee0f76ba1e"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html#a138eeb6cf0407615905a21ee0f76ba1e">MakeRef</a> (<a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a4c614360da93c0a041b22e537de151eb">U</a> &gt; &amp;<a class="el" href="classsw_1_1IValueConverter.html">other</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; <a class="el" href="namespacesw.html#abb53f1281f10eddcbef2cd0d6f1d0763">_IsStaticCastable</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a4c614360da93c0a041b22e537de151eb">U</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; &gt;::type</td></tr>
+<tr class="memitem:a138eeb6cf0407615905a21ee0f76ba1e" id="r_a138eeb6cf0407615905a21ee0f76ba1e"><td class="memTemplParams" colspan="2">template&lt;typename U&gt; </td></tr>
+<tr class="memitem:a138eeb6cf0407615905a21ee0f76ba1e template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a138eeb6cf0407615905a21ee0f76ba1e">MakeRef</a> (BoxedObject&lt; U &gt; &amp;other) noexcept -&gt; typename std::enable_if&lt; <a class="el" href="namespacesw.html#ad7c39f463b1a2ebb4ffed85d422f7735">_IsStaticCastable</a>&lt; U, T &gt;::value, BoxedObject&lt; T &gt; &gt;::type</td></tr>
 <tr class="memdesc:a138eeb6cf0407615905a21ee0f76ba1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建引用类型的装箱对象  <br /></td></tr>
-<tr class="separator:a138eeb6cf0407615905a21ee0f76ba1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;<br />
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename T&gt;<br />
 class sw::BoxedObject&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; DynamicObject, T &gt;::value &gt;::type &gt;</div><p>装箱对象，用于将任意类型封装为DynamicObject对象 </p>
-</div><h2 class="groupheader">构造及析构函数说明</h2>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
 <a id="a431646ac069ff2e969c057cce6ed3952" name="a431646ac069ff2e969c057cce6ed3952"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a431646ac069ff2e969c057cce6ed3952">&#9670;&#160;</a></span>BoxedObject() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <div class="memtemplate">
 template&lt;typename... Args&gt; </div>
 <table class="mlabels">
@@ -279,16 +234,15 @@ template&lt;typename... Args&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::BoxedObject </td>
+          <td class="memname"><a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::BoxedObject </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">Args</a> &amp;&amp;...&#160;</td>
-          <td class="paramname"><em>args</em></td><td>)</td>
+          <td class="paramtype">Args &amp;&amp;...</td>          <td class="paramname"><span class="paramname"><em>args</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -309,22 +263,21 @@ template&lt;typename... Args&gt; </div>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::BoxedObject </td>
+          <td class="memname"><a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::BoxedObject </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt; &amp;&#160;</td>
-          <td class="paramname"><em>other</em></td><td>)</td>
+          <td class="paramtype">const BoxedObject&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -351,22 +304,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::BoxedObject </td>
+          <td class="memname"><a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::BoxedObject </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt; &amp;&amp;&#160;</td>
-          <td class="paramname"><em>other</em></td><td>)</td>
+          <td class="paramtype">BoxedObject&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt; &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -387,28 +339,28 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 
 </div>
 </div>
-<h2 class="groupheader">成员函数说明</h2>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
 <a id="a8e8451b7c8c9b9cab8d2784cde08b4a2" name="a8e8451b7c8c9b9cab8d2784cde08b4a2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8e8451b7c8c9b9cab8d2784cde08b4a2">&#9670;&#160;</a></span>HasValue()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::HasValue </td>
+          <td class="memname">bool <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::HasValue </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -424,21 +376,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::IsNullRef </td>
+          <td class="memname">bool <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::IsNullRef </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -454,21 +406,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::IsRef </td>
+          <td class="memname">bool <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::IsRef </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -484,25 +436,23 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a4c614360da93c0a041b22e537de151eb">U</a> &gt; </div>
+template&lt;typename U&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::MakeRef </td>
+          <td class="memname">auto <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::MakeRef </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a4c614360da93c0a041b22e537de151eb">U</a> &gt; &amp;&#160;</td>
-          <td class="paramname"><em>other</em></td><td>)</td>
-          <td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;<a class="el" href="namespacesw.html#abb53f1281f10eddcbef2cd0d6f1d0763">_IsStaticCastable</a>&lt;<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a4c614360da93c0a041b22e537de151eb">U</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value, <a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt;<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;&gt;::type
-        </td>
+          <td class="paramtype">BoxedObject&lt; U &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td>-&gt;typenamestd::enable_if&lt; <a class="el" href="namespacesw.html#ad7c39f463b1a2ebb4ffed85d422f7735">_IsStaticCastable</a>&lt; U, T &gt;::value, BoxedObject&lt; T &gt; &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -530,22 +480,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::MakeRef </td>
+          <td class="memname">BoxedObject&lt; T &gt; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::MakeRef </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>ref</em></td><td>)</td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>ref</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -567,22 +516,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::MakeRef </td>
+          <td class="memname">BoxedObject&lt; T &gt; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::MakeRef </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> *&#160;</td>
-          <td class="paramname"><em>ptr</em></td><td>)</td>
+          <td class="paramtype">T *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -604,22 +552,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a> &amp; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::operator= </td>
+          <td class="memname">BoxedObject &amp; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::operator= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt; &amp;&amp;&#160;</td>
-          <td class="paramname"><em>other</em></td><td>)</td>
+          <td class="paramtype">BoxedObject&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt; &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -648,22 +595,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a> &amp; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::operator= </td>
+          <td class="memname">BoxedObject &amp; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::operator= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1BoxedObject.html">BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt; &amp;&#160;</td>
-          <td class="paramname"><em>other</em></td><td>)</td>
+          <td class="paramtype">const BoxedObject&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -692,21 +638,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::Unbox </td>
+          <td class="memname">const T &amp; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::Unbox </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -723,21 +669,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type &gt;::Unbox </td>
+          <td class="memname">T &amp; <a class="el" href="classsw_1_1BoxedObject.html">sw::BoxedObject</a>&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html#ada115a99218f4336685fbb6a7c4b71f7">DynamicObject</a>, T &gt;::value &gt;::type &gt;::Unbox </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -753,11 +699,19 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="namespacesw.html">sw</a></li><li class="navelem"><a class="el" href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html">BoxedObject&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; DynamicObject, T &gt;::value &gt;::type &gt;</a></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="namespacesw.html">sw</a></li><li class="navelem"><a href="classsw_1_1BoxedObject_3_01T_00_01typename_01std_1_1enable__if_3_9std_1_1is__base__of_3_01Dynami0b7f9f3c76f32dfd4a67d3da638a9e5e.html">BoxedObject&lt; T, typename std::enable_if&lt;!std::is_base_of&lt; DynamicObject, T &gt;::value &gt;::type &gt;</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

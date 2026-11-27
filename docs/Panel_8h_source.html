@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: Panel.h 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,28 +34,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function() { init_codefold(0); });
-/* @license-end */
-</script>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -67,10 +62,9 @@ $(document).ready(function() { init_codefold(0); });
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('Panel_8h_source.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('Panel_8h_source.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -106,77 +100,77 @@ $(document).ready(function(){initNavTree('Panel_8h_source.html',''); initResizab
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>{</div>
 <div class="foldopen" id="foldopen00011" data-start="{" data-end="};">
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="namespacesw.html#a718fb8365defde125f8867955a800604">   11</a></span>    <span class="keyword">enum class</span> <a class="code hl_enumeration" href="namespacesw.html#a718fb8365defde125f8867955a800604">BorderStyle</a> {</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        <a class="code hl_enumvalue" href="namespacesw.html#aff2f009267ebe4714fea2e8f620fdc1fa6adf97f83acf6453d4a6a4b1070f3754">None</a>   = 0,           </div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        <a class="code hl_enumvalue" href="namespacesw.html#a718fb8365defde125f8867955a800604ac44447baeeae4f8eaa468d6abdacd98f">Bump</a>   = <a class="code hl_class" href="classsw_1_1IValueConverter.html">EDGE_BUMP</a>,   </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>        <a class="code hl_enumvalue" href="namespacesw.html#a718fb8365defde125f8867955a800604a1b06ae111955a9318f46fb937d609d45">Etched</a> = <a class="code hl_class" href="classsw_1_1IValueConverter.html">EDGE_ETCHED</a>, </div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>        <a class="code hl_enumvalue" href="namespacesw.html#a718fb8365defde125f8867955a800604ab1f30139cb5d78ab38b46771b0490345">Raised</a> = <a class="code hl_class" href="classsw_1_1IValueConverter.html">EDGE_RAISED</a>, </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        <a class="code hl_enumvalue" href="namespacesw.html#a718fb8365defde125f8867955a800604ab92062bd8d62249123b9ab6598abdbe7">Sunked</a> = <a class="code hl_class" href="classsw_1_1IValueConverter.html">EDGE_SUNKEN</a>, </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="namespacesw.html#a718fb8365defde125f8867955a800604a6adf97f83acf6453d4a6a4b1070f3754">   12</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#aff2f009267ebe4714fea2e8f620fdc1fa6adf97f83acf6453d4a6a4b1070f3754">None</a>   = 0,           </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="namespacesw.html#a718fb8365defde125f8867955a800604ac44447baeeae4f8eaa468d6abdacd98f">   13</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#a718fb8365defde125f8867955a800604ac44447baeeae4f8eaa468d6abdacd98f">Bump</a>   = EDGE_BUMP,   </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="namespacesw.html#a718fb8365defde125f8867955a800604a1b06ae111955a9318f46fb937d609d45">   14</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#a718fb8365defde125f8867955a800604a1b06ae111955a9318f46fb937d609d45">Etched</a> = EDGE_ETCHED, </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="namespacesw.html#a718fb8365defde125f8867955a800604ab1f30139cb5d78ab38b46771b0490345">   15</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#a718fb8365defde125f8867955a800604ab1f30139cb5d78ab38b46771b0490345">Raised</a> = EDGE_RAISED, </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="namespacesw.html#a718fb8365defde125f8867955a800604ab92062bd8d62249123b9ab6598abdbe7">   16</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#a718fb8365defde125f8867955a800604ab92062bd8d62249123b9ab6598abdbe7">Sunked</a> = EDGE_SUNKEN, </div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    };</div>
 </div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span></div>
 <div class="foldopen" id="foldopen00022" data-start="{" data-end="};">
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html">   22</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classsw_1_1Panel.html">Panel</a> : <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1Layer.html">Layer</a>&lt;Control&gt;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html">   22</a></span>    <span class="keyword">class </span><a class="code hl_function" href="classsw_1_1Panel.html#a937db7d8878602d93eead371e0aab655">Panel</a> : <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1Layer.html">Layer</a>&lt;Control&gt;</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    {</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keyword">private</span>:</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        <a class="code hl_enumeration" href="namespacesw.html#a718fb8365defde125f8867955a800604">BorderStyle</a> _borderStyle = <a class="code hl_enumvalue" href="namespacesw.html#a718fb8365defde125f8867955a800604a6adf97f83acf6453d4a6a4b1070f3754">sw::BorderStyle::None</a>;</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        <a class="code hl_variable" href="classsw_1_1Panel.html#aa7b04b11114891c5df7b84932fd3370f">BorderStyle</a> _borderStyle = <a class="code hl_enumvalue" href="namespacesw.html#a718fb8365defde125f8867955a800604a6adf97f83acf6453d4a6a4b1070f3754">sw::BorderStyle::None</a>;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span></div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <a class="code hl_struct" href="structsw_1_1Thickness.html">Thickness</a> _padding;</div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#aa7b04b11114891c5df7b84932fd3370f">   39</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;sw::BorderStyle&gt;</a> <a class="code hl_variable" href="classsw_1_1Panel.html#aa7b04b11114891c5df7b84932fd3370f">BorderStyle</a>;</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#a62b05c105d57ff40bed6e6ba4a0a8f48">   44</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;sw::Thickness&gt;</a> <a class="code hl_variable" href="classsw_1_1Panel.html#a62b05c105d57ff40bed6e6ba4a0a8f48">Padding</a>;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#aa7b04b11114891c5df7b84932fd3370f">   39</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;sw::BorderStyle&gt;</a> <a class="code hl_variable" href="classsw_1_1Panel.html#aa7b04b11114891c5df7b84932fd3370f">BorderStyle</a>;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#a62b05c105d57ff40bed6e6ba4a0a8f48">   44</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;sw::Thickness&gt;</a> <a class="code hl_variable" href="classsw_1_1Panel.html#a62b05c105d57ff40bed6e6ba4a0a8f48">Padding</a>;</div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keyword">public</span>:</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#a937db7d8878602d93eead371e0aab655">   50</a></span>        <a class="code hl_function" href="classsw_1_1Panel.html#a937db7d8878602d93eead371e0aab655">Panel</a>();</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keyword">protected</span>:</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#a1345ff0668b429f672e802305e3671f2">   56</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1Panel.html#a1345ff0668b429f672e802305e3671f2">UpdateBorder</a>();</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#aea797a57c3dab6a534d652a264ebd156">   61</a></span>        <span class="keyword">virtual</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">LRESULT</a> <a class="code hl_function" href="classsw_1_1Panel.html#aea797a57c3dab6a534d652a264ebd156">WndProc</a>(<a class="code hl_struct" href="structsw_1_1ProcMsg.html">ProcMsg</a> &amp;<a class="code hl_class" href="classsw_1_1IValueConverter.html">refMsg</a>) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#a1adaa3224b12c40bca2d783e110b1e4e">   69</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1Panel.html#a1adaa3224b12c40bca2d783e110b1e4e">OnEraseBackground</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">HDC</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">hdc</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">LRESULT</a> &amp;<a class="code hl_class" href="classsw_1_1IValueConverter.html">result</a>) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#aea797a57c3dab6a534d652a264ebd156">   61</a></span>        <span class="keyword">virtual</span> LRESULT <a class="code hl_function" href="classsw_1_1Panel.html#aea797a57c3dab6a534d652a264ebd156">WndProc</a>(<a class="code hl_struct" href="structsw_1_1ProcMsg.html">ProcMsg</a> &amp;refMsg) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#a1adaa3224b12c40bca2d783e110b1e4e">   69</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1Panel.html#a1adaa3224b12c40bca2d783e110b1e4e">OnEraseBackground</a>(HDC hdc, LRESULT &amp;result) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span></div>
 <div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#ab57a6afea25cdefeea622ff364727a8e">   75</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1Panel.html#ab57a6afea25cdefeea622ff364727a8e">OnPaint</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#a73eee35fe66ba0f1fe48c28c35fb20d9">   82</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1Panel.html#a73eee35fe66ba0f1fe48c28c35fb20d9">OnNcPaint</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">HRGN</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">hRgn</a>) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#ad1f6b84f21cdf07dc38bda482ac8b241">   90</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1Panel.html#ad1f6b84f21cdf07dc38bda482ac8b241">OnDrawBorder</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">HDC</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">hdc</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">RECT</a> &amp;<a class="code hl_class" href="classsw_1_1IValueConverter.html">rect</a>);</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#a8a4d132a14b8d5a1d45139336bdb79c1">   98</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1Panel.html#a8a4d132a14b8d5a1d45139336bdb79c1">OnDrawPadding</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">HDC</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">hdc</a>, <a class="code hl_class" href="classsw_1_1IValueConverter.html">RECT</a> &amp;<a class="code hl_class" href="classsw_1_1IValueConverter.html">rect</a>);</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#a73eee35fe66ba0f1fe48c28c35fb20d9">   82</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1Panel.html#a73eee35fe66ba0f1fe48c28c35fb20d9">OnNcPaint</a>(HRGN hRgn) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#ad1f6b84f21cdf07dc38bda482ac8b241">   90</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1Panel.html#ad1f6b84f21cdf07dc38bda482ac8b241">OnDrawBorder</a>(HDC hdc, RECT &amp;rect);</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="classsw_1_1Panel.html#a8a4d132a14b8d5a1d45139336bdb79c1">   98</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1Panel.html#a8a4d132a14b8d5a1d45139336bdb79c1">OnDrawPadding</a>(HDC hdc, RECT &amp;rect);</div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    };</div>
 </div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>}</div>
-<div class="ttc" id="aclasssw_1_1IValueConverter_html"><div class="ttname"><a href="classsw_1_1IValueConverter.html">sw::IValueConverter</a></div><div class="ttdoc">值转换器接口</div><div class="ttdef"><b>Definition</b> IValueConverter.h:14</div></div>
-<div class="ttc" id="aclasssw_1_1Layer_html"><div class="ttname"><a href="classsw_1_1Layer.html">sw::Layer</a></div><div class="ttdef"><b>Definition</b> Layer.h:12</div></div>
-<div class="ttc" id="aclasssw_1_1Panel_html"><div class="ttname"><a href="classsw_1_1Panel.html">sw::Panel</a></div><div class="ttdoc">面板</div><div class="ttdef"><b>Definition</b> Panel.h:23</div></div>
+<div class="ttc" id="aclasssw_1_1Layer_html"><div class="ttname"><a href="classsw_1_1Layer.html">sw::Layer</a></div><div class="ttdef"><b>定义</b> Layer.h:12</div></div>
 <div class="ttc" id="aclasssw_1_1Panel_html_a1345ff0668b429f672e802305e3671f2"><div class="ttname"><a href="classsw_1_1Panel.html#a1345ff0668b429f672e802305e3671f2">sw::Panel::UpdateBorder</a></div><div class="ttdeci">void UpdateBorder()</div><div class="ttdoc">更新边框</div></div>
 <div class="ttc" id="aclasssw_1_1Panel_html_a1adaa3224b12c40bca2d783e110b1e4e"><div class="ttname"><a href="classsw_1_1Panel.html#a1adaa3224b12c40bca2d783e110b1e4e">sw::Panel::OnEraseBackground</a></div><div class="ttdeci">virtual bool OnEraseBackground(HDC hdc, LRESULT &amp;result) override</div><div class="ttdoc">接收到WM_ERASEBKGND时调用该函数</div></div>
-<div class="ttc" id="aclasssw_1_1Panel_html_a62b05c105d57ff40bed6e6ba4a0a8f48"><div class="ttname"><a href="classsw_1_1Panel.html#a62b05c105d57ff40bed6e6ba4a0a8f48">sw::Panel::Padding</a></div><div class="ttdeci">const Property&lt; sw::Thickness &gt; Padding</div><div class="ttdoc">面板的内边距</div><div class="ttdef"><b>Definition</b> Panel.h:44</div></div>
+<div class="ttc" id="aclasssw_1_1Panel_html_a62b05c105d57ff40bed6e6ba4a0a8f48"><div class="ttname"><a href="classsw_1_1Panel.html#a62b05c105d57ff40bed6e6ba4a0a8f48">sw::Panel::Padding</a></div><div class="ttdeci">const Property&lt; sw::Thickness &gt; Padding</div><div class="ttdoc">面板的内边距</div><div class="ttdef"><b>定义</b> Panel.h:44</div></div>
 <div class="ttc" id="aclasssw_1_1Panel_html_a73eee35fe66ba0f1fe48c28c35fb20d9"><div class="ttname"><a href="classsw_1_1Panel.html#a73eee35fe66ba0f1fe48c28c35fb20d9">sw::Panel::OnNcPaint</a></div><div class="ttdeci">virtual bool OnNcPaint(HRGN hRgn) override</div><div class="ttdoc">接收到WM_NCPAINT时调用该函数</div></div>
 <div class="ttc" id="aclasssw_1_1Panel_html_a8a4d132a14b8d5a1d45139336bdb79c1"><div class="ttname"><a href="classsw_1_1Panel.html#a8a4d132a14b8d5a1d45139336bdb79c1">sw::Panel::OnDrawPadding</a></div><div class="ttdeci">virtual void OnDrawPadding(HDC hdc, RECT &amp;rect)</div><div class="ttdoc">绘制内边距</div></div>
 <div class="ttc" id="aclasssw_1_1Panel_html_a937db7d8878602d93eead371e0aab655"><div class="ttname"><a href="classsw_1_1Panel.html#a937db7d8878602d93eead371e0aab655">sw::Panel::Panel</a></div><div class="ttdeci">Panel()</div><div class="ttdoc">初始化面板</div></div>
-<div class="ttc" id="aclasssw_1_1Panel_html_aa7b04b11114891c5df7b84932fd3370f"><div class="ttname"><a href="classsw_1_1Panel.html#aa7b04b11114891c5df7b84932fd3370f">sw::Panel::BorderStyle</a></div><div class="ttdeci">const Property&lt; sw::BorderStyle &gt; BorderStyle</div><div class="ttdoc">边框样式</div><div class="ttdef"><b>Definition</b> Panel.h:39</div></div>
+<div class="ttc" id="aclasssw_1_1Panel_html_aa7b04b11114891c5df7b84932fd3370f"><div class="ttname"><a href="classsw_1_1Panel.html#aa7b04b11114891c5df7b84932fd3370f">sw::Panel::BorderStyle</a></div><div class="ttdeci">const Property&lt; sw::BorderStyle &gt; BorderStyle</div><div class="ttdoc">边框样式</div><div class="ttdef"><b>定义</b> Panel.h:39</div></div>
 <div class="ttc" id="aclasssw_1_1Panel_html_ab57a6afea25cdefeea622ff364727a8e"><div class="ttname"><a href="classsw_1_1Panel.html#ab57a6afea25cdefeea622ff364727a8e">sw::Panel::OnPaint</a></div><div class="ttdeci">virtual bool OnPaint() override</div><div class="ttdoc">接收到WM_PAINT时调用该函数</div></div>
 <div class="ttc" id="aclasssw_1_1Panel_html_ad1f6b84f21cdf07dc38bda482ac8b241"><div class="ttname"><a href="classsw_1_1Panel.html#ad1f6b84f21cdf07dc38bda482ac8b241">sw::Panel::OnDrawBorder</a></div><div class="ttdeci">virtual void OnDrawBorder(HDC hdc, RECT &amp;rect)</div><div class="ttdoc">绘制边框</div></div>
 <div class="ttc" id="aclasssw_1_1Panel_html_aea797a57c3dab6a534d652a264ebd156"><div class="ttname"><a href="classsw_1_1Panel.html#aea797a57c3dab6a534d652a264ebd156">sw::Panel::WndProc</a></div><div class="ttdeci">virtual LRESULT WndProc(ProcMsg &amp;refMsg) override</div><div class="ttdoc">对WndProc的封装</div></div>
-<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>Definition</b> Alignment.h:4</div></div>
-<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604">sw::BorderStyle</a></div><div class="ttdeci">BorderStyle</div><div class="ttdoc">边框类型</div><div class="ttdef"><b>Definition</b> Panel.h:11</div></div>
-<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604a1b06ae111955a9318f46fb937d609d45"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604a1b06ae111955a9318f46fb937d609d45">sw::BorderStyle::Etched</a></div><div class="ttdeci">@ Etched</div><div class="ttdoc">刻痕式边框</div></div>
-<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604a6adf97f83acf6453d4a6a4b1070f3754"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604a6adf97f83acf6453d4a6a4b1070f3754">sw::BorderStyle::None</a></div><div class="ttdeci">@ None</div><div class="ttdoc">无边框</div></div>
-<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604ab1f30139cb5d78ab38b46771b0490345"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604ab1f30139cb5d78ab38b46771b0490345">sw::BorderStyle::Raised</a></div><div class="ttdeci">@ Raised</div><div class="ttdoc">凸起边框</div></div>
-<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604ab92062bd8d62249123b9ab6598abdbe7"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604ab92062bd8d62249123b9ab6598abdbe7">sw::BorderStyle::Sunked</a></div><div class="ttdeci">@ Sunked</div><div class="ttdoc">凹陷边框</div></div>
-<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604ac44447baeeae4f8eaa468d6abdacd98f"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604ac44447baeeae4f8eaa468d6abdacd98f">sw::BorderStyle::Bump</a></div><div class="ttdeci">@ Bump</div><div class="ttdoc">突出的凸起边框</div></div>
-<div class="ttc" id="anamespacesw_html_aff2f009267ebe4714fea2e8f620fdc1fa6adf97f83acf6453d4a6a4b1070f3754"><div class="ttname"><a href="namespacesw.html#aff2f009267ebe4714fea2e8f620fdc1fa6adf97f83acf6453d4a6a4b1070f3754">sw::HotKeyCombination::None</a></div><div class="ttdeci">@ None</div><div class="ttdoc">Unmodified keys</div></div>
-<div class="ttc" id="astructsw_1_1ProcMsg_html"><div class="ttname"><a href="structsw_1_1ProcMsg.html">sw::ProcMsg</a></div><div class="ttdoc">对Windows窗口消息的封装</div><div class="ttdef"><b>Definition</b> ProcMsg.h:10</div></div>
-<div class="ttc" id="astructsw_1_1Thickness_html"><div class="ttname"><a href="structsw_1_1Thickness.html">sw::Thickness</a></div><div class="ttdoc">表示矩形区域周围边框的厚度</div><div class="ttdef"><b>Definition</b> Thickness.h:15</div></div>
+<div class="ttc" id="aclasssw_1_1Property_html"><div class="ttname"><a href="classsw_1_1Property.html">sw::Property</a></div><div class="ttdoc">属性</div><div class="ttdef"><b>定义</b> Property.h:1751</div></div>
+<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>定义</b> Alignment.h:4</div></div>
+<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604">sw::BorderStyle</a></div><div class="ttdeci">BorderStyle</div><div class="ttdoc">边框类型</div><div class="ttdef"><b>定义</b> Panel.h:11</div></div>
+<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604a1b06ae111955a9318f46fb937d609d45"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604a1b06ae111955a9318f46fb937d609d45">sw::BorderStyle::Etched</a></div><div class="ttdeci">@ Etched</div><div class="ttdoc">刻痕式边框</div><div class="ttdef"><b>定义</b> Panel.h:14</div></div>
+<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604a6adf97f83acf6453d4a6a4b1070f3754"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604a6adf97f83acf6453d4a6a4b1070f3754">sw::BorderStyle::None</a></div><div class="ttdeci">@ None</div><div class="ttdoc">无边框</div><div class="ttdef"><b>定义</b> Panel.h:12</div></div>
+<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604ab1f30139cb5d78ab38b46771b0490345"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604ab1f30139cb5d78ab38b46771b0490345">sw::BorderStyle::Raised</a></div><div class="ttdeci">@ Raised</div><div class="ttdoc">凸起边框</div><div class="ttdef"><b>定义</b> Panel.h:15</div></div>
+<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604ab92062bd8d62249123b9ab6598abdbe7"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604ab92062bd8d62249123b9ab6598abdbe7">sw::BorderStyle::Sunked</a></div><div class="ttdeci">@ Sunked</div><div class="ttdoc">凹陷边框</div><div class="ttdef"><b>定义</b> Panel.h:16</div></div>
+<div class="ttc" id="anamespacesw_html_a718fb8365defde125f8867955a800604ac44447baeeae4f8eaa468d6abdacd98f"><div class="ttname"><a href="namespacesw.html#a718fb8365defde125f8867955a800604ac44447baeeae4f8eaa468d6abdacd98f">sw::BorderStyle::Bump</a></div><div class="ttdeci">@ Bump</div><div class="ttdoc">突出的凸起边框</div><div class="ttdef"><b>定义</b> Panel.h:13</div></div>
+<div class="ttc" id="anamespacesw_html_aff2f009267ebe4714fea2e8f620fdc1fa6adf97f83acf6453d4a6a4b1070f3754"><div class="ttname"><a href="namespacesw.html#aff2f009267ebe4714fea2e8f620fdc1fa6adf97f83acf6453d4a6a4b1070f3754">sw::HotKeyCombination::None</a></div><div class="ttdeci">@ None</div><div class="ttdoc">Unmodified keys</div><div class="ttdef"><b>定义</b> HotKeyControl.h:24</div></div>
+<div class="ttc" id="astructsw_1_1ProcMsg_html"><div class="ttname"><a href="structsw_1_1ProcMsg.html">sw::ProcMsg</a></div><div class="ttdoc">对Windows窗口消息的封装</div><div class="ttdef"><b>定义</b> ProcMsg.h:10</div></div>
+<div class="ttc" id="astructsw_1_1Thickness_html"><div class="ttname"><a href="structsw_1_1Thickness.html">sw::Thickness</a></div><div class="ttdoc">表示矩形区域周围边框的厚度</div><div class="ttdef"><b>定义</b> Thickness.h:15</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_01fcd3835fb4e7d9331b722d86291b65.html">sw</a></li><li class="navelem"><a class="el" href="dir_ed5f6ece24ffcc4307a76d27c2494db3.html">inc</a></li><li class="navelem"><b>Panel.h</b></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><b>sw</b></li><li class="navelem"><b>inc</b></li><li class="navelem"><b>Panel.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>
