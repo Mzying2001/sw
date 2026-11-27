@@ -1,9 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 
-# Exclude generated files from language statistics
-docs/           linguist-generated=true
-single_header/  linguist-generated=true
-
 # Do not show diffs for documentation files
 docs/** -diff
+
+# Exclude generated files from language statistics
+docs/**          linguist-generated=true
+single_header/** linguist-generated=true
