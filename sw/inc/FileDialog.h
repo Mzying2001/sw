@@ -354,14 +354,12 @@ namespace sw
         OpenFileDialog();
 
         /**
-         * @brief 显示对话框，并指定所有者窗口
-         * @return 若用户选择了文件则返回true，否则返回false
+         * @copydoc sw::FileDialog::ShowDialog(Window *)
          */
         virtual int ShowDialog(Window *owner = nullptr) override;
 
         /**
-         * @brief 显示对话框，并指定所有者窗口
-         * @return 若用户选择了文件则返回true，否则返回false
+         * @copydoc sw::FileDialog::ShowDialog(Window &)
          */
         virtual int ShowDialog(Window &owner) override;
     };
@@ -389,21 +387,18 @@ namespace sw
         SaveFileDialog();
 
         /**
-         * @brief 显示对话框，并指定所有者窗口
-         * @return 若用户选择了文件则返回true，否则返回false
+         * @copydoc sw::FileDialog::ShowDialog(Window *)
          */
         virtual int ShowDialog(Window *owner = nullptr) override;
 
         /**
-         * @brief 显示对话框，并指定所有者窗口
-         * @return 若用户选择了文件则返回true，否则返回false
+         * @copydoc sw::FileDialog::ShowDialog(Window &)
          */
         virtual int ShowDialog(Window &owner) override;
 
     protected:
         /**
-         * @brief 处理文件路径，获取文件路径时会先调用这个函数对返回值进行处理
-         * @param fileName 获取到的文件路径，可通过修改该值改变FileName和FileNames属性获取到的内容
+         * @copydoc sw::FileDialog::ProcessFileName
          */
         virtual void ProcessFileName(std::wstring &fileName) override;
 

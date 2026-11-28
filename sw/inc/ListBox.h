@@ -81,59 +81,47 @@ namespace sw
 
     protected:
         /**
-         * @brief 获取默认数据源，当ItemsSource未设置时使用该数据源
-         * @return 默认数据源的IList指针，若无默认数据源则返回nullptr
-         * @note 子类应确保返回的IList在ItemsControl生命周期内始终有效，且保证多次调用返回同一指针
+         * @copydoc sw::ItemsControl::GetDefaultItemsSource
          */
         virtual IList *GetDefaultItemsSource() override final;
 
         /**
-         * @brief 当前数据源改变时调用该函数
-         * @param oldItemsSource 旧的数据源
-         * @param newItemsSource 新的数据源
+         * @copydoc sw::ItemsControl::OnCurrentItemsSourceChanged
          */
         virtual void OnCurrentItemsSourceChanged(IList *oldItemsSource, IList *newItemsSource) override;
 
         /**
-         * @brief 当数据源集合发生变更时调用该函数
-         * @param args 包含集合变更信息的事件参数
+         * @copydoc sw::ItemsControl::OnCurrentItemsSourceCollectionChanged
          */
         virtual void OnCurrentItemsSourceCollectionChanged(const NotifyCollectionChangedEventArgs &args) override;
 
         /**
-         * @brief 选中项的索引，当无选中项时为-1
+         * @copydoc sw::ItemsControl::GetSelectedIndex
          */
         virtual int GetSelectedIndex() override;
 
         /**
-         * @brief 设置选中项索引
+         * @copydoc sw::ItemsControl::SetSelectedIndex
          */
         virtual void SetSelectedIndex(int index) override;
 
         /**
-         * @brief 字体改变时调用该函数
-         * @param hfont 字体句柄
+         * @copydoc sw::WndBase::FontChanged
          */
         virtual void FontChanged(HFONT hfont) override;
 
         /**
-         * @brief 当父窗口接收到控件的WM_COMMAND时调用该函数
-         * @param code 通知代码
+         * @copydoc sw::WndBase::OnCommand
          */
         virtual void OnCommand(int code) override;
 
         /**
-         * @brief 接收到WM_CONTEXTMENU后调用目标控件的该函数
-         * @param isKeyboardMsg 消息是否由按下快捷键（Shift+F10、VK_APPS）产生
-         * @param mousePosition 鼠标在屏幕中的位置
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnContextMenu
          */
         virtual bool OnContextMenu(bool isKeyboardMsg, const Point &mousePosition) override;
 
         /**
-         * @brief 父窗口接收到WM_DRAWITEM后且父窗口OnDrawItem函数返回false时调用发出通知控件的该函数
-         * @param pDrawItem 包含有关要绘制的项和所需绘图类型的信息的结构体指针
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnDrawItemSelf
          */
         virtual bool OnDrawItemSelf(DRAWITEMSTRUCT *pDrawItem) override;
 

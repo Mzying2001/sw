@@ -150,12 +150,12 @@ namespace sw
 
     public:
         /**
-         * @brief 获取Tag
+         * @copydoc sw::ITag::GetTag
          */
         virtual Variant GetTag() const override final;
 
         /**
-         * @brief 设置Tag
+         * @copydoc sw::ITag::SetTag
          */
         virtual void SetTag(const Variant &tag) override final;
 

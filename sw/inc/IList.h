@@ -76,8 +76,7 @@ namespace sw
         virtual ~IListT() = default;
 
         /**
-         * @brief 获取列表元素的类型信息
-         * @return 元素类型的std::type_index
+         * @copydoc sw::IList::GetElementType
          */
         virtual std::type_index GetElementType() const noexcept override final
         {
@@ -85,10 +84,7 @@ namespace sw
         }
 
         /**
-         * @brief 获取指定索引处元素的Variant引用
-         * @param index 元素索引
-         * @return 元素的Variant引用
-         * @throws std::out_of_range 索引超出范围
+         * @copydoc sw::IList::GetVariantAt(int)
          */
         virtual Variant GetVariantAt(int index) override final
         {
@@ -96,11 +92,7 @@ namespace sw
         }
 
         /**
-         * @brief 获取指定索引处元素的Variant副本
-         * @param index 元素索引
-         * @return 元素的Variant副本
-         * @throws std::out_of_range 索引超出范围
-         * @throws std::logic_error T不可拷贝构造时
+         * @copydoc sw::IList::GetVariantAt(int) const
          */
         virtual Variant GetVariantAt(int index) const override final
         {
@@ -227,8 +219,7 @@ namespace sw
 
     public:
         /**
-         * @brief 返回列表中的元素数量
-         * @return 元素数量
+         * @copydoc sw::IList::Count
          */
         virtual int Count() const noexcept = 0;
 

@@ -120,13 +120,12 @@ namespace sw
 
     protected:
         /**
-         * @brief 对WndProc的封装
+         * @copydoc sw::WndBase::WndProc
          */
         virtual LRESULT WndProc(ProcMsg &refMsg) override;
 
         /**
-         * @brief 当WM_COMMAND接收到菜单命令时调用该函数
-         * @param id 菜单id
+         * @copydoc sw::WndBase::OnMenuCommand
          */
         virtual void OnMenuCommand(int id) override;
 

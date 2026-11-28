@@ -81,10 +81,7 @@ namespace sw
 
     protected:
         /**
-         * @brief 父窗口接收到WM_NOTIFY后且父窗口OnNotify函数返回false时调用发出通知控件的该函数
-         * @param pNMHDR 包含有关通知消息的信息
-         * @param result 函数返回值为true时将该值作为消息的返回值
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnNotified
          */
         virtual bool OnNotified(NMHDR *pNMHDR, LRESULT &result) override;
 

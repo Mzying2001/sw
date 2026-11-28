@@ -326,10 +326,7 @@ namespace sw
         }
 
         /**
-         * @brief 接收到WM_VSCROLL时调用目标控件的该函数
-         * @param event 事件类型，即消息wParam的低字
-         * @param pos 当前滚动条的位置，仅当event为SB_THUMBPOSITION或SB_THUMBTRACK时有效
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnVerticalScroll
          */
         virtual bool OnVerticalScroll(int event, int pos) override
         {
@@ -339,10 +336,7 @@ namespace sw
         }
 
         /**
-         * @brief 接收到WM_HSCROLL时调用目标控件的该函数
-         * @param event 事件类型，即消息wParam的低字
-         * @param pos 当前滚动条的位置，仅当event为SB_THUMBPOSITION或SB_THUMBTRACK时有效
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnHorizontalScroll
          */
         virtual bool OnHorizontalScroll(int event, int pos) override
         {
@@ -352,8 +346,7 @@ namespace sw
         }
 
         /**
-         * @brief 安排元素位置
-         * @param finalSize 最终元素所安排的位置
+         * @copydoc sw::ILayout::Arrange
          */
         virtual void Arrange(const sw::Rect &finalPosition) override
         {
@@ -362,9 +355,7 @@ namespace sw
         }
 
         /**
-         * @brief 测量元素所需尺寸，无需考虑边框和边距
-         * @param availableSize 可用的尺寸
-         * @return 返回元素需要占用的尺寸
+         * @copydoc sw::UIElement::MeasureOverride
          */
         virtual Size MeasureOverride(const Size &availableSize) override
         {
@@ -380,8 +371,7 @@ namespace sw
         }
 
         /**
-         * @brief 安排子元素的位置，可重写该函数以实现自定义布局
-         * @param finalSize 可用于排列子元素的最终尺寸
+         * @copydoc sw::UIElement::ArrangeOverride
          */
         virtual void ArrangeOverride(const Size &finalSize) override
         {
@@ -400,9 +390,7 @@ namespace sw
         }
 
         /**
-         * @brief 尝试将指定的矩形区域移动到可视区域内
-         * @param screenRect 要移动到可视区域的矩形在屏幕中的位置
-         * @return 若已处理该请求则返回true，否则返回false以继续向上冒泡
+         * @copydoc sw::UIElement::RequestBringIntoView
          */
         virtual bool RequestBringIntoView(const sw::Rect &screenRect) override
         {
@@ -449,9 +437,7 @@ namespace sw
         }
 
         /**
-         * @brief 路由事件经过当前元素时调用该函数
-         * @param eventArgs 事件参数
-         * @param handler 事件处理函数，值为空时表示当前元素没有注册该事件处理函数
+         * @copydoc sw::UIElement::OnRoutedEvent
          */
         virtual void OnRoutedEvent(RoutedEventArgs &eventArgs, const RoutedEventHandler &handler) override
         {

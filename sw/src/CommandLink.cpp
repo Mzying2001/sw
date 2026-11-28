@@ -37,11 +37,11 @@ void sw::CommandLink::UpdateButtonStyle(bool focused)
     SetStyle(focused ? (style | BS_DEFCOMMANDLINK) : (style | BS_COMMANDLINK));
 }
 
-bool sw::CommandLink::OnSetFocus(HWND hPreFocus)
+bool sw::CommandLink::OnSetFocus(HWND hPrevFocus)
 {
     UpdateButtonStyle(true);
     Redraw();
-    return ButtonBase::OnSetFocus(hPreFocus);
+    return ButtonBase::OnSetFocus(hPrevFocus);
 }
 
 bool sw::CommandLink::OnKillFocus(HWND hNextFocus)

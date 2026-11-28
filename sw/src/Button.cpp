@@ -11,11 +11,11 @@ void sw::Button::UpdateButtonStyle(bool focused)
     this->SetStyle(BS_DEFPUSHBUTTON, focused); // BS_PUSHBUTTON == 0
 }
 
-bool sw::Button::OnSetFocus(HWND hPreFocus)
+bool sw::Button::OnSetFocus(HWND hPrevFocus)
 {
     this->UpdateButtonStyle(true);
     this->Redraw();
-    return this->ButtonBase::OnSetFocus(hPreFocus);
+    return this->ButtonBase::OnSetFocus(hPrevFocus);
 }
 
 bool sw::Button::OnKillFocus(HWND hNextFocus)

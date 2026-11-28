@@ -65,9 +65,7 @@ namespace sw
 
     protected:
         /**
-         * @brief 设置背景颜色
-         * @param color 要设置的颜色
-         * @param redraw 是否重绘
+         * @copydoc sw::UIElement::OnSetBackColor
          */
         virtual void OnSetBackColor(Color color, bool redraw) override;
     };

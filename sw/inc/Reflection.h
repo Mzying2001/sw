@@ -796,8 +796,7 @@ namespace sw
 
     private:
         /**
-         * @brief 获取装箱对象的类型信息
-         * @return 装箱对象中值的类型索引
+         * @copydoc sw::DynamicObject::GetBoxedType
          */
         virtual std::type_index GetBoxedType() const noexcept override
         {
@@ -805,8 +804,7 @@ namespace sw
         }
 
         /**
-         * @brief 判断对象是否为装箱的多态类型
-         * @return 如果对象为装箱的多态类型则返回true，否则返回false
+         * @copydoc sw::DynamicObject::IsBoxedPolymorphic
          */
         virtual bool IsBoxedPolymorphic() const noexcept override
         {
@@ -814,8 +812,7 @@ namespace sw
         }
 
         /**
-         * @brief 获取装箱对象的原始指针
-         * @return 指向装箱对象中值的指针，若当前对象不是装箱对象或为空引用则返回nullptr
+         * @copydoc sw::DynamicObject::GetBoxedRawPtr()
          */
         virtual void *GetBoxedRawPtr() noexcept override
         {
@@ -825,8 +822,7 @@ namespace sw
         }
 
         /**
-         * @brief 获取装箱对象的原始指针
-         * @return 指向装箱对象中值的常量指针，若当前对象不是装箱对象或为空引用则返回nullptr
+         * @copydoc sw::DynamicObject::GetBoxedRawPtr() const
          */
         virtual const void *GetBoxedRawPtr() const noexcept override
         {

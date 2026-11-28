@@ -65,34 +65,27 @@ namespace sw
 
     protected:
         /**
-         * @brief Text属性更改时调用此函数
+         * @copydoc sw::WndBase::OnTextChanged
          */
         virtual void OnTextChanged() override;
 
         /**
-         * @brief 控件句柄发生改变时调用该函数
-         * @param hwnd 新的控件句柄
+         * @copydoc sw::Control::OnHandleChanged
          */
         virtual void OnHandleChanged(HWND hwnd) override;
 
         /**
-         * @brief 接收到WM_MOVE时调用该函数
-         * @param newClientPosition 移动后用户区左上角的位置
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnMove
          */
         virtual bool OnMove(const Point &newClientPosition) override;
 
         /**
-         * @brief 接收到WM_SIZE时调用该函数
-         * @param newClientSize 改变后的用户区尺寸
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnSize
          */
         virtual bool OnSize(const Size &newClientSize) override;
 
         /**
-         * @brief 接收到WM_KILLFOCUS时调用该函数
-         * @param hNextFocus 接收到焦点的hwnd，可能为NULL
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnKillFocus
          */
         virtual bool OnKillFocus(HWND hNextFocus) override;
 

@@ -54,8 +54,7 @@ namespace sw
 
     protected:
         /**
-         * @brief 获取属性更改事件委托的引用
-         * @note PropertyChanged事件使用该函数返回的委托来保存事件处理程序
+         * @copydoc sw::INotifyPropertyChanged::GetPropertyChangedEventDelegate
          */
         virtual PropertyChangedEventHandler &GetPropertyChangedEventDelegate() override final
         {

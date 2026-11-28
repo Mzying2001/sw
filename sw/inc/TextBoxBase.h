@@ -65,24 +65,17 @@ namespace sw
         virtual std::wstring &GetInternalText() override;
 
         /**
-         * @brief 当父窗口接收到控件的WM_COMMAND时调用该函数
-         * @param code 通知代码
+         * @copydoc sw::WndBase::OnCommand
          */
         virtual void OnCommand(int code) override;
 
         /**
-         * @brief 接收到WM_CHAR时调用该函数
-         * @param ch 按键的字符代码
-         * @param flags 附加信息
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnChar
          */
         virtual bool OnChar(wchar_t ch, const KeyFlags &flags) override;
 
         /**
-         * @brief 接收到WM_KEYDOWN时调用该函数
-         * @param key 虚拟按键
-         * @param flags 附加信息
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnKeyDown
          */
         virtual bool OnKeyDown(VirtualKey key, const KeyFlags &flags) override;
 

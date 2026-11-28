@@ -63,27 +63,22 @@ namespace sw
 
     protected:
         /**
-         * @brief 接收到WM_SIZE时调用该函数
-         * @param newClientSize 改变后的用户区尺寸
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnSize
          */
         virtual bool OnSize(const Size &newClientSize) override;
 
         /**
-         * @brief Text属性更改时调用此函数
+         * @copydoc sw::WndBase::OnTextChanged
          */
         virtual void OnTextChanged() override;
 
         /**
-         * @brief 字体改变时调用该函数
-         * @param hfont 字体句柄
+         * @copydoc sw::WndBase::FontChanged
          */
         virtual void FontChanged(HFONT hfont) override;
 
         /**
-         * @brief 测量元素所需尺寸，无需考虑边框和边距
-         * @param availableSize 可用的尺寸
-         * @return 返回元素需要占用的尺寸
+         * @copydoc sw::UIElement::MeasureOverride
          */
         virtual Size MeasureOverride(const Size &availableSize) override;
 

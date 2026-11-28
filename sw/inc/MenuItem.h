@@ -176,27 +176,23 @@ namespace sw
 
     protected:
         /**
-         * @brief 当Tag更改时调用此函数
+         * @copydoc sw::FrameworkElement::OnTagChanged
          */
         virtual void OnTagChanged() override;
 
     public:
         /**
-         * @brief 获取逻辑树中的父元素
-         * @return 父元素指针，如果没有父元素则返回nullptr
+         * @copydoc sw::FrameworkElement::GetParent
          */
         virtual MenuItem *GetParent() const override final;
 
         /**
-         * @brief 获取逻辑树中的子元素数量
-         * @return 子元素数量
+         * @copydoc sw::FrameworkElement::GetChildCount
          */
         virtual int GetChildCount() const override final;
 
         /**
-         * @brief 获取逻辑树中指定索引处的子元素
-         * @param index 子元素索引
-         * @throw std::out_of_range 如果索引超出范围
+         * @copydoc sw::FrameworkElement::GetChildAt
          */
         virtual MenuItem &GetChildAt(int index) const override final;
 

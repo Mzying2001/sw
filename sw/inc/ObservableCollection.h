@@ -67,8 +67,7 @@ namespace sw
 
     protected:
         /**
-         * @brief 获取集合变更事件委托的引用
-         * @note CollectionChanged事件使用该函数返回的委托来保存事件处理程序
+         * @copydoc sw::INotifyCollectionChanged::GetCollectionChangedEventDelegate
          */
         virtual NotifyCollectionChangedEventHandler &GetCollectionChangedEventDelegate() override final
         {
@@ -328,8 +327,7 @@ namespace sw
 
     public:
         /**
-         * @brief 返回列表中的元素数量
-         * @return 元素数量
+         * @copydoc sw::IList::Count
          */
         virtual int Count() const noexcept override final
         {
@@ -337,10 +335,7 @@ namespace sw
         }
 
         /**
-         * @brief 获取指定索引处的元素引用
-         * @param index 元素索引
-         * @return 元素引用
-         * @throws std::out_of_range 索引超出范围
+         * @copydoc sw::IListT::GetAt(int)
          */
         virtual T &GetAt(int index) override final
         {
@@ -348,10 +343,7 @@ namespace sw
         }
 
         /**
-         * @brief 获取指定索引处的const元素引用
-         * @param index 元素索引
-         * @return const元素引用
-         * @throws std::out_of_range 索引超出范围
+         * @copydoc sw::IListT::GetAt(int) const
          */
         virtual const T &GetAt(int index) const override final
         {
@@ -359,11 +351,7 @@ namespace sw
         }
 
         /**
-         * @brief 设置指定索引处的元素值
-         * @param index 元素索引
-         * @param value 要设置的值
-         * @throws std::out_of_range 索引超出范围
-         * @throws std::logic_error T不可拷贝赋值时
+         * @copydoc sw::IListT::SetAt(int,const T &)
          */
         virtual void SetAt(int index, const T &value) override final
         {
@@ -377,11 +365,7 @@ namespace sw
         }
 
         /**
-         * @brief 设置指定索引处的元素值（移动语义）
-         * @param index 元素索引
-         * @param value 要设置的值
-         * @throws std::out_of_range 索引超出范围
-         * @throws std::logic_error T不可移动赋值时
+         * @copydoc sw::IListT::SetAt(int,T &&)
          */
         virtual void SetAt(int index, T &&value) override final
         {

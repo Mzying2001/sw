@@ -225,79 +225,57 @@ namespace sw
 
     protected:
         /**
-         * @brief 获取默认数据源，当ItemsSource未设置时使用该数据源
-         * @return 默认数据源的IList指针，若无默认数据源则返回nullptr
-         * @note 子类应确保返回的IList在ItemsControl生命周期内始终有效，且保证多次调用返回同一指针
+         * @copydoc sw::ItemsControl::GetDefaultItemsSource
          */
         virtual IList *GetDefaultItemsSource() override final;
 
         /**
-         * @brief 当前数据源改变时调用该函数
-         * @param oldItemsSource 旧的数据源
-         * @param newItemsSource 新的数据源
+         * @copydoc sw::ItemsControl::OnCurrentItemsSourceChanged
          */
         virtual void OnCurrentItemsSourceChanged(IList *oldItemsSource, IList *newItemsSource) override;
 
         /**
-         * @brief 当数据源集合发生变更时调用该函数
-         * @param args 包含集合变更信息的事件参数
+         * @copydoc sw::ItemsControl::OnCurrentItemsSourceCollectionChanged
          */
         virtual void OnCurrentItemsSourceCollectionChanged(const NotifyCollectionChangedEventArgs &args) override;
 
         /**
-         * @brief 选中项的索引，当无选中项时为-1
+         * @copydoc sw::ItemsControl::GetSelectedIndex
          */
         virtual int GetSelectedIndex() override;
 
         /**
-         * @brief 设置选中项索引
+         * @copydoc sw::ItemsControl::SetSelectedIndex
          */
         virtual void SetSelectedIndex(int index) override;
 
         /**
-         * @brief 设置背景颜色
-         * @param color 要设置的颜色
-         * @param redraw 是否重绘
+         * @copydoc sw::UIElement::OnSetBackColor
          */
         virtual void OnSetBackColor(Color color, bool redraw) override;
 
         /**
-         * @brief 设置文本颜色
-         * @param color 要设置的颜色
-         * @param redraw 是否重绘
+         * @copydoc sw::UIElement::OnSetTextColor
          */
         virtual void OnSetTextColor(Color color, bool redraw) override;
 
         /**
-         * @brief 接收到WM_NOTIFY后调用该函数
-         * @param pNMHDR 包含有关通知消息的信息
-         * @param result 函数返回值为true时将该值作为消息的返回值，默认值为0
-         * @return 若已处理该消息则返回true，否则调用发出通知控件的OnNotified函数，依据其返回值判断是否调用DefaultWndProc
+         * @copydoc sw::WndBase::OnNotify
          */
         virtual bool OnNotify(NMHDR *pNMHDR, LRESULT &result) override;
 
         /**
-         * @brief 父窗口接收到WM_NOTIFY后且父窗口OnNotify函数返回false时调用发出通知控件的该函数
-         * @param pNMHDR 包含有关通知消息的信息
-         * @param result 函数返回值为true时将该值作为消息的返回值
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnNotified
          */
         virtual bool OnNotified(NMHDR *pNMHDR, LRESULT &result) override;
 
         /**
-         * @brief 绘制控件前调用该函数
-         * @param pNMCD 包含有关自定义绘制的信息
-         * @param result 函数返回值为true时将该值作为NM_CUSTOMDRAW消息的返回值
-         * @return 若已完成绘制则返回true，否则返回false以使用默认绘制
+         * @copydoc sw::Control::OnPrePaint
          */
         virtual bool OnPrePaint(NMCUSTOMDRAW *pNMCD, LRESULT &result) override;
 
         /**
-         * @brief 绘制子项前调用该函数
-         * @param pNMCD 包含有关自定义绘制的信息
-         * @param subItem 若消息包含CDDS_SUBITEM标志则该值为true，否则为false
-         * @param result 函数返回值为true时将该值作为NM_CUSTOMDRAW消息的返回值
-         * @return 若已完成绘制则返回true，否则返回false以使用默认绘制
+         * @copydoc sw::Control::OnItemPrePaint
          */
         virtual bool OnItemPrePaint(NMCUSTOMDRAW *pNMCD, bool subItem, LRESULT &result) override;
 

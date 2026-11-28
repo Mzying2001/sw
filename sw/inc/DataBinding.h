@@ -43,8 +43,7 @@ namespace sw
         }
 
         /**
-         * @brief 更新目标属性的值
-         * @return 如果更新成功则返回true，否则返回false
+         * @copydoc sw::BindingBase::UpdateTarget
          */
         virtual bool UpdateTarget() override
         {
@@ -52,8 +51,7 @@ namespace sw
         }
 
         /**
-         * @brief 更新源属性的值
-         * @return 如果更新成功则返回true，否则返回false
+         * @copydoc sw::BindingBase::UpdateSource
          */
         virtual bool UpdateSource() override
         {
@@ -61,7 +59,7 @@ namespace sw
         }
 
         /**
-         * @brief 获取目标属性ID
+         * @copydoc sw::BindingBase::GetTargetPropertyId
          */
         virtual FieldId GetTargetPropertyId() const override
         {
@@ -69,7 +67,7 @@ namespace sw
         }
 
         /**
-         * @brief 获取源属性ID
+         * @copydoc sw::BindingBase::GetSourcePropertyId
          */
         virtual FieldId GetSourcePropertyId() const override
         {

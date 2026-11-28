@@ -42,12 +42,12 @@ namespace sw
 
     protected:
         /**
-         * @brief 被单击时调用该函数
+         * @copydoc sw::ButtonBase::OnClicked
          */
         virtual void OnClicked() override;
 
         /**
-         * @brief 被双击时调用该函数
+         * @copydoc sw::ButtonBase::OnDoubleClicked
          */
         virtual void OnDoubleClicked() override;
     };

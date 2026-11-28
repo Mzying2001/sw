@@ -64,15 +64,12 @@ namespace sw
         virtual void OnDoubleClicked();
 
         /**
-         * @brief 当父窗口接收到控件的WM_COMMAND时调用该函数
-         * @param code 通知代码
+         * @copydoc sw::WndBase::OnCommand
          */
         virtual void OnCommand(int code) override;
 
         /**
-         * @brief 测量元素所需尺寸，无需考虑边框和边距
-         * @param availableSize 可用的尺寸
-         * @return 返回元素需要占用的尺寸
+         * @copydoc sw::UIElement::MeasureOverride
          */
         virtual Size MeasureOverride(const Size &availableSize) override;
 

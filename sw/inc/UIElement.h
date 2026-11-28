@@ -571,37 +571,32 @@ namespace sw
         bool BringIntoView();
 
         /**
-         * @brief 尝试将对象转换成UIElement
-         * @return 若函数成功则返回UIElement指针，否则返回nullptr
+         * @copydoc sw::WndBase::ToUIElement
          */
         virtual UIElement *ToUIElement() override final;
 
         /**
-         * @brief 获取逻辑树中的父元素
-         * @return 父元素指针，如果没有父元素则返回nullptr
+         * @copydoc sw::FrameworkElement::GetParent
          */
         virtual UIElement *GetParent() const override final;
 
         /**
-         * @brief 获取逻辑树中的子元素数量
-         * @return 子元素数量
+         * @copydoc sw::FrameworkElement::GetChildCount
          */
         virtual int GetChildCount() const override final;
 
         /**
-         * @brief 获取逻辑树中指定索引处的子元素
-         * @param index 子元素索引
-         * @throw std::out_of_range 如果索引超出范围
+         * @copydoc sw::FrameworkElement::GetChildAt
          */
         virtual UIElement &GetChildAt(int index) const override final;
 
         /**
-         * @brief 获取布局标记
+         * @copydoc sw::ILayout::GetLayoutTag
          */
         virtual uint64_t GetLayoutTag() const override;
 
         /**
-         * @brief 获取当前元素所需尺寸
+         * @copydoc sw::ILayout::GetDesireSize
          */
         virtual Size GetDesireSize() const override;
 
@@ -619,14 +614,12 @@ namespace sw
         virtual UIElement &GetChildLayoutAt(int index) const override final;
 
         /**
-         * @brief 测量元素所需尺寸
-         * @param availableSize 可用的尺寸
+         * @copydoc sw::ILayout::Measure
          */
         virtual void Measure(const Size &availableSize) override;
 
         /**
-         * @brief 安排元素位置
-         * @param finalSize 最终元素所安排的位置
+         * @copydoc sw::ILayout::Arrange
          */
         virtual void Arrange(const sw::Rect &finalPosition) override;
 
@@ -779,205 +772,142 @@ namespace sw
         virtual void OnRoutedEvent(RoutedEventArgs &eventArgs, const RoutedEventHandler &handler);
 
         /**
-         * @brief 设置父窗口
-         * @return 设置是否成功
+         * @copydoc sw::WndBase::SetParent
          */
         virtual bool SetParent(WndBase *parent) override;
 
         /**
-         * @brief 父窗口改变时调用此函数
-         * @param newParent 新的父窗口
+         * @copydoc sw::WndBase::ParentChanged
          */
         virtual void ParentChanged(WndBase *newParent) override;
 
         /**
-         * @brief 接收到WM_CLOSE时调用该函数
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnClose
          */
         virtual bool OnClose() override;
 
         /**
-         * @brief 接收到WM_MOVE时调用该函数
-         * @param newClientPosition 移动后用户区左上角的位置
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnMove
          */
         virtual bool OnMove(const Point &newClientPosition) override;
 
         /**
-         * @brief 接收到WM_SIZE时调用该函数
-         * @param newClientSize 改变后的用户区尺寸
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnSize
          */
         virtual bool OnSize(const Size &newClientSize) override;
 
         /**
-         * @brief Text属性更改时调用此函数
+         * @copydoc sw::WndBase::OnTextChanged
          */
         virtual void OnTextChanged() override;
 
         /**
-         * @brief 字体改变时调用该函数
-         * @param hfont 字体句柄
+         * @copydoc sw::WndBase::FontChanged
          */
         virtual void FontChanged(HFONT hfont) override;
 
         /**
-         * @brief Visible属性改变时调用此函数
+         * @copydoc sw::WndBase::VisibleChanged
          */
         virtual void VisibleChanged(bool newVisible) override;
 
         /**
-         * @brief 接收到WM_SETFOCUS时调用该函数
-         * @param hPrevFocus 丢失焦点的hwnd，可能为NULL
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnSetFocus
          */
         virtual bool OnSetFocus(HWND hPrevFocus) override;
 
         /**
-         * @brief 接收到WM_KILLFOCUS时调用该函数
-         * @param hNextFocus 接收到焦点的hwnd，可能为NULL
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnKillFocus
          */
         virtual bool OnKillFocus(HWND hNextFocus) override;
 
         /**
-         * @brief 接收到WM_CHAR时调用该函数
-         * @param ch 按键的字符代码
-         * @param flags 附加信息
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnChar
          */
         virtual bool OnChar(wchar_t ch, const KeyFlags &flags) override;
 
         /**
-         * @brief 接收到WM_KEYDOWN时调用该函数
-         * @param key 虚拟按键
-         * @param flags 附加信息
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnKeyDown
          */
         virtual bool OnKeyDown(VirtualKey key, const KeyFlags &flags) override;
 
         /**
-         * @brief 接收到WM_KEYUP时调用该函数
-         * @param key 虚拟按键
-         * @param flags 附加信息
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnKeyUp
          */
         virtual bool OnKeyUp(VirtualKey key, const KeyFlags &flags) override;
 
         /**
-         * @brief 接收到WM_MOUSEMOVE时调用该函数
-         * @param mousePosition 鼠标在用户区中的位置
-         * @param keyState 指示某些按键是否按下
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnMouseMove
          */
         virtual bool OnMouseMove(const Point &mousePosition, MouseKey keyState) override;
 
         /**
-         * @brief 接收到WM_MOUSELEAVE时调用该函数
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnMouseLeave
          */
         virtual bool OnMouseLeave() override;
 
         /**
-         * @brief 接收到WM_MOUSEWHEEL时调用该函数
-         * @param wheelDelta 滚轮滚动的距离，为120的倍数
-         * @param mousePosition 鼠标在用户区中的位置
-         * @param keyState 指示某些按键是否按下
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnMouseWheel
          */
         virtual bool OnMouseWheel(int wheelDelta, const Point &mousePosition, MouseKey keyState) override;
 
         /**
-         * @brief 接收到WM_LBUTTONDOWN时调用该函数
-         * @param mousePosition 鼠标在用户区中的位置
-         * @param keyState 指示某些按键是否按下
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnMouseLeftButtonDown
          */
         virtual bool OnMouseLeftButtonDown(const Point &mousePosition, MouseKey keyState) override;
 
         /**
-         * @brief 接收到WM_LBUTTONUP时调用该函数
-         * @param mousePosition 鼠标在用户区中的位置
-         * @param keyState 指示某些按键是否按下
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnMouseLeftButtonUp
          */
         virtual bool OnMouseLeftButtonUp(const Point &mousePosition, MouseKey keyState) override;
 
         /**
-         * @brief 接收到WM_RBUTTONDOWN时调用该函数
-         * @param mousePosition 鼠标在用户区中的位置
-         * @param keyState 指示某些按键是否按下
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnMouseRightButtonDown
          */
         virtual bool OnMouseRightButtonDown(const Point &mousePosition, MouseKey keyState) override;
 
         /**
-         * @brief 接收到WM_RBUTTONUP时调用该函数
-         * @param mousePosition 鼠标在用户区中的位置
-         * @param keyState 指示某些按键是否按下
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnMouseRightButtonUp
          */
         virtual bool OnMouseRightButtonUp(const Point &mousePosition, MouseKey keyState) override;
 
         /**
-         * @brief 接收到WM_MBUTTONDOWN时调用该函数
-         * @param mousePosition 鼠标在用户区中的位置
-         * @param keyState 指示某些按键是否按下
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnMouseMiddleButtonDown
          */
         virtual bool OnMouseMiddleButtonDown(const Point &mousePosition, MouseKey keyState) override;
 
         /**
-         * @brief 接收到WM_MBUTTONUP时调用该函数
-         * @param mousePosition 鼠标在用户区中的位置
-         * @param keyState 指示某些按键是否按下
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnMouseMiddleButtonUp
          */
         virtual bool OnMouseMiddleButtonUp(const Point &mousePosition, MouseKey keyState) override;
 
         /**
-         * @brief 接收到WM_CONTEXTMENU后调用目标控件的该函数
-         * @param isKeyboardMsg 消息是否由按下快捷键（Shift+F10、VK_APPS）产生
-         * @param mousePosition 鼠标在屏幕中的位置
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnContextMenu
          */
         virtual bool OnContextMenu(bool isKeyboardMsg, const Point &mousePosition) override;
 
         /**
-         * @brief 当WM_COMMAND接收到菜单命令时调用该函数
-         * @param id 菜单id
+         * @copydoc sw::WndBase::OnMenuCommand
          */
         virtual void OnMenuCommand(int id) override;
 
         /**
-         * @brief 父窗口接收到WM_CTLCOLORxxx时调用对应控件的该函数
-         * @param hdc 控件的显示上下文句柄
-         * @param hRetBrush 要返回的画笔
-         * @return 若返回true则将hRetBrush作为消息的返回值，否则使用DefaultWndProc的返回值
+         * @copydoc sw::WndBase::OnColor
          */
         virtual bool OnColor(HDC hdc, HBRUSH &hRetBrush) override;
 
         /**
-         * @brief 接收到WM_SETCURSOR消息时调用该函数
-         * @param hwnd 鼠标所在窗口的句柄
-         * @param hitTest hit-test的结果，详见WM_NCHITTEST消息的返回值
-         * @param message 触发该事件的鼠标消息，如WM_MOUSEMOVE
-         * @param result 消息的返回值，默认为false
-         * @return 若返回true则将result作为消息的返回值，否则使用DefaultWndProc的返回值
+         * @copydoc sw::WndBase::OnSetCursor
          */
         virtual bool OnSetCursor(HWND hwnd, HitTestResult hitTest, int message, bool &result) override;
 
         /**
-         * @brief 接收到WM_DROPFILES时调用该函数
-         * @param hDrop 描述拖入文件的句柄
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnDropFiles
          */
         virtual bool OnDropFiles(HDROP hDrop) override;
 
         /**
-         * @brief 接收到WM_NCHITTEST后调用该函数
-         * @param testPoint 要测试的点在屏幕中的位置
-         * @param result 测试的结果，默认为调用DefaultWndProc的结果
+         * @copydoc sw::WndBase::OnNcHitTest
          */
         virtual void OnNcHitTest(const Point &testPoint, HitTestResult &result) override;
 

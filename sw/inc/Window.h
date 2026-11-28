@@ -198,7 +198,7 @@ namespace sw
 
     protected:
         /**
-         * @brief 对WndProc的封装
+         * @copydoc sw::WndBase::WndProc
          */
         virtual LRESULT WndProc(ProcMsg &refMsg) override;
 
@@ -208,34 +208,27 @@ namespace sw
         virtual LayoutHost *GetDefaultLayout() override;
 
         /**
-         * @brief 接收到WM_CREATE时调用该函数
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnCreate
          */
         virtual bool OnCreate() override;
 
         /**
-         * @brief 接收到WM_CLOSE时调用该函数
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnClose
          */
         virtual bool OnClose() override;
 
         /**
-         * @brief 接收到WM_DESTROY时调用该函数
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnDestroy
          */
         virtual bool OnDestroy() override;
 
         /**
-         * @brief 接收到WM_ERASEBKGND时调用该函数
-         * @param hdc 设备上下文句柄
-         * @param result 若已处理该消息则设为非零值，默认值为0
-         * @return 若返回true则将result作为消息的返回值，否则使用DefaultWndProc的返回值
+         * @copydoc sw::WndBase::OnEraseBackground
          */
         virtual bool OnEraseBackground(HDC hdc, LRESULT &result) override;
 
         /**
-         * @brief 接收到WM_PAINT时调用该函数
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnPaint
          */
         virtual bool OnPaint() override;
 
@@ -246,7 +239,7 @@ namespace sw
         virtual void OnMenuCommand(int id) override;
 
         /**
-         * @brief 当MinWidth、MinHeight、MaxWidth或MaxHeight属性更改时调用此函数
+         * @copydoc sw::UIElement::OnMinMaxSizeChanged
          */
         virtual void OnMinMaxSizeChanged() override;
 

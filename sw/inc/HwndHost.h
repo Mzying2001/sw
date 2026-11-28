@@ -59,21 +59,17 @@ namespace sw
         void InitHwndHost();
 
         /**
-         * @brief 字体改变时调用该函数
-         * @param hfont 字体句柄
+         * @copydoc sw::WndBase::FontChanged
          */
         virtual void FontChanged(HFONT hfont) override;
 
         /**
-         * @brief 接收到WM_SIZE时调用该函数
-         * @param newClientSize 改变后的用户区尺寸
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnSize
          */
         virtual bool OnSize(const Size &newClientSize) override;
 
         /**
-         * @brief 接收到WM_DESTROY时调用该函数
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnDestroy
          */
         virtual bool OnDestroy() override;
 

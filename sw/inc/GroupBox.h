@@ -38,42 +38,32 @@ namespace sw
         virtual LayoutHost *GetDefaultLayout() override;
 
         /**
-         * @brief 绘制边框
-         * @param hdc 绘制设备句柄，可能为NULL
-         * @param rect 绘制边框的矩形区域，该函数会减去边框厚度
-         * @note 若hdc为NULL则不进行绘制，只更新rect
+         * @copydoc sw::Panel::OnDrawBorder
          */
         virtual void OnDrawBorder(HDC hdc, RECT &rect) override;
 
         /**
-         * @brief Text属性更改时调用此函数
+         * @copydoc sw::WndBase::OnTextChanged
          */
         virtual void OnTextChanged() override;
 
         /**
-         * @brief 字体改变时调用该函数
-         * @param hfont 字体句柄
+         * @copydoc sw::WndBase::FontChanged
          */
         virtual void FontChanged(HFONT hfont) override;
 
         /**
-         * @brief 接收到WM_SIZE时调用该函数
-         * @param newClientSize 改变后的用户区尺寸
-         * @return 若已处理该消息则返回true，否则返回false以调用DefaultWndProc
+         * @copydoc sw::WndBase::OnSize
          */
         virtual bool OnSize(const Size &newClientSize) override;
 
         /**
-         * @brief 设置背景颜色
-         * @param color 要设置的颜色
-         * @param redraw 是否重绘
+         * @copydoc sw::UIElement::OnSetBackColor
          */
         virtual void OnSetBackColor(Color color, bool redraw) override;
 
         /**
-         * @brief 设置文本颜色
-         * @param color 要设置的颜色
-         * @param redraw 是否重绘
+         * @copydoc sw::UIElement::OnSetTextColor
          */
         virtual void OnSetTextColor(Color color, bool redraw) override;
 
