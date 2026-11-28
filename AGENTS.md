@@ -64,8 +64,7 @@ The `vs/sw.vcxproj` project has 8 configurations: Debug/Release × MT/default ×
 
 ## Git Commit Conventions
 
-- Use Conventional Commits: `<type>(<scope>): <summary>`
-- Common types: `feat`, `fix`, `refactor`, `build`, `docs`, `test`, `chore`
-- Use an optional scope for the affected class or file, such as `Button`, `CMakeLists.txt`, or no scope
-- Write concise Chinese summaries, matching the existing commit history
-- For non-trivial changes, include a Chinese body explaining the reason and implementation/fix approach
+- Use Conventional Commits: `<type>(<scope>): <summary>`, with concise Chinese summaries.
+- Optional scope: affected project, area, class, or file.
+- For non-trivial changes, explain why and how in the body.
+- When committing, separate production code and test-related changes.
