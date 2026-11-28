@@ -103,7 +103,7 @@ namespace swtest
             }
 
             /**
-             * @brief 获取布局标记
+             * @copydoc sw::ILayout::GetLayoutTag
              */
             virtual uint64_t GetLayoutTag() const override
             {
@@ -111,7 +111,7 @@ namespace swtest
             }
 
             /**
-             * @brief 获取当前期望尺寸
+             * @copydoc sw::ILayout::GetDesireSize
              */
             virtual sw::Size GetDesireSize() const override
             {
@@ -242,7 +242,7 @@ namespace swtest
             }
 
             /**
-             * @brief 获取子布局数量
+             * @copydoc sw::ILayout::GetChildLayoutCount
              */
             virtual int GetChildLayoutCount() const override
             {
@@ -250,8 +250,7 @@ namespace swtest
             }
 
             /**
-             * @brief 获取指定索引处的子布局
-             * @throw std::out_of_range 索引越界时抛出
+             * @copydoc sw::ILayout::GetChildLayoutAt
              */
             virtual sw::ILayout &GetChildLayoutAt(int index) const override
             {
