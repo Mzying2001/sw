@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: CheckableButton.h 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,28 +34,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function() { init_codefold(0); });
-/* @license-end */
-</script>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -67,10 +62,9 @@ $(document).ready(function() { init_codefold(0); });
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('CheckableButton_8h_source.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('CheckableButton_8h_source.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -105,53 +99,53 @@ $(document).ready(function(){initNavTree('CheckableButton_8h_source.html',''); i
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span>{</div>
 <div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="namespacesw.html#a0c271c55532adb17832314d7a5e83951">   10</a></span>    <span class="keyword">enum class</span> <a class="code hl_enumeration" href="namespacesw.html#a0c271c55532adb17832314d7a5e83951">CheckState</a> {</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>        <a class="code hl_enumvalue" href="namespacesw.html#a0c271c55532adb17832314d7a5e83951a881b3634f18ee4f2c2315bd19b75e0ae">Unchecked</a>     = <a class="code hl_class" href="classsw_1_1IValueConverter.html">BST_UNCHECKED</a>,     </div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        <a class="code hl_enumvalue" href="namespacesw.html#a0c271c55532adb17832314d7a5e83951a2627637e263ef687fa978b576580b8b1">Checked</a>       = <a class="code hl_class" href="classsw_1_1IValueConverter.html">BST_CHECKED</a>,       </div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        <a class="code hl_enumvalue" href="namespacesw.html#a0c271c55532adb17832314d7a5e83951aa2d00c353d1f9a5f07852650030dbd53">Indeterminate</a> = <a class="code hl_class" href="classsw_1_1IValueConverter.html">BST_INDETERMINATE</a>, </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="namespacesw.html#a0c271c55532adb17832314d7a5e83951a881b3634f18ee4f2c2315bd19b75e0ae">   11</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#a0c271c55532adb17832314d7a5e83951a881b3634f18ee4f2c2315bd19b75e0ae">Unchecked</a>     = BST_UNCHECKED,     </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="namespacesw.html#a0c271c55532adb17832314d7a5e83951a2627637e263ef687fa978b576580b8b1">   12</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#a0c271c55532adb17832314d7a5e83951a2627637e263ef687fa978b576580b8b1">Checked</a>       = BST_CHECKED,       </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="namespacesw.html#a0c271c55532adb17832314d7a5e83951aa2d00c353d1f9a5f07852650030dbd53">   13</a></span>        <a class="code hl_enumvalue" href="namespacesw.html#a0c271c55532adb17832314d7a5e83951aa2d00c353d1f9a5f07852650030dbd53">Indeterminate</a> = BST_INDETERMINATE, </div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    };</div>
 </div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span></div>
 <div class="foldopen" id="foldopen00019" data-start="{" data-end="};">
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classsw_1_1CheckableButton.html">   19</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classsw_1_1CheckableButton.html">CheckableButton</a> : <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1ButtonBase.html">ButtonBase</a></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classsw_1_1CheckableButton.html">   19</a></span>    <span class="keyword">class </span><a class="code hl_function" href="classsw_1_1CheckableButton.html#a2524d4f78fb668da7d5a27a8d9aed837">CheckableButton</a> : <span class="keyword">public</span> <a class="code hl_function" href="classsw_1_1ButtonBase.html#ae5dad2a65523da878df700fa4aefe3ee">ButtonBase</a></div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    {</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="classsw_1_1CheckableButton.html#ad8a49d1834f5dd09237583795f439547">   25</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;sw::CheckState&gt;</a> <a class="code hl_variable" href="classsw_1_1CheckableButton.html#ad8a49d1834f5dd09237583795f439547">CheckState</a>;</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classsw_1_1CheckableButton.html#a52e1547dc73eb7b8f6cd4ecb523e7f56">   30</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;bool&gt;</a> <a class="code hl_variable" href="classsw_1_1CheckableButton.html#a52e1547dc73eb7b8f6cd4ecb523e7f56">IsChecked</a>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="classsw_1_1CheckableButton.html#ad8a49d1834f5dd09237583795f439547">   25</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;sw::CheckState&gt;</a> <a class="code hl_variable" href="classsw_1_1CheckableButton.html#ad8a49d1834f5dd09237583795f439547">CheckState</a>;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classsw_1_1CheckableButton.html#a52e1547dc73eb7b8f6cd4ecb523e7f56">   30</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;bool&gt;</a> <a class="code hl_variable" href="classsw_1_1CheckableButton.html#a52e1547dc73eb7b8f6cd4ecb523e7f56">IsChecked</a>;</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keyword">public</span>:</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classsw_1_1CheckableButton.html#a2524d4f78fb668da7d5a27a8d9aed837">   36</a></span>        <a class="code hl_function" href="classsw_1_1CheckableButton.html#a2524d4f78fb668da7d5a27a8d9aed837">CheckableButton</a>();</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span></div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="classsw_1_1CheckableButton.html#a5219cae8ff29ce51fc384b1916debb7a">   41</a></span>        <span class="keyword">virtual</span> <a class="code hl_function" href="classsw_1_1CheckableButton.html#a5219cae8ff29ce51fc384b1916debb7a">~CheckableButton</a>() = 0;</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keyword">protected</span>:</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classsw_1_1CheckableButton.html#a60c3d481ee3fd0fc276c76a333222bcd">   47</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1CheckableButton.html#a60c3d481ee3fd0fc276c76a333222bcd">OnClicked</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="classsw_1_1CheckableButton.html#a3c62580780caf5890c49e2117c7832b7">   52</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1CheckableButton.html#a3c62580780caf5890c49e2117c7832b7">OnDoubleClicked</a>() <span class="keyword">override</span>;</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    };</div>
 </div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>}</div>
-<div class="ttc" id="aclasssw_1_1ButtonBase_html"><div class="ttname"><a href="classsw_1_1ButtonBase.html">sw::ButtonBase</a></div><div class="ttdoc">窗口类名为BUTTON的控件类型的基类</div><div class="ttdef"><b>Definition</b> ButtonBase.h:11</div></div>
-<div class="ttc" id="aclasssw_1_1CheckableButton_html"><div class="ttname"><a href="classsw_1_1CheckableButton.html">sw::CheckableButton</a></div><div class="ttdoc">表示可选中的按钮类型（单选框、复选框等）</div><div class="ttdef"><b>Definition</b> CheckableButton.h:20</div></div>
+<div class="ttc" id="aclasssw_1_1ButtonBase_html_ae5dad2a65523da878df700fa4aefe3ee"><div class="ttname"><a href="classsw_1_1ButtonBase.html#ae5dad2a65523da878df700fa4aefe3ee">sw::ButtonBase::ButtonBase</a></div><div class="ttdeci">ButtonBase()</div><div class="ttdoc">初始化ButtonBase</div></div>
 <div class="ttc" id="aclasssw_1_1CheckableButton_html_a2524d4f78fb668da7d5a27a8d9aed837"><div class="ttname"><a href="classsw_1_1CheckableButton.html#a2524d4f78fb668da7d5a27a8d9aed837">sw::CheckableButton::CheckableButton</a></div><div class="ttdeci">CheckableButton()</div><div class="ttdoc">初始化CheckableButton</div></div>
 <div class="ttc" id="aclasssw_1_1CheckableButton_html_a3c62580780caf5890c49e2117c7832b7"><div class="ttname"><a href="classsw_1_1CheckableButton.html#a3c62580780caf5890c49e2117c7832b7">sw::CheckableButton::OnDoubleClicked</a></div><div class="ttdeci">virtual void OnDoubleClicked() override</div><div class="ttdoc">被双击时调用该函数</div></div>
 <div class="ttc" id="aclasssw_1_1CheckableButton_html_a5219cae8ff29ce51fc384b1916debb7a"><div class="ttname"><a href="classsw_1_1CheckableButton.html#a5219cae8ff29ce51fc384b1916debb7a">sw::CheckableButton::~CheckableButton</a></div><div class="ttdeci">virtual ~CheckableButton()=0</div><div class="ttdoc">析构函数，这里用纯虚函数使该类成为抽象类</div></div>
-<div class="ttc" id="aclasssw_1_1CheckableButton_html_a52e1547dc73eb7b8f6cd4ecb523e7f56"><div class="ttname"><a href="classsw_1_1CheckableButton.html#a52e1547dc73eb7b8f6cd4ecb523e7f56">sw::CheckableButton::IsChecked</a></div><div class="ttdeci">const Property&lt; bool &gt; IsChecked</div><div class="ttdoc">是否选中</div><div class="ttdef"><b>Definition</b> CheckableButton.h:30</div></div>
+<div class="ttc" id="aclasssw_1_1CheckableButton_html_a52e1547dc73eb7b8f6cd4ecb523e7f56"><div class="ttname"><a href="classsw_1_1CheckableButton.html#a52e1547dc73eb7b8f6cd4ecb523e7f56">sw::CheckableButton::IsChecked</a></div><div class="ttdeci">const Property&lt; bool &gt; IsChecked</div><div class="ttdoc">是否选中</div><div class="ttdef"><b>定义</b> CheckableButton.h:30</div></div>
 <div class="ttc" id="aclasssw_1_1CheckableButton_html_a60c3d481ee3fd0fc276c76a333222bcd"><div class="ttname"><a href="classsw_1_1CheckableButton.html#a60c3d481ee3fd0fc276c76a333222bcd">sw::CheckableButton::OnClicked</a></div><div class="ttdeci">virtual void OnClicked() override</div><div class="ttdoc">被单击时调用该函数</div></div>
-<div class="ttc" id="aclasssw_1_1CheckableButton_html_ad8a49d1834f5dd09237583795f439547"><div class="ttname"><a href="classsw_1_1CheckableButton.html#ad8a49d1834f5dd09237583795f439547">sw::CheckableButton::CheckState</a></div><div class="ttdeci">const Property&lt; sw::CheckState &gt; CheckState</div><div class="ttdoc">选中状态</div><div class="ttdef"><b>Definition</b> CheckableButton.h:25</div></div>
-<div class="ttc" id="aclasssw_1_1IValueConverter_html"><div class="ttname"><a href="classsw_1_1IValueConverter.html">sw::IValueConverter</a></div><div class="ttdoc">值转换器接口</div><div class="ttdef"><b>Definition</b> IValueConverter.h:14</div></div>
-<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>Definition</b> Alignment.h:4</div></div>
-<div class="ttc" id="anamespacesw_html_a0c271c55532adb17832314d7a5e83951"><div class="ttname"><a href="namespacesw.html#a0c271c55532adb17832314d7a5e83951">sw::CheckState</a></div><div class="ttdeci">CheckState</div><div class="ttdoc">选中状态枚举类型</div><div class="ttdef"><b>Definition</b> CheckableButton.h:10</div></div>
-<div class="ttc" id="anamespacesw_html_a0c271c55532adb17832314d7a5e83951a2627637e263ef687fa978b576580b8b1"><div class="ttname"><a href="namespacesw.html#a0c271c55532adb17832314d7a5e83951a2627637e263ef687fa978b576580b8b1">sw::CheckState::Checked</a></div><div class="ttdeci">@ Checked</div><div class="ttdoc">已选中</div></div>
-<div class="ttc" id="anamespacesw_html_a0c271c55532adb17832314d7a5e83951a881b3634f18ee4f2c2315bd19b75e0ae"><div class="ttname"><a href="namespacesw.html#a0c271c55532adb17832314d7a5e83951a881b3634f18ee4f2c2315bd19b75e0ae">sw::CheckState::Unchecked</a></div><div class="ttdeci">@ Unchecked</div><div class="ttdoc">未选中</div></div>
-<div class="ttc" id="anamespacesw_html_a0c271c55532adb17832314d7a5e83951aa2d00c353d1f9a5f07852650030dbd53"><div class="ttname"><a href="namespacesw.html#a0c271c55532adb17832314d7a5e83951aa2d00c353d1f9a5f07852650030dbd53">sw::CheckState::Indeterminate</a></div><div class="ttdeci">@ Indeterminate</div><div class="ttdoc">不确定状态</div></div>
+<div class="ttc" id="aclasssw_1_1CheckableButton_html_ad8a49d1834f5dd09237583795f439547"><div class="ttname"><a href="classsw_1_1CheckableButton.html#ad8a49d1834f5dd09237583795f439547">sw::CheckableButton::CheckState</a></div><div class="ttdeci">const Property&lt; sw::CheckState &gt; CheckState</div><div class="ttdoc">选中状态</div><div class="ttdef"><b>定义</b> CheckableButton.h:25</div></div>
+<div class="ttc" id="aclasssw_1_1Property_html"><div class="ttname"><a href="classsw_1_1Property.html">sw::Property</a></div><div class="ttdoc">属性</div><div class="ttdef"><b>定义</b> Property.h:1751</div></div>
+<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>定义</b> Alignment.h:4</div></div>
+<div class="ttc" id="anamespacesw_html_a0c271c55532adb17832314d7a5e83951"><div class="ttname"><a href="namespacesw.html#a0c271c55532adb17832314d7a5e83951">sw::CheckState</a></div><div class="ttdeci">CheckState</div><div class="ttdoc">选中状态枚举类型</div><div class="ttdef"><b>定义</b> CheckableButton.h:10</div></div>
+<div class="ttc" id="anamespacesw_html_a0c271c55532adb17832314d7a5e83951a2627637e263ef687fa978b576580b8b1"><div class="ttname"><a href="namespacesw.html#a0c271c55532adb17832314d7a5e83951a2627637e263ef687fa978b576580b8b1">sw::CheckState::Checked</a></div><div class="ttdeci">@ Checked</div><div class="ttdoc">已选中</div><div class="ttdef"><b>定义</b> CheckableButton.h:12</div></div>
+<div class="ttc" id="anamespacesw_html_a0c271c55532adb17832314d7a5e83951a881b3634f18ee4f2c2315bd19b75e0ae"><div class="ttname"><a href="namespacesw.html#a0c271c55532adb17832314d7a5e83951a881b3634f18ee4f2c2315bd19b75e0ae">sw::CheckState::Unchecked</a></div><div class="ttdeci">@ Unchecked</div><div class="ttdoc">未选中</div><div class="ttdef"><b>定义</b> CheckableButton.h:11</div></div>
+<div class="ttc" id="anamespacesw_html_a0c271c55532adb17832314d7a5e83951aa2d00c353d1f9a5f07852650030dbd53"><div class="ttname"><a href="namespacesw.html#a0c271c55532adb17832314d7a5e83951aa2d00c353d1f9a5f07852650030dbd53">sw::CheckState::Indeterminate</a></div><div class="ttdeci">@ Indeterminate</div><div class="ttdoc">不确定状态</div><div class="ttdef"><b>定义</b> CheckableButton.h:13</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_01fcd3835fb4e7d9331b722d86291b65.html">sw</a></li><li class="navelem"><a class="el" href="dir_ed5f6ece24ffcc4307a76d27c2494db3.html">inc</a></li><li class="navelem"><b>CheckableButton.h</b></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><b>sw</b></li><li class="navelem"><b>inc</b></li><li class="navelem"><b>CheckableButton.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

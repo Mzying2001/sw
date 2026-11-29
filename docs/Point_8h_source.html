@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: Point.h 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,28 +34,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function() { init_codefold(0); });
-/* @license-end */
-</script>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -67,10 +62,9 @@ $(document).ready(function() { init_codefold(0); });
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('Point_8h_source.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('Point_8h_source.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -108,50 +102,49 @@ $(document).ready(function(){initNavTree('Point_8h_source.html',''); initResizab
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacesw.html">sw</a></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>{</div>
 <div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html">   14</a></span>    <span class="keyword">struct </span><a class="code hl_struct" href="structsw_1_1Point.html">Point</a> : <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1IToString.html">IToString</a>&lt;Point&gt;,</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html">   14</a></span>    <span class="keyword">struct </span><a class="code hl_function" href="structsw_1_1Point.html#a9c251e1188e434e09bdb77b964dd177b">Point</a> : <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1IToString.html">IToString</a>&lt;Point&gt;,</div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>                   <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1IEqualityComparable.html">IEqualityComparable</a>&lt;Point&gt; {</div>
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#afceae691252771cc050e8e4152971ba9">   19</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="structsw_1_1Point.html#afceae691252771cc050e8e4152971ba9">x</a>;</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span></div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#a4d0905242fc362a62b21ea6adf2e54e6">   24</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="structsw_1_1Point.html#a4d0905242fc362a62b21ea6adf2e54e6">y</a>;</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#a9c251e1188e434e09bdb77b964dd177b">   29</a></span>        <a class="code hl_function" href="structsw_1_1Point.html#a9c251e1188e434e09bdb77b964dd177b">Point</a>() = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#acddfdfbddba4457b05ff827242c3ce78">   34</a></span>        <a class="code hl_function" href="structsw_1_1Point.html#acddfdfbddba4457b05ff827242c3ce78">Point</a>(<span class="keywordtype">double</span> <a class="code hl_variable" href="structsw_1_1Point.html#afceae691252771cc050e8e4152971ba9">x</a>, <span class="keywordtype">double</span> <a class="code hl_variable" href="structsw_1_1Point.html#a4d0905242fc362a62b21ea6adf2e54e6">y</a>) <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#a53b380b5e8cd8a36e8e2edbe9466109c">   39</a></span>        <a class="code hl_function" href="structsw_1_1Point.html#a53b380b5e8cd8a36e8e2edbe9466109c">Point</a>(<span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">POINT</a> &amp;<a class="code hl_class" href="classsw_1_1IValueConverter.html">point</a>) <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#aca354a820d8520a3074a00a68669337a">   44</a></span>        <span class="keyword">operator</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">POINT</a>() <a class="code hl_class" href="classsw_1_1IValueConverter.html">const</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">noexcept</a>;</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#a5a715e2cd64832de8d966b3184ed5c57">   49</a></span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="structsw_1_1Point.html#a5a715e2cd64832de8d966b3184ed5c57">Equals</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">const</a> <a class="code hl_struct" href="structsw_1_1Point.html">Point</a> &amp;<a class="code hl_class" href="classsw_1_1IValueConverter.html">other</a>) <a class="code hl_class" href="classsw_1_1IValueConverter.html">const</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">noexcept</a>;</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#a56af260ede721ba4801b1a33813620f7">   54</a></span>        std::wstring <a class="code hl_function" href="structsw_1_1Point.html#a56af260ede721ba4801b1a33813620f7">ToString</a>() <a class="code hl_class" href="classsw_1_1IValueConverter.html">const</a>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#a53b380b5e8cd8a36e8e2edbe9466109c">   39</a></span>        <a class="code hl_function" href="structsw_1_1Point.html#a53b380b5e8cd8a36e8e2edbe9466109c">Point</a>(<span class="keyword">const</span> POINT &amp;point) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#aca354a820d8520a3074a00a68669337a">   44</a></span>        <span class="keyword">operator</span> POINT() const noexcept;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#a5a715e2cd64832de8d966b3184ed5c57">   49</a></span>        <span class="keywordtype">bool</span> <a class="code hl_function" href="structsw_1_1Point.html#a5a715e2cd64832de8d966b3184ed5c57">Equals</a>(const <a class="code hl_function" href="structsw_1_1Point.html#a9c251e1188e434e09bdb77b964dd177b">Point</a> &amp;other) const noexcept;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="structsw_1_1Point.html#a56af260ede721ba4801b1a33813620f7">   54</a></span>        std::wstring <a class="code hl_function" href="structsw_1_1Point.html#a56af260ede721ba4801b1a33813620f7">ToString</a>() const;</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    };</div>
 </div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="comment">// Point应为POD类型</span></div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <a class="code hl_class" href="classsw_1_1IValueConverter.html">static_assert</a>(</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        std::<a class="code hl_class" href="classsw_1_1IValueConverter.html">is_trivial</a>&lt;<a class="code hl_struct" href="structsw_1_1Point.html">Point</a>&gt;::value &amp;&amp; std::<a class="code hl_class" href="classsw_1_1IValueConverter.html">is_standard_layout</a>&lt;<a class="code hl_struct" href="structsw_1_1Point.html">Point</a>&gt;::value,</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        &quot;<a class="code hl_struct" href="structsw_1_1Point.html">Point</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">should</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">be</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">a</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">POD</a> type.&quot;);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    static_assert(</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        std::is_trivial&lt;<a class="code hl_function" href="structsw_1_1Point.html#a9c251e1188e434e09bdb77b964dd177b">Point</a>&gt;::value &amp;&amp; std::is_standard_layout&lt;<a class="code hl_function" href="structsw_1_1Point.html#a9c251e1188e434e09bdb77b964dd177b">Point</a>&gt;::value,</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <span class="stringliteral">&quot;Point should be a POD type.&quot;</span>);</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>}</div>
-<div class="ttc" id="aclasssw_1_1IEqualityComparable_html"><div class="ttname"><a href="classsw_1_1IEqualityComparable.html">sw::IEqualityComparable</a></div><div class="ttdoc">相等性比较接口</div><div class="ttdef"><b>Definition</b> IComparable.h:14</div></div>
-<div class="ttc" id="aclasssw_1_1IToString_html"><div class="ttname"><a href="classsw_1_1IToString.html">sw::IToString</a></div><div class="ttdoc">为支持ToString方法的类提供统一接口</div><div class="ttdef"><b>Definition</b> IToString.h:13</div></div>
-<div class="ttc" id="aclasssw_1_1IValueConverter_html"><div class="ttname"><a href="classsw_1_1IValueConverter.html">sw::IValueConverter</a></div><div class="ttdoc">值转换器接口</div><div class="ttdef"><b>Definition</b> IValueConverter.h:14</div></div>
-<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>Definition</b> Alignment.h:4</div></div>
-<div class="ttc" id="astructsw_1_1Point_html"><div class="ttname"><a href="structsw_1_1Point.html">sw::Point</a></div><div class="ttdoc">表示相对于左上角的点坐标</div><div class="ttdef"><b>Definition</b> Point.h:15</div></div>
-<div class="ttc" id="astructsw_1_1Point_html_a4d0905242fc362a62b21ea6adf2e54e6"><div class="ttname"><a href="structsw_1_1Point.html#a4d0905242fc362a62b21ea6adf2e54e6">sw::Point::y</a></div><div class="ttdeci">double y</div><div class="ttdoc">纵坐标</div><div class="ttdef"><b>Definition</b> Point.h:24</div></div>
+<div class="ttc" id="aclasssw_1_1IEqualityComparable_html"><div class="ttname"><a href="classsw_1_1IEqualityComparable.html">sw::IEqualityComparable</a></div><div class="ttdoc">相等性比较接口</div><div class="ttdef"><b>定义</b> IComparable.h:14</div></div>
+<div class="ttc" id="aclasssw_1_1IToString_html"><div class="ttname"><a href="classsw_1_1IToString.html">sw::IToString</a></div><div class="ttdoc">为支持ToString方法的类提供统一接口</div><div class="ttdef"><b>定义</b> IToString.h:13</div></div>
+<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>定义</b> Alignment.h:4</div></div>
+<div class="ttc" id="astructsw_1_1Point_html_a4d0905242fc362a62b21ea6adf2e54e6"><div class="ttname"><a href="structsw_1_1Point.html#a4d0905242fc362a62b21ea6adf2e54e6">sw::Point::y</a></div><div class="ttdeci">double y</div><div class="ttdoc">纵坐标</div><div class="ttdef"><b>定义</b> Point.h:24</div></div>
 <div class="ttc" id="astructsw_1_1Point_html_a53b380b5e8cd8a36e8e2edbe9466109c"><div class="ttname"><a href="structsw_1_1Point.html#a53b380b5e8cd8a36e8e2edbe9466109c">sw::Point::Point</a></div><div class="ttdeci">Point(const POINT &amp;point) noexcept</div><div class="ttdoc">从POINT构造Point结构体</div></div>
 <div class="ttc" id="astructsw_1_1Point_html_a56af260ede721ba4801b1a33813620f7"><div class="ttname"><a href="structsw_1_1Point.html#a56af260ede721ba4801b1a33813620f7">sw::Point::ToString</a></div><div class="ttdeci">std::wstring ToString() const</div><div class="ttdoc">获取描述当前对象的字符串</div></div>
 <div class="ttc" id="astructsw_1_1Point_html_a5a715e2cd64832de8d966b3184ed5c57"><div class="ttname"><a href="structsw_1_1Point.html#a5a715e2cd64832de8d966b3184ed5c57">sw::Point::Equals</a></div><div class="ttdeci">bool Equals(const Point &amp;other) const noexcept</div><div class="ttdoc">判断两个Point是否相等</div></div>
 <div class="ttc" id="astructsw_1_1Point_html_a9c251e1188e434e09bdb77b964dd177b"><div class="ttname"><a href="structsw_1_1Point.html#a9c251e1188e434e09bdb77b964dd177b">sw::Point::Point</a></div><div class="ttdeci">Point()=default</div><div class="ttdoc">默认构造函数</div></div>
 <div class="ttc" id="astructsw_1_1Point_html_acddfdfbddba4457b05ff827242c3ce78"><div class="ttname"><a href="structsw_1_1Point.html#acddfdfbddba4457b05ff827242c3ce78">sw::Point::Point</a></div><div class="ttdeci">Point(double x, double y) noexcept</div><div class="ttdoc">构造指定xy值的Point结构体</div></div>
-<div class="ttc" id="astructsw_1_1Point_html_afceae691252771cc050e8e4152971ba9"><div class="ttname"><a href="structsw_1_1Point.html#afceae691252771cc050e8e4152971ba9">sw::Point::x</a></div><div class="ttdeci">double x</div><div class="ttdoc">横坐标</div><div class="ttdef"><b>Definition</b> Point.h:19</div></div>
+<div class="ttc" id="astructsw_1_1Point_html_afceae691252771cc050e8e4152971ba9"><div class="ttname"><a href="structsw_1_1Point.html#afceae691252771cc050e8e4152971ba9">sw::Point::x</a></div><div class="ttdeci">double x</div><div class="ttdoc">横坐标</div><div class="ttdef"><b>定义</b> Point.h:19</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_01fcd3835fb4e7d9331b722d86291b65.html">sw</a></li><li class="navelem"><a class="el" href="dir_ed5f6ece24ffcc4307a76d27c2494db3.html">inc</a></li><li class="navelem"><b>Point.h</b></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><b>sw</b></li><li class="navelem"><b>inc</b></li><li class="navelem"><b>Point.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

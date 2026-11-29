@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: sw::Reflection类 参考</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classsw_1_1Reflection.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classsw_1_1Reflection.html','','classsw_1_1Reflection-members'); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,129 +88,100 @@ $(document).ready(function(){initNavTree('classsw_1_1Reflection.html',''); initR
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Public 成员函数</a> &#124;
-<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
-<a href="classsw_1_1Reflection-members.html">所有成员列表</a>  </div>
   <div class="headertitle"><div class="title">sw::Reflection类 参考</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>提供反射相关功能  
- <a href="classsw_1_1Reflection.html#details">更多...</a></p>
+ <a href="#details">更多...</a></p>
 
 <p><code>#include &lt;<a class="el" href="Reflection_8h_source.html">Reflection.h</a>&gt;</code></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public 成员函数</h2></td></tr>
 <tr class="memitem:aff8f6d869254bb38b96099ddaf477c88" id="r_aff8f6d869254bb38b96099ddaf477c88"><td class="memItemLeft" align="right" valign="top"><a id="aff8f6d869254bb38b96099ddaf477c88" name="aff8f6d869254bb38b96099ddaf477c88"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>Reflection</b> ()=<a class="el" href="classsw_1_1IValueConverter.html">delete</a></td></tr>
+&#160;</td><td class="memItemRight" valign="bottom"><b>Reflection</b> ()=delete</td></tr>
 <tr class="memdesc:aff8f6d869254bb38b96099ddaf477c88"><td class="mdescLeft">&#160;</td><td class="mdescRight">静态类，不允许实例化 <br /></td></tr>
-<tr class="separator:aff8f6d869254bb38b96099ddaf477c88"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 静态 Public 成员函数</h2></td></tr>
-<tr class="memitem:a664d24e782958a893f83dd17e87b11a6" id="r_a664d24e782958a893f83dd17e87b11a6"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &gt; </td></tr>
-<tr class="memitem:a664d24e782958a893f83dd17e87b11a6"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="structsw_1_1FieldId.html">FieldId</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#a664d24e782958a893f83dd17e87b11a6">GetFieldId</a> (<a class="el" href="classsw_1_1IValueConverter.html">TField</a> T::*<a class="el" href="classsw_1_1IValueConverter.html">field</a>) <a class="el" href="classsw_1_1IValueConverter.html">noexcept</a></td></tr>
+<tr class="memitem:a664d24e782958a893f83dd17e87b11a6" id="r_a664d24e782958a893f83dd17e87b11a6"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TField&gt; </td></tr>
+<tr class="memitem:a664d24e782958a893f83dd17e87b11a6 template"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structsw_1_1FieldId.html">FieldId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a664d24e782958a893f83dd17e87b11a6">GetFieldId</a> (TField T::*field) noexcept</td></tr>
 <tr class="memdesc:a664d24e782958a893f83dd17e87b11a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取字段的唯一标识符  <br /></td></tr>
-<tr class="separator:a664d24e782958a893f83dd17e87b11a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0c920b81221774520188beaa214cfb1f" id="r_a0c920b81221774520188beaa214cfb1f"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TRet , typename... Args&gt; </td></tr>
-<tr class="memitem:a0c920b81221774520188beaa214cfb1f"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#a0c920b81221774520188beaa214cfb1f">GetMethod</a> (TRet(T::*<a class="el" href="classsw_1_1IValueConverter.html">method</a>)(Args...)) -&gt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, Args...)&gt;</td></tr>
+<tr class="memitem:a0c920b81221774520188beaa214cfb1f" id="r_a0c920b81221774520188beaa214cfb1f"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TRet, typename... Args&gt; </td></tr>
+<tr class="memitem:a0c920b81221774520188beaa214cfb1f template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c920b81221774520188beaa214cfb1f">GetMethod</a> (TRet(T::*method)(Args...)) -&gt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, Args...)&gt;</td></tr>
 <tr class="memdesc:a0c920b81221774520188beaa214cfb1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取成员函数的委托  <br /></td></tr>
-<tr class="separator:a0c920b81221774520188beaa214cfb1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa31b514bb449071c9c36c6dc63536039" id="r_aa31b514bb449071c9c36c6dc63536039"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TRet , typename... Args&gt; </td></tr>
-<tr class="memitem:aa31b514bb449071c9c36c6dc63536039"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#aa31b514bb449071c9c36c6dc63536039">GetMethod</a> (TRet(T::*<a class="el" href="classsw_1_1IValueConverter.html">method</a>)(Args...) <a class="el" href="classsw_1_1IValueConverter.html">const</a>) -&gt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, Args...)&gt;</td></tr>
+<tr class="memitem:aa31b514bb449071c9c36c6dc63536039" id="r_aa31b514bb449071c9c36c6dc63536039"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TRet, typename... Args&gt; </td></tr>
+<tr class="memitem:aa31b514bb449071c9c36c6dc63536039 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa31b514bb449071c9c36c6dc63536039">GetMethod</a> (TRet(T::*method)(Args...) const) -&gt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, Args...)&gt;</td></tr>
 <tr class="memdesc:aa31b514bb449071c9c36c6dc63536039"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取常量成员函数的委托  <br /></td></tr>
-<tr class="separator:aa31b514bb449071c9c36c6dc63536039"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a27186a3abe347fa97a11cce7f8fcc66e" id="r_a27186a3abe347fa97a11cce7f8fcc66e"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &gt; </td></tr>
-<tr class="memitem:a27186a3abe347fa97a11cce7f8fcc66e"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#a27186a3abe347fa97a11cce7f8fcc66e">GetFieldAccessor</a> (<a class="el" href="classsw_1_1IValueConverter.html">TField</a> T::*<a class="el" href="classsw_1_1IValueConverter.html">field</a>) -&gt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt;</td></tr>
+<tr class="memitem:a27186a3abe347fa97a11cce7f8fcc66e" id="r_a27186a3abe347fa97a11cce7f8fcc66e"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TField&gt; </td></tr>
+<tr class="memitem:a27186a3abe347fa97a11cce7f8fcc66e template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a27186a3abe347fa97a11cce7f8fcc66e">GetFieldAccessor</a> (TField T::*field) -&gt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TField &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt;</td></tr>
 <tr class="memdesc:a27186a3abe347fa97a11cce7f8fcc66e"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取字段的访问器  <br /></td></tr>
-<tr class="separator:a27186a3abe347fa97a11cce7f8fcc66e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abd4a77bd2d89e7d807643c7b6a3272c8" id="r_abd4a77bd2d89e7d807643c7b6a3272c8"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt; </td></tr>
-<tr class="memitem:abd4a77bd2d89e7d807643c7b6a3272c8"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#abd4a77bd2d89e7d807643c7b6a3272c8">GetPropertyGetter</a> (<a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> T::*<a class="el" href="classsw_1_1IValueConverter.html">prop</a>) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; <a class="el" href="structsw_1_1__IsReadableProperty.html">_IsReadableProperty</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TProperty::TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &gt;::type</td></tr>
+<tr class="memitem:abd4a77bd2d89e7d807643c7b6a3272c8" id="r_abd4a77bd2d89e7d807643c7b6a3272c8"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TProperty&gt; </td></tr>
+<tr class="memitem:abd4a77bd2d89e7d807643c7b6a3272c8 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd4a77bd2d89e7d807643c7b6a3272c8">GetPropertyGetter</a> (TProperty T::*prop) -&gt; typename std::enable_if&lt; <a class="el" href="structsw_1_1__IsReadableProperty.html">_IsReadableProperty</a>&lt; TProperty &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; typename TProperty::TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &gt;::type</td></tr>
 <tr class="memdesc:abd4a77bd2d89e7d807643c7b6a3272c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取属性的Getter委托  <br /></td></tr>
-<tr class="separator:abd4a77bd2d89e7d807643c7b6a3272c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a434324c3e5aae1c74826ea620b1a0c32" id="r_a434324c3e5aae1c74826ea620b1a0c32"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt; </td></tr>
-<tr class="memitem:a434324c3e5aae1c74826ea620b1a0c32"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#a434324c3e5aae1c74826ea620b1a0c32">GetPropertyGetter</a> (<a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> T::*<a class="el" href="classsw_1_1IValueConverter.html">prop</a>) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; <a class="el" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsReadableProperty.html">_IsReadableProperty</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TProperty::TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &gt;::type</td></tr>
+<tr class="memitem:a434324c3e5aae1c74826ea620b1a0c32" id="r_a434324c3e5aae1c74826ea620b1a0c32"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TProperty&gt; </td></tr>
+<tr class="memitem:a434324c3e5aae1c74826ea620b1a0c32 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a434324c3e5aae1c74826ea620b1a0c32">GetPropertyGetter</a> (TProperty T::*prop) -&gt; typename std::enable_if&lt; <a class="el" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt; TProperty &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsReadableProperty.html">_IsReadableProperty</a>&lt; TProperty &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; typename TProperty::TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &gt;::type</td></tr>
 <tr class="memdesc:a434324c3e5aae1c74826ea620b1a0c32"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取属性的Getter委托  <br /></td></tr>
-<tr class="separator:a434324c3e5aae1c74826ea620b1a0c32"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a320979ac21c2312565cb634db9b4384a" id="r_a320979ac21c2312565cb634db9b4384a"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt; </td></tr>
-<tr class="memitem:a320979ac21c2312565cb634db9b4384a"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#a320979ac21c2312565cb634db9b4384a">GetPropertySetter</a> (<a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> T::*<a class="el" href="classsw_1_1IValueConverter.html">prop</a>) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; <a class="el" href="structsw_1_1__IsWritableProperty.html">_IsWritableProperty</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">void</a>(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TProperty::TSetterParam)&gt; &gt;::type</td></tr>
+<tr class="memitem:a320979ac21c2312565cb634db9b4384a" id="r_a320979ac21c2312565cb634db9b4384a"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TProperty&gt; </td></tr>
+<tr class="memitem:a320979ac21c2312565cb634db9b4384a template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a320979ac21c2312565cb634db9b4384a">GetPropertySetter</a> (TProperty T::*prop) -&gt; typename std::enable_if&lt; <a class="el" href="structsw_1_1__IsWritableProperty.html">_IsWritableProperty</a>&lt; TProperty &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; void(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, typename TProperty::TSetterParam)&gt; &gt;::type</td></tr>
 <tr class="memdesc:a320979ac21c2312565cb634db9b4384a"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取属性的Setter委托  <br /></td></tr>
-<tr class="separator:a320979ac21c2312565cb634db9b4384a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aeec0a6592127a3991c9bdfe753196f83" id="r_aeec0a6592127a3991c9bdfe753196f83"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt; </td></tr>
-<tr class="memitem:aeec0a6592127a3991c9bdfe753196f83"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#aeec0a6592127a3991c9bdfe753196f83">GetPropertySetter</a> (<a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> T::*<a class="el" href="classsw_1_1IValueConverter.html">prop</a>) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; <a class="el" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsWritableProperty.html">_IsWritableProperty</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">void</a>(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TProperty::TSetterParam)&gt; &gt;::type</td></tr>
+<tr class="memitem:aeec0a6592127a3991c9bdfe753196f83" id="r_aeec0a6592127a3991c9bdfe753196f83"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TProperty&gt; </td></tr>
+<tr class="memitem:aeec0a6592127a3991c9bdfe753196f83 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeec0a6592127a3991c9bdfe753196f83">GetPropertySetter</a> (TProperty T::*prop) -&gt; typename std::enable_if&lt; <a class="el" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt; TProperty &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsWritableProperty.html">_IsWritableProperty</a>&lt; TProperty &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; void(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, typename TProperty::TSetterParam)&gt; &gt;::type</td></tr>
 <tr class="memdesc:aeec0a6592127a3991c9bdfe753196f83"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取属性的Setter委托  <br /></td></tr>
-<tr class="separator:aeec0a6592127a3991c9bdfe753196f83"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae554259ffcae065779a24e14c9a8e69e" id="r_ae554259ffcae065779a24e14c9a8e69e"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TFunc , typename... Args&gt; </td></tr>
-<tr class="memitem:ae554259ffcae065779a24e14c9a8e69e"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#ae554259ffcae065779a24e14c9a8e69e">InvokeMethod</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TFunc &gt; &amp;<a class="el" href="classsw_1_1IValueConverter.html">method</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;obj, <a class="el" href="classsw_1_1IValueConverter.html">Args</a> &amp;&amp;...<a class="el" href="classsw_1_1IValueConverter.html">args</a>) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">decltype</a>(<a class="el" href="classsw_1_1IValueConverter.html">method</a>(obj, std::forward&lt; <a class="el" href="classsw_1_1IValueConverter.html">Args</a> &gt;(<a class="el" href="classsw_1_1IValueConverter.html">args</a>)...))&gt;::type</td></tr>
+<tr class="memitem:ae554259ffcae065779a24e14c9a8e69e" id="r_ae554259ffcae065779a24e14c9a8e69e"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TFunc, typename... Args&gt; </td></tr>
+<tr class="memitem:ae554259ffcae065779a24e14c9a8e69e template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae554259ffcae065779a24e14c9a8e69e">InvokeMethod</a> (const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TFunc &gt; &amp;method, T &amp;obj, Args &amp;&amp;...args) -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, decltype(method(obj, std::forward&lt; Args &gt;(args)...))&gt;::type</td></tr>
 <tr class="memdesc:ae554259ffcae065779a24e14c9a8e69e"><td class="mdescLeft">&#160;</td><td class="mdescRight">调用成员函数  <br /></td></tr>
-<tr class="separator:ae554259ffcae065779a24e14c9a8e69e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a241d467d79b9797d90176d88466457ba" id="r_a241d467d79b9797d90176d88466457ba"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TFunc , typename... Args&gt; </td></tr>
-<tr class="memitem:a241d467d79b9797d90176d88466457ba"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#a241d467d79b9797d90176d88466457ba">InvokeMethod</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TFunc &gt; &amp;<a class="el" href="classsw_1_1IValueConverter.html">method</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;obj, <a class="el" href="classsw_1_1IValueConverter.html">Args</a> &amp;&amp;...<a class="el" href="classsw_1_1IValueConverter.html">args</a>) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">decltype</a>(<a class="el" href="classsw_1_1IValueConverter.html">method</a>(std::declval&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp; &gt;(), std::forward&lt; <a class="el" href="classsw_1_1IValueConverter.html">Args</a> &gt;(<a class="el" href="classsw_1_1IValueConverter.html">args</a>)...))&gt;::type</td></tr>
+<tr class="memitem:a241d467d79b9797d90176d88466457ba" id="r_a241d467d79b9797d90176d88466457ba"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TFunc, typename... Args&gt; </td></tr>
+<tr class="memitem:a241d467d79b9797d90176d88466457ba template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a241d467d79b9797d90176d88466457ba">InvokeMethod</a> (const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TFunc &gt; &amp;method, T &amp;obj, Args &amp;&amp;...args) -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, decltype(method(std::declval&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp; &gt;(), std::forward&lt; Args &gt;(args)...))&gt;::type</td></tr>
 <tr class="memdesc:a241d467d79b9797d90176d88466457ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">调用成员函数  <br /></td></tr>
-<tr class="separator:a241d467d79b9797d90176d88466457ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6df31696e4a74e066c6450e48be2f5b7" id="r_a6df31696e4a74e066c6450e48be2f5b7"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &gt; </td></tr>
-<tr class="memitem:a6df31696e4a74e066c6450e48be2f5b7"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#a6df31696e4a74e066c6450e48be2f5b7">AccessField</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;<a class="el" href="classsw_1_1IValueConverter.html">accessor</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;obj) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:a6df31696e4a74e066c6450e48be2f5b7" id="r_a6df31696e4a74e066c6450e48be2f5b7"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TField&gt; </td></tr>
+<tr class="memitem:a6df31696e4a74e066c6450e48be2f5b7 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6df31696e4a74e066c6450e48be2f5b7">AccessField</a> (const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TField &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;accessor, T &amp;obj) -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, TField &amp; &gt;::type</td></tr>
 <tr class="memdesc:a6df31696e4a74e066c6450e48be2f5b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">访问字段  <br /></td></tr>
-<tr class="separator:a6df31696e4a74e066c6450e48be2f5b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a10c88154adfbf629171215248ea10394" id="r_a10c88154adfbf629171215248ea10394"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &gt; </td></tr>
-<tr class="memitem:a10c88154adfbf629171215248ea10394"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#a10c88154adfbf629171215248ea10394">AccessField</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;<a class="el" href="classsw_1_1IValueConverter.html">accessor</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;obj) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &amp; &gt;::type</td></tr>
+<tr class="memitem:a10c88154adfbf629171215248ea10394" id="r_a10c88154adfbf629171215248ea10394"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TField&gt; </td></tr>
+<tr class="memitem:a10c88154adfbf629171215248ea10394 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10c88154adfbf629171215248ea10394">AccessField</a> (const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TField &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;accessor, T &amp;obj) -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, TField &amp; &gt;::type</td></tr>
 <tr class="memdesc:a10c88154adfbf629171215248ea10394"><td class="mdescLeft">&#160;</td><td class="mdescRight">访问字段  <br /></td></tr>
-<tr class="separator:a10c88154adfbf629171215248ea10394"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6bff6a5ffbcaf540a1c22d7f0a4c7ae9" id="r_a6bff6a5ffbcaf540a1c22d7f0a4c7ae9"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TValue &gt; </td></tr>
-<tr class="memitem:a6bff6a5ffbcaf540a1c22d7f0a4c7ae9"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#a6bff6a5ffbcaf540a1c22d7f0a4c7ae9">GetProperty</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;<a class="el" href="classsw_1_1IValueConverter.html">getter</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;obj) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, TValue &gt;::type</td></tr>
+<tr class="memitem:a6bff6a5ffbcaf540a1c22d7f0a4c7ae9" id="r_a6bff6a5ffbcaf540a1c22d7f0a4c7ae9"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TValue&gt; </td></tr>
+<tr class="memitem:a6bff6a5ffbcaf540a1c22d7f0a4c7ae9 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6bff6a5ffbcaf540a1c22d7f0a4c7ae9">GetProperty</a> (const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;getter, T &amp;obj) -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, TValue &gt;::type</td></tr>
 <tr class="memdesc:a6bff6a5ffbcaf540a1c22d7f0a4c7ae9"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取属性值  <br /></td></tr>
-<tr class="separator:a6bff6a5ffbcaf540a1c22d7f0a4c7ae9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a50e0954f4023325e777113a20466bb1d" id="r_a50e0954f4023325e777113a20466bb1d"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TValue &gt; </td></tr>
-<tr class="memitem:a50e0954f4023325e777113a20466bb1d"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#a50e0954f4023325e777113a20466bb1d">GetProperty</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;<a class="el" href="classsw_1_1IValueConverter.html">getter</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;obj) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value, TValue &gt;::type</td></tr>
+<tr class="memitem:a50e0954f4023325e777113a20466bb1d" id="r_a50e0954f4023325e777113a20466bb1d"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TValue&gt; </td></tr>
+<tr class="memitem:a50e0954f4023325e777113a20466bb1d template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50e0954f4023325e777113a20466bb1d">GetProperty</a> (const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;getter, T &amp;obj) -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, TValue &gt;::type</td></tr>
 <tr class="memdesc:a50e0954f4023325e777113a20466bb1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">获取属性值  <br /></td></tr>
-<tr class="separator:a50e0954f4023325e777113a20466bb1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad094327e6d2b2659f81b44d191da83e5" id="r_ad094327e6d2b2659f81b44d191da83e5"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TParam</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TValue &gt; </td></tr>
-<tr class="memitem:ad094327e6d2b2659f81b44d191da83e5"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#ad094327e6d2b2659f81b44d191da83e5">SetProperty</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">void</a>(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, <a class="el" href="classsw_1_1IValueConverter.html">TParam</a>)&gt; &amp;<a class="el" href="classsw_1_1IValueConverter.html">setter</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;obj, TValue &amp;&amp;value) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type</td></tr>
+<tr class="memitem:ad094327e6d2b2659f81b44d191da83e5" id="r_ad094327e6d2b2659f81b44d191da83e5"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TParam, typename TValue&gt; </td></tr>
+<tr class="memitem:ad094327e6d2b2659f81b44d191da83e5 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad094327e6d2b2659f81b44d191da83e5">SetProperty</a> (const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; void(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, TParam)&gt; &amp;setter, T &amp;obj, TValue &amp;&amp;value) -&gt; typename std::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value &gt;::type</td></tr>
 <tr class="memdesc:ad094327e6d2b2659f81b44d191da83e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">设置属性值  <br /></td></tr>
-<tr class="separator:ad094327e6d2b2659f81b44d191da83e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7c1144ff3247dd1403069c7212fb5e01" id="r_a7c1144ff3247dd1403069c7212fb5e01"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TParam</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TValue &gt; </td></tr>
-<tr class="memitem:a7c1144ff3247dd1403069c7212fb5e01"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Reflection.html#a7c1144ff3247dd1403069c7212fb5e01">SetProperty</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">void</a>(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, <a class="el" href="classsw_1_1IValueConverter.html">TParam</a>)&gt; &amp;<a class="el" href="classsw_1_1IValueConverter.html">setter</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;obj, TValue &amp;&amp;value) -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type</td></tr>
+<tr class="memitem:a7c1144ff3247dd1403069c7212fb5e01" id="r_a7c1144ff3247dd1403069c7212fb5e01"><td class="memTemplParams" colspan="2">template&lt;typename T, typename TParam, typename TValue&gt; </td></tr>
+<tr class="memitem:a7c1144ff3247dd1403069c7212fb5e01 template"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c1144ff3247dd1403069c7212fb5e01">SetProperty</a> (const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; void(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, TParam)&gt; &amp;setter, T &amp;obj, TValue &amp;&amp;value) -&gt; typename std::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value &gt;::type</td></tr>
 <tr class="memdesc:a7c1144ff3247dd1403069c7212fb5e01"><td class="mdescLeft">&#160;</td><td class="mdescRight">设置属性值  <br /></td></tr>
-<tr class="separator:a7c1144ff3247dd1403069c7212fb5e01"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
 <div class="textblock"><p>提供反射相关功能 </p>
-</div><h2 class="groupheader">成员函数说明</h2>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
 <a id="a6df31696e4a74e066c6450e48be2f5b7" name="a6df31696e4a74e066c6450e48be2f5b7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6df31696e4a74e066c6450e48be2f5b7">&#9670;&#160;</a></span>AccessField() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &gt; </div>
+template&lt;typename T, typename TField&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::AccessField </td>
+          <td class="memname">auto sw::Reflection::AccessField </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;&#160;</td>
-          <td class="paramname"><em>accessor</em>, </td>
+          <td class="paramtype">const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TField &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>accessor</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>obj</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;std::is_base_of&lt;<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &amp;&gt;::type
-        </td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>&#160;)-&gt;typenamestd::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, TField &amp; &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -241,33 +211,25 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &gt; </div>
+template&lt;typename T, typename TField&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::AccessField </td>
+          <td class="memname">auto sw::Reflection::AccessField </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;&#160;</td>
-          <td class="paramname"><em>accessor</em>, </td>
+          <td class="paramtype">const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TField &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>accessor</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>obj</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt;<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value, <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &amp;&gt;::type
-        </td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>&#160;)-&gt;typenamestd::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, TField &amp; &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -297,23 +259,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &gt; </div>
+template&lt;typename T, typename TField&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::GetFieldAccessor </td>
+          <td class="memname">auto sw::Reflection::GetFieldAccessor </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">TField</a> T::*&#160;</td>
-          <td class="paramname"><em>field</em></td><td>)</td>
-          <td> -&gt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt;<a class="el" href="classsw_1_1IValueConverter.html">TField</a> &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt;
-        </td>
+          <td class="paramtype">TField T::*</td>          <td class="paramname"><span class="paramname"><em>field</em></span></td><td>)</td>
+          <td>-&gt;<a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TField &amp;(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt;</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -342,22 +302,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TField</a> &gt; </div>
+template&lt;typename T, typename TField&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="structsw_1_1FieldId.html">FieldId</a> sw::Reflection::GetFieldId </td>
+          <td class="memname"><a class="el" href="structsw_1_1FieldId.html">FieldId</a> sw::Reflection::GetFieldId </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">TField</a> T::*&#160;</td>
-          <td class="paramname"><em>field</em></td><td>)</td>
+          <td class="paramtype">TField T::*</td>          <td class="paramname"><span class="paramname"><em>field</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -386,23 +345,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TRet , typename... Args&gt; </div>
+template&lt;typename T, typename TRet, typename... Args&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::GetMethod </td>
+          <td class="memname">auto sw::Reflection::GetMethod </td>
           <td>(</td>
-          <td class="paramtype">TRet(T::*)(Args...) <a class="el" href="classsw_1_1IValueConverter.html">const</a>&#160;</td>
-          <td class="paramname"><em>method</em></td><td>)</td>
-          <td> -&gt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt;TRet(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, Args...)&gt;
-        </td>
+          <td class="paramtype">TRet(T::*</td>          <td class="paramname"><span class="paramname"><em>method&#160;</em></span>)(Args...) const</td><td>)</td>
+          <td>-&gt;<a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, Args...)&gt;</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -432,23 +389,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TRet , typename... Args&gt; </div>
+template&lt;typename T, typename TRet, typename... Args&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::GetMethod </td>
+          <td class="memname">auto sw::Reflection::GetMethod </td>
           <td>(</td>
-          <td class="paramtype">TRet(T::*)(Args...)&#160;</td>
-          <td class="paramname"><em>method</em></td><td>)</td>
-          <td> -&gt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt;TRet(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, Args...)&gt;
-        </td>
+          <td class="paramtype">TRet(T::*</td>          <td class="paramname"><span class="paramname"><em>method&#160;</em></span>)(Args...)</td><td>)</td>
+          <td>-&gt;<a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, Args...)&gt;</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -478,33 +433,25 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TValue &gt; </div>
+template&lt;typename T, typename TValue&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::GetProperty </td>
+          <td class="memname">auto sw::Reflection::GetProperty </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;&#160;</td>
-          <td class="paramname"><em>getter</em>, </td>
+          <td class="paramtype">const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>getter</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>obj</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;std::is_base_of&lt;<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value, TValue&gt;::type
-        </td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>&#160;)-&gt;typenamestd::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, TValue &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -534,33 +481,25 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TValue &gt; </div>
+template&lt;typename T, typename TValue&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::GetProperty </td>
+          <td class="memname">auto sw::Reflection::GetProperty </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;&#160;</td>
-          <td class="paramname"><em>getter</em>, </td>
+          <td class="paramtype">const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>getter</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>obj</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt;<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value, TValue&gt;::type
-        </td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>&#160;)-&gt;typenamestd::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, TValue &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -590,25 +529,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt; </div>
+template&lt;typename T, typename TProperty&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::GetPropertyGetter </td>
+          <td class="memname">auto sw::Reflection::GetPropertyGetter </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> T::*&#160;</td>
-          <td class="paramname"><em>prop</em></td><td>)</td>
-          <td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;
-                <a class="el" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt;<a class="el" href="classsw_1_1IValueConverter.html">TProperty</a>&gt;::value &amp;&amp; !<a class="el" href="structsw_1_1__IsReadableProperty.html">_IsReadableProperty</a>&lt;<a class="el" href="classsw_1_1IValueConverter.html">TProperty</a>&gt;::value,
-                <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TProperty::TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt;&gt;::type
-        </td>
+          <td class="paramtype">TProperty T::*</td>          <td class="paramname"><span class="paramname"><em>prop</em></span></td><td>)</td>
+          <td>-&gt;typenamestd::enable_if&lt; <a class="el" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt; TProperty &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsReadableProperty.html">_IsReadableProperty</a>&lt; TProperty &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; typenameTProperty::TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -638,25 +573,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt; </div>
+template&lt;typename T, typename TProperty&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::GetPropertyGetter </td>
+          <td class="memname">auto sw::Reflection::GetPropertyGetter </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> T::*&#160;</td>
-          <td class="paramname"><em>prop</em></td><td>)</td>
-          <td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;
-                <a class="el" href="structsw_1_1__IsReadableProperty.html">_IsReadableProperty</a>&lt;<a class="el" href="classsw_1_1IValueConverter.html">TProperty</a>&gt;::value,
-                <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TProperty::TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt;&gt;::type
-        </td>
+          <td class="paramtype">TProperty T::*</td>          <td class="paramname"><span class="paramname"><em>prop</em></span></td><td>)</td>
+          <td>-&gt;typenamestd::enable_if&lt; <a class="el" href="structsw_1_1__IsReadableProperty.html">_IsReadableProperty</a>&lt; TProperty &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; typenameTProperty::TValue(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;)&gt; &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -686,25 +617,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt; </div>
+template&lt;typename T, typename TProperty&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::GetPropertySetter </td>
+          <td class="memname">auto sw::Reflection::GetPropertySetter </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> T::*&#160;</td>
-          <td class="paramname"><em>prop</em></td><td>)</td>
-          <td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;
-                <a class="el" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt;<a class="el" href="classsw_1_1IValueConverter.html">TProperty</a>&gt;::value &amp;&amp; !<a class="el" href="structsw_1_1__IsWritableProperty.html">_IsWritableProperty</a>&lt;<a class="el" href="classsw_1_1IValueConverter.html">TProperty</a>&gt;::value,
-                <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt;<a class="el" href="classsw_1_1IValueConverter.html">void</a>(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TProperty::TSetterParam)&gt;&gt;::type
-        </td>
+          <td class="paramtype">TProperty T::*</td>          <td class="paramname"><span class="paramname"><em>prop</em></span></td><td>)</td>
+          <td>-&gt;typenamestd::enable_if&lt; <a class="el" href="structsw_1_1__IsProperty.html">_IsProperty</a>&lt; TProperty &gt;::value &amp;&amp;!<a class="el" href="structsw_1_1__IsWritableProperty.html">_IsWritableProperty</a>&lt; TProperty &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; void(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, typenameTProperty::TSetterParam)&gt; &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -734,25 +661,21 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> &gt; </div>
+template&lt;typename T, typename TProperty&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::GetPropertySetter </td>
+          <td class="memname">auto sw::Reflection::GetPropertySetter </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">TProperty</a> T::*&#160;</td>
-          <td class="paramname"><em>prop</em></td><td>)</td>
-          <td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;
-                <a class="el" href="structsw_1_1__IsWritableProperty.html">_IsWritableProperty</a>&lt;<a class="el" href="classsw_1_1IValueConverter.html">TProperty</a>&gt;::value,
-                <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt;<a class="el" href="classsw_1_1IValueConverter.html">void</a>(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TProperty::TSetterParam)&gt;&gt;::type
-        </td>
+          <td class="paramtype">TProperty T::*</td>          <td class="paramname"><span class="paramname"><em>prop</em></span></td><td>)</td>
+          <td>-&gt;typenamestd::enable_if&lt; <a class="el" href="structsw_1_1__IsWritableProperty.html">_IsWritableProperty</a>&lt; TProperty &gt;::value, <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; void(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, typenameTProperty::TSetterParam)&gt; &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -782,40 +705,30 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TFunc , typename... Args&gt; </div>
+template&lt;typename T, typename TFunc, typename... Args&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::InvokeMethod </td>
+          <td class="memname">auto sw::Reflection::InvokeMethod </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TFunc &gt; &amp;&#160;</td>
-          <td class="paramname"><em>method</em>, </td>
+          <td class="paramtype">const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TFunc &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>method</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>obj</em>, </td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">Args</a> &amp;&amp;...&#160;</td>
-          <td class="paramname"><em>args</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;std::is_base_of&lt;<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value,
-                                       <a class="el" href="classsw_1_1IValueConverter.html">decltype</a>(<a class="el" href="classsw_1_1IValueConverter.html">method</a>(obj, std::forward&lt;<a class="el" href="classsw_1_1IValueConverter.html">Args</a>&gt;(<a class="el" href="classsw_1_1IValueConverter.html">args</a>)...))&gt;::type
-        </td>
+          <td class="paramtype">Args &amp;&amp;...</td>          <td class="paramname"><span class="paramname"><em>args</em></span>&#160;)-&gt;typenamestd::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, decltype(method(obj, std::forward&lt; Args &gt;(args)...))&gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -847,40 +760,30 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TFunc , typename... Args&gt; </div>
+template&lt;typename T, typename TFunc, typename... Args&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::InvokeMethod </td>
+          <td class="memname">auto sw::Reflection::InvokeMethod </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TFunc &gt; &amp;&#160;</td>
-          <td class="paramname"><em>method</em>, </td>
+          <td class="paramtype">const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TFunc &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>method</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>obj</em>, </td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">Args</a> &amp;&amp;...&#160;</td>
-          <td class="paramname"><em>args</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt;<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value,
-                                       <a class="el" href="classsw_1_1IValueConverter.html">decltype</a>(<a class="el" href="classsw_1_1IValueConverter.html">method</a>(std::declval&lt;<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;&gt;(), std::forward&lt;<a class="el" href="classsw_1_1IValueConverter.html">Args</a>&gt;(<a class="el" href="classsw_1_1IValueConverter.html">args</a>)...))&gt;::type
-        </td>
+          <td class="paramtype">Args &amp;&amp;...</td>          <td class="paramname"><span class="paramname"><em>args</em></span>&#160;)-&gt;typenamestd::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value, decltype(method(std::declval&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp; &gt;(), std::forward&lt; Args &gt;(args)...))&gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -912,39 +815,30 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TParam</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TValue &gt; </div>
+template&lt;typename T, typename TParam, typename TValue&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::SetProperty </td>
+          <td class="memname">auto sw::Reflection::SetProperty </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">void</a>(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, <a class="el" href="classsw_1_1IValueConverter.html">TParam</a>)&gt; &amp;&#160;</td>
-          <td class="paramname"><em>setter</em>, </td>
+          <td class="paramtype">const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; void(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, TParam)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>setter</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>obj</em>, </td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">TValue &amp;&amp;&#160;</td>
-          <td class="paramname"><em>value</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;std::is_base_of&lt;<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value&gt;::type
-        </td>
+          <td class="paramtype">TValue &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)-&gt;typenamestd::enable_if&lt; std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -975,39 +869,30 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TParam</a> , <a class="el" href="classsw_1_1IValueConverter.html">typename</a> TValue &gt; </div>
+template&lt;typename T, typename TParam, typename TValue&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1IValueConverter.html">auto</a> sw::Reflection::SetProperty </td>
+          <td class="memname">auto sw::Reflection::SetProperty </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">void</a>(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, <a class="el" href="classsw_1_1IValueConverter.html">TParam</a>)&gt; &amp;&#160;</td>
-          <td class="paramname"><em>setter</em>, </td>
+          <td class="paramtype">const <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; void(<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a> &amp;, TParam)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>setter</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&#160;</td>
-          <td class="paramname"><em>obj</em>, </td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">TValue &amp;&amp;&#160;</td>
-          <td class="paramname"><em>value</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;!std::is_base_of&lt;<a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value&gt;::type
-        </td>
+          <td class="paramtype">TValue &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)-&gt;typenamestd::enable_if&lt;!std::is_base_of&lt; <a class="el" href="classsw_1_1DynamicObject.html">DynamicObject</a>, T &gt;::value &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1037,11 +922,19 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="namespacesw.html">sw</a></li><li class="navelem"><a class="el" href="classsw_1_1Reflection.html">Reflection</a></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="namespacesw.html">sw</a></li><li class="navelem"><a href="classsw_1_1Reflection.html">Reflection</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

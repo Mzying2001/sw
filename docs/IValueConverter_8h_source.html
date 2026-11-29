@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: IValueConverter.h 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,28 +34,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function() { init_codefold(0); });
-/* @license-end */
-</script>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -67,10 +62,9 @@ $(document).ready(function() { init_codefold(0); });
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('IValueConverter_8h_source.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('IValueConverter_8h_source.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -108,33 +102,35 @@ $(document).ready(function(){initNavTree('IValueConverter_8h_source.html',''); i
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="classsw_1_1IValueConverter.html">   13</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classsw_1_1IValueConverter.html">IValueConverter</a></div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    {</div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classsw_1_1IValueConverter.html#aa2fe53576b7d1d6819afd10f81180808">   19</a></span>        <span class="keyword">using </span><a class="code hl_typedef" href="classsw_1_1IValueConverter.html#aa2fe53576b7d1d6819afd10f81180808">TSourceParam</a> = <a class="code hl_class" href="classsw_1_1IValueConverter.html">_OptimalParamType&lt;TSource&gt;</a>;</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classsw_1_1IValueConverter.html#a07650b4a5439ff6c54247a2ad57184e6">   24</a></span>        <span class="keyword">using </span><a class="code hl_typedef" href="classsw_1_1IValueConverter.html#a07650b4a5439ff6c54247a2ad57184e6">TTargetParam</a> = <a class="code hl_class" href="classsw_1_1IValueConverter.html">_OptimalParamType&lt;TTarget&gt;</a>;</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classsw_1_1IValueConverter.html#aa2fe53576b7d1d6819afd10f81180808">   19</a></span>        <span class="keyword">using </span><a class="code hl_typedef" href="classsw_1_1IValueConverter.html#aa2fe53576b7d1d6819afd10f81180808">TSourceParam</a> = <a class="code hl_typedef" href="namespacesw.html#a67ab2b470ab9a988c203ec3e6e3b2282">_OptimalParamType&lt;TSource&gt;</a>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classsw_1_1IValueConverter.html#a07650b4a5439ff6c54247a2ad57184e6">   24</a></span>        <span class="keyword">using </span><a class="code hl_typedef" href="classsw_1_1IValueConverter.html#a07650b4a5439ff6c54247a2ad57184e6">TTargetParam</a> = <a class="code hl_typedef" href="namespacesw.html#a67ab2b470ab9a988c203ec3e6e3b2282">_OptimalParamType&lt;TTarget&gt;</a>;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classsw_1_1IValueConverter.html#a367d7f7f5ce62a15ee90662bd3fe9566">   29</a></span>        <span class="keyword">virtual</span> <a class="code hl_function" href="classsw_1_1IValueConverter.html#a367d7f7f5ce62a15ee90662bd3fe9566">~IValueConverter</a>() = <span class="keywordflow">default</span>;</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keyword">public</span>:</div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classsw_1_1IValueConverter.html#adc159edc6052dce391d304303009ab95">   37</a></span>        <span class="keyword">virtual</span> TTarget <a class="code hl_function" href="classsw_1_1IValueConverter.html#adc159edc6052dce391d304303009ab95">Convert</a>(<a class="code hl_typedef" href="classsw_1_1IValueConverter.html#aa2fe53576b7d1d6819afd10f81180808">TSourceParam</a> source) = 0;</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classsw_1_1IValueConverter.html#af6ec5ec3fc5c283850d59b886f77618e">   44</a></span>        <span class="keyword">virtual</span> TSource <a class="code hl_function" href="classsw_1_1IValueConverter.html#af6ec5ec3fc5c283850d59b886f77618e">ConvertBack</a>(<a class="code hl_typedef" href="classsw_1_1IValueConverter.html#a07650b4a5439ff6c54247a2ad57184e6">TTargetParam</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">target</a>) = 0;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classsw_1_1IValueConverter.html#af6ec5ec3fc5c283850d59b886f77618e">   44</a></span>        <span class="keyword">virtual</span> TSource <a class="code hl_function" href="classsw_1_1IValueConverter.html#af6ec5ec3fc5c283850d59b886f77618e">ConvertBack</a>(<a class="code hl_typedef" href="classsw_1_1IValueConverter.html#a07650b4a5439ff6c54247a2ad57184e6">TTargetParam</a> target) = 0;</div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    };</div>
 </div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>}</div>
-<div class="ttc" id="aclasssw_1_1IValueConverter_html"><div class="ttname"><a href="classsw_1_1IValueConverter.html">sw::IValueConverter</a></div><div class="ttdoc">值转换器接口</div><div class="ttdef"><b>Definition</b> IValueConverter.h:14</div></div>
-<div class="ttc" id="aclasssw_1_1IValueConverter_html_a07650b4a5439ff6c54247a2ad57184e6"><div class="ttname"><a href="classsw_1_1IValueConverter.html#a07650b4a5439ff6c54247a2ad57184e6">sw::IValueConverter::TTargetParam</a></div><div class="ttdeci">_OptimalParamType&lt; TTarget &gt; TTargetParam</div><div class="ttdoc">目标数据传参类型</div><div class="ttdef"><b>Definition</b> IValueConverter.h:24</div></div>
+<div class="ttc" id="aclasssw_1_1IValueConverter_html"><div class="ttname"><a href="classsw_1_1IValueConverter.html">sw::IValueConverter</a></div><div class="ttdoc">值转换器接口</div><div class="ttdef"><b>定义</b> IValueConverter.h:14</div></div>
+<div class="ttc" id="aclasssw_1_1IValueConverter_html_a07650b4a5439ff6c54247a2ad57184e6"><div class="ttname"><a href="classsw_1_1IValueConverter.html#a07650b4a5439ff6c54247a2ad57184e6">sw::IValueConverter::TTargetParam</a></div><div class="ttdeci">_OptimalParamType&lt; TTarget &gt; TTargetParam</div><div class="ttdoc">目标数据传参类型</div><div class="ttdef"><b>定义</b> IValueConverter.h:24</div></div>
 <div class="ttc" id="aclasssw_1_1IValueConverter_html_a367d7f7f5ce62a15ee90662bd3fe9566"><div class="ttname"><a href="classsw_1_1IValueConverter.html#a367d7f7f5ce62a15ee90662bd3fe9566">sw::IValueConverter::~IValueConverter</a></div><div class="ttdeci">virtual ~IValueConverter()=default</div><div class="ttdoc">默认析构函数</div></div>
-<div class="ttc" id="aclasssw_1_1IValueConverter_html_aa2fe53576b7d1d6819afd10f81180808"><div class="ttname"><a href="classsw_1_1IValueConverter.html#aa2fe53576b7d1d6819afd10f81180808">sw::IValueConverter::TSourceParam</a></div><div class="ttdeci">_OptimalParamType&lt; TSource &gt; TSourceParam</div><div class="ttdoc">源数据传参类型</div><div class="ttdef"><b>Definition</b> IValueConverter.h:19</div></div>
+<div class="ttc" id="aclasssw_1_1IValueConverter_html_aa2fe53576b7d1d6819afd10f81180808"><div class="ttname"><a href="classsw_1_1IValueConverter.html#aa2fe53576b7d1d6819afd10f81180808">sw::IValueConverter::TSourceParam</a></div><div class="ttdeci">_OptimalParamType&lt; TSource &gt; TSourceParam</div><div class="ttdoc">源数据传参类型</div><div class="ttdef"><b>定义</b> IValueConverter.h:19</div></div>
 <div class="ttc" id="aclasssw_1_1IValueConverter_html_adc159edc6052dce391d304303009ab95"><div class="ttname"><a href="classsw_1_1IValueConverter.html#adc159edc6052dce391d304303009ab95">sw::IValueConverter::Convert</a></div><div class="ttdeci">virtual TTarget Convert(TSourceParam source)=0</div><div class="ttdoc">将源类型转换为目标类型</div></div>
 <div class="ttc" id="aclasssw_1_1IValueConverter_html_af6ec5ec3fc5c283850d59b886f77618e"><div class="ttname"><a href="classsw_1_1IValueConverter.html#af6ec5ec3fc5c283850d59b886f77618e">sw::IValueConverter::ConvertBack</a></div><div class="ttdeci">virtual TSource ConvertBack(TTargetParam target)=0</div><div class="ttdoc">将目标类型转换为源类型</div></div>
-<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>Definition</b> Alignment.h:4</div></div>
+<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>定义</b> Alignment.h:4</div></div>
+<div class="ttc" id="anamespacesw_html_a67ab2b470ab9a988c203ec3e6e3b2282"><div class="ttname"><a href="namespacesw.html#a67ab2b470ab9a988c203ec3e6e3b2282">sw::_OptimalParamType</a></div><div class="ttdeci">typename std::conditional&lt; std::is_scalar&lt; typename std::decay&lt; T &gt;::type &gt;::value, typename std::decay&lt; T &gt;::type, const typename std::decay&lt; T &gt;::type &amp; &gt;::type _OptimalParamType</div><div class="ttdoc">最佳参数类型，标量类型使用值传递，复杂类型使用常量引用传递</div><div class="ttdef"><b>定义</b> Internal.h:11</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_01fcd3835fb4e7d9331b722d86291b65.html">sw</a></li><li class="navelem"><a class="el" href="dir_ed5f6ece24ffcc4307a76d27c2494db3.html">inc</a></li><li class="navelem"><b>IValueConverter.h</b></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><b>sw</b></li><li class="navelem"><b>inc</b></li><li class="navelem"><b>IValueConverter.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

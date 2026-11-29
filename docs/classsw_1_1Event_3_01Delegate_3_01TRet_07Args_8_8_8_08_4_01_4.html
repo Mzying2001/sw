@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: sw::Event&lt; Delegate&lt; TRet(Args...)&gt; &gt; 模板类 参考</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html','','classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4-members'); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,74 +88,61 @@ $(document).ready(function(){initNavTree('classsw_1_1Event_3_01Delegate_3_01TRet
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#pub-types">Public 类型</a> &#124;
-<a href="#pub-methods">Public 成员函数</a> &#124;
-<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
-<a href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4-members.html">所有成员列表</a>  </div>
-  <div class="headertitle"><div class="title">sw::Event&lt; Delegate&lt; TRet(Args...)&gt; &gt; 模板类 参考<span class="mlabels"><span class="mlabel">final</span></span></div></div>
+  <div class="headertitle"><div class="title">sw::Event&lt; Delegate&lt; TRet(Args...)&gt; &gt; 模板类 参考<span class="mlabels"><span class="mlabel final">final</span></span></div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>事件类  
- <a href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#details">更多...</a></p>
+ <a href="#details">更多...</a></p>
 
 <p><code>#include &lt;<a class="el" href="Event_8h_source.html">Event.h</a>&gt;</code></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public 类型</h2></td></tr>
 <tr class="memitem:a10a05fc88d88321878db2cde4825eaae" id="r_a10a05fc88d88321878db2cde4825eaae"><td class="memItemLeft" align="right" valign="top"><a id="a10a05fc88d88321878db2cde4825eaae" name="a10a05fc88d88321878db2cde4825eaae"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">using</a>&#160;</td><td class="memItemRight" valign="bottom"><b>TDelegate</b> = <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(Args...)&gt;</td></tr>
+using&#160;</td><td class="memItemRight" valign="bottom"><b>TDelegate</b> = <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt;TRet(Args...)&gt;</td></tr>
 <tr class="memdesc:a10a05fc88d88321878db2cde4825eaae"><td class="mdescLeft">&#160;</td><td class="mdescRight">事件的委托类型 <br /></td></tr>
-<tr class="separator:a10a05fc88d88321878db2cde4825eaae"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a12f2eafa42ecc50b28bdfb4b636ca1e0" id="r_a12f2eafa42ecc50b28bdfb4b636ca1e0"><td class="memItemLeft" align="right" valign="top"><a id="a12f2eafa42ecc50b28bdfb4b636ca1e0" name="a12f2eafa42ecc50b28bdfb4b636ca1e0"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">using</a>&#160;</td><td class="memItemRight" valign="bottom"><b>TEvent</b> = <a class="el" href="classsw_1_1Event.html">Event</a>&lt; <a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt;</td></tr>
+using&#160;</td><td class="memItemRight" valign="bottom"><b>TEvent</b> = <a class="el" href="#ad0bbc7cf96383950cbbf287800ff5267">Event</a>&lt;<a class="el" href="#a10a05fc88d88321878db2cde4825eaae">TDelegate</a>&gt;</td></tr>
 <tr class="memdesc:a12f2eafa42ecc50b28bdfb4b636ca1e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">当前事件类型的类型别名 <br /></td></tr>
-<tr class="separator:a12f2eafa42ecc50b28bdfb4b636ca1e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public 成员函数</h2></td></tr>
-<tr class="memitem:ad0bbc7cf96383950cbbf287800ff5267" id="r_ad0bbc7cf96383950cbbf287800ff5267"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TOwner</a> &gt; </td></tr>
-<tr class="memitem:ad0bbc7cf96383950cbbf287800ff5267"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#ad0bbc7cf96383950cbbf287800ff5267">Event</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1MemberEventInitializer.html">MemberEventInitializer</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TOwner</a>, <a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt; &amp;<a class="el" href="classsw_1_1IValueConverter.html">initializer</a>)</td></tr>
+<tr class="memitem:ad0bbc7cf96383950cbbf287800ff5267" id="r_ad0bbc7cf96383950cbbf287800ff5267"><td class="memTemplParams" colspan="2">template&lt;typename TOwner&gt; </td></tr>
+<tr class="memitem:ad0bbc7cf96383950cbbf287800ff5267 template"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0bbc7cf96383950cbbf287800ff5267">Event</a> (const <a class="el" href="classsw_1_1MemberEventInitializer.html">MemberEventInitializer</a>&lt; TOwner, <a class="el" href="#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt; &amp;initializer)</td></tr>
 <tr class="memdesc:ad0bbc7cf96383950cbbf287800ff5267"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造成员事件  <br /></td></tr>
-<tr class="separator:ad0bbc7cf96383950cbbf287800ff5267"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa695461f7d9f6e6e6c340657dd35681f" id="r_aa695461f7d9f6e6e6c340657dd35681f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#aa695461f7d9f6e6e6c340657dd35681f">Event</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1StaticEventInitializer.html">StaticEventInitializer</a>&lt; <a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt; &amp;<a class="el" href="classsw_1_1IValueConverter.html">initializer</a>)</td></tr>
+<tr class="memitem:aa695461f7d9f6e6e6c340657dd35681f" id="r_aa695461f7d9f6e6e6c340657dd35681f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa695461f7d9f6e6e6c340657dd35681f">Event</a> (const <a class="el" href="classsw_1_1StaticEventInitializer.html">StaticEventInitializer</a>&lt; <a class="el" href="#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt; &amp;initializer)</td></tr>
 <tr class="memdesc:aa695461f7d9f6e6e6c340657dd35681f"><td class="mdescLeft">&#160;</td><td class="mdescRight">构造静态事件  <br /></td></tr>
-<tr class="separator:aa695461f7d9f6e6e6c340657dd35681f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6ac6b3f862079873368094c3ffcf5db9" id="r_a6ac6b3f862079873368094c3ffcf5db9"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:a6ac6b3f862079873368094c3ffcf5db9"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a6ac6b3f862079873368094c3ffcf5db9">operator+=</a> (<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&amp;<a class="el" href="classsw_1_1IValueConverter.html">handler</a>) <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; <a class="el" href="structsw_1_1__DelegateCanAddSubtract.html">_DelegateCanAddSubtract</a>&lt; <a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">TDelegate</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type</td></tr>
+<tr class="memitem:a6ac6b3f862079873368094c3ffcf5db9" id="r_a6ac6b3f862079873368094c3ffcf5db9"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a6ac6b3f862079873368094c3ffcf5db9 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ac6b3f862079873368094c3ffcf5db9">operator+=</a> (T &amp;&amp;handler) const -&gt; typename std::enable_if&lt; <a class="el" href="structsw_1_1__DelegateCanAddSubtract.html">_DelegateCanAddSubtract</a>&lt; <a class="el" href="#a10a05fc88d88321878db2cde4825eaae">TDelegate</a>, T &gt;::value &gt;::type</td></tr>
 <tr class="memdesc:a6ac6b3f862079873368094c3ffcf5db9"><td class="mdescLeft">&#160;</td><td class="mdescRight">添加事件处理程序  <br /></td></tr>
-<tr class="separator:a6ac6b3f862079873368094c3ffcf5db9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac4664040d6235afcad00193fef2bf5cf" id="r_ac4664040d6235afcad00193fef2bf5cf"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </td></tr>
-<tr class="memitem:ac4664040d6235afcad00193fef2bf5cf"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">auto</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#ac4664040d6235afcad00193fef2bf5cf">operator-=</a> (<a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&amp;<a class="el" href="classsw_1_1IValueConverter.html">handler</a>) <a class="el" href="classsw_1_1IValueConverter.html">const</a> -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt; <a class="el" href="structsw_1_1__DelegateCanAddSubtract.html">_DelegateCanAddSubtract</a>&lt; <a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">TDelegate</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt;::value &gt;::type</td></tr>
+<tr class="memitem:ac4664040d6235afcad00193fef2bf5cf" id="r_ac4664040d6235afcad00193fef2bf5cf"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:ac4664040d6235afcad00193fef2bf5cf template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4664040d6235afcad00193fef2bf5cf">operator-=</a> (T &amp;&amp;handler) const -&gt; typename std::enable_if&lt; <a class="el" href="structsw_1_1__DelegateCanAddSubtract.html">_DelegateCanAddSubtract</a>&lt; <a class="el" href="#a10a05fc88d88321878db2cde4825eaae">TDelegate</a>, T &gt;::value &gt;::type</td></tr>
 <tr class="memdesc:ac4664040d6235afcad00193fef2bf5cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">移除事件处理程序  <br /></td></tr>
-<tr class="separator:ac4664040d6235afcad00193fef2bf5cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 静态 Public 成员函数</h2></td></tr>
 <tr class="memitem:af3246c9d65e2da6f27260c3dffa9bda0" id="r_af3246c9d65e2da6f27260c3dffa9bda0"><td class="memTemplParams" colspan="2"><a id="af3246c9d65e2da6f27260c3dffa9bda0" name="af3246c9d65e2da6f27260c3dffa9bda0"></a>
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TOwner</a> &gt; </td></tr>
-<tr class="memitem:af3246c9d65e2da6f27260c3dffa9bda0"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1MemberEventInitializer.html">MemberEventInitializer</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TOwner</a>, <a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>Init</b> (<a class="el" href="classsw_1_1IValueConverter.html">TOwner</a> *<a class="el" href="classsw_1_1IValueConverter.html">owner</a>)</td></tr>
+template&lt;typename TOwner&gt; </td></tr>
+<tr class="memitem:af3246c9d65e2da6f27260c3dffa9bda0 template"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classsw_1_1MemberEventInitializer.html">MemberEventInitializer</a>&lt; TOwner, <a class="el" href="#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>Init</b> (TOwner *owner)</td></tr>
 <tr class="memdesc:af3246c9d65e2da6f27260c3dffa9bda0"><td class="mdescLeft">&#160;</td><td class="mdescRight">初始化成员事件 <br /></td></tr>
-<tr class="separator:af3246c9d65e2da6f27260c3dffa9bda0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae79bf70ccf5435a62bc93b3503e67c93" id="r_ae79bf70ccf5435a62bc93b3503e67c93"><td class="memItemLeft" align="right" valign="top"><a id="ae79bf70ccf5435a62bc93b3503e67c93" name="ae79bf70ccf5435a62bc93b3503e67c93"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">static</a> <a class="el" href="classsw_1_1StaticEventInitializer.html">StaticEventInitializer</a>&lt; <a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>Init</b> ()</td></tr>
+static <a class="el" href="classsw_1_1StaticEventInitializer.html">StaticEventInitializer</a>&lt; <a class="el" href="#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>Init</b> ()</td></tr>
 <tr class="memdesc:ae79bf70ccf5435a62bc93b3503e67c93"><td class="mdescLeft">&#160;</td><td class="mdescRight">初始化静态事件 <br /></td></tr>
-<tr class="separator:ae79bf70ccf5435a62bc93b3503e67c93"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TRet, typename... Args&gt;<br />
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename TRet, typename... Args&gt;<br />
 class sw::Event&lt; Delegate&lt; TRet(Args...)&gt; &gt;</div><p>事件类 </p>
-</div><h2 class="groupheader">构造及析构函数说明</h2>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
 <a id="ad0bbc7cf96383950cbbf287800ff5267" name="ad0bbc7cf96383950cbbf287800ff5267"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad0bbc7cf96383950cbbf287800ff5267">&#9670;&#160;</a></span>Event() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TRet , typename... Args&gt; </div>
+template&lt;typename TRet, typename... Args&gt; </div>
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="classsw_1_1IValueConverter.html">TOwner</a> &gt; </div>
+template&lt;typename TOwner&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -164,14 +150,13 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
         <tr>
           <td class="memname"><a class="el" href="classsw_1_1Event.html">sw::Event</a>&lt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(Args...)&gt; &gt;::Event </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1MemberEventInitializer.html">MemberEventInitializer</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">TOwner</a>, <a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt; &amp;&#160;</td>
-          <td class="paramname"><em>initializer</em></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classsw_1_1MemberEventInitializer.html">MemberEventInitializer</a>&lt; TOwner, <a class="el" href="#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>initializer</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -192,7 +177,7 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TRet , typename... Args&gt; </div>
+template&lt;typename TRet, typename... Args&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -200,14 +185,13 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TR
         <tr>
           <td class="memname"><a class="el" href="classsw_1_1Event.html">sw::Event</a>&lt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(Args...)&gt; &gt;::Event </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1StaticEventInitializer.html">StaticEventInitializer</a>&lt; <a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt; &amp;&#160;</td>
-          <td class="paramname"><em>initializer</em></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classsw_1_1StaticEventInitializer.html">StaticEventInitializer</a>&lt; <a class="el" href="#a10a05fc88d88321878db2cde4825eaae">TDelegate</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>initializer</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -222,32 +206,30 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TR
 
 </div>
 </div>
-<h2 class="groupheader">成员函数说明</h2>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
 <a id="a6ac6b3f862079873368094c3ffcf5db9" name="a6ac6b3f862079873368094c3ffcf5db9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6ac6b3f862079873368094c3ffcf5db9">&#9670;&#160;</a></span>operator+=()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TRet , typename... Args&gt; </div>
+template&lt;typename TRet, typename... Args&gt; </div>
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">auto</a> <a class="el" href="classsw_1_1Event.html">sw::Event</a>&lt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(Args...)&gt; &gt;::operator+= </td>
+          <td class="memname">auto <a class="el" href="classsw_1_1Event.html">sw::Event</a>&lt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(Args...)&gt; &gt;::operator+= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&amp;&#160;</td>
-          <td class="paramname"><em>handler</em></td><td>)</td>
-          <td> const -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;<a class="el" href="structsw_1_1__DelegateCanAddSubtract.html">_DelegateCanAddSubtract</a>&lt;<a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">TDelegate</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value&gt;::type
-        </td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span></td><td>)</td>
+          <td> const-&gt;typenamestd::enable_if&lt; <a class="el" href="structsw_1_1__DelegateCanAddSubtract.html">_DelegateCanAddSubtract</a>&lt; <a class="el" href="#a10a05fc88d88321878db2cde4825eaae">TDelegate</a>, T &gt;::value &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -268,25 +250,23 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> TRet , typename... Args&gt; </div>
+template&lt;typename TRet, typename... Args&gt; </div>
 <div class="memtemplate">
-template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &gt; </div>
+template&lt;typename T&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">auto</a> <a class="el" href="classsw_1_1Event.html">sw::Event</a>&lt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(Args...)&gt; &gt;::operator-= </td>
+          <td class="memname">auto <a class="el" href="classsw_1_1Event.html">sw::Event</a>&lt; <a class="el" href="classsw_1_1Delegate.html">Delegate</a>&lt; TRet(Args...)&gt; &gt;::operator-= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a> &amp;&amp;&#160;</td>
-          <td class="paramname"><em>handler</em></td><td>)</td>
-          <td> const -&gt; <a class="el" href="classsw_1_1IValueConverter.html">typename</a> std::enable_if&lt;<a class="el" href="structsw_1_1__DelegateCanAddSubtract.html">_DelegateCanAddSubtract</a>&lt;<a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html#a10a05fc88d88321878db2cde4825eaae">TDelegate</a>, <a class="el" href="namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0ab9ece18c950afbfa6b0fdbfa4ff731d3">T</a>&gt;::value&gt;::type
-        </td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>handler</em></span></td><td>)</td>
+          <td> const-&gt;typenamestd::enable_if&lt; <a class="el" href="structsw_1_1__DelegateCanAddSubtract.html">_DelegateCanAddSubtract</a>&lt; <a class="el" href="#a10a05fc88d88321878db2cde4825eaae">TDelegate</a>, T &gt;::value &gt;::type</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -306,11 +286,19 @@ template&lt;<a class="el" href="classsw_1_1IValueConverter.html">typename</a> <a
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="namespacesw.html">sw</a></li><li class="navelem"><a class="el" href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html">Event&lt; Delegate&lt; TRet(Args...)&gt; &gt;</a></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="namespacesw.html">sw</a></li><li class="navelem"><a href="classsw_1_1Event_3_01Delegate_3_01TRet_07Args_8_8_8_08_4_01_4.html">Event&lt; Delegate&lt; TRet(Args...)&gt; &gt;</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

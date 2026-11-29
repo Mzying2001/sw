@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['predicate_0',['Predicate',['../namespacesw.html#a772e8daa095f5b5ad47bf82164aab3d1',1,'sw']]],
-  ['propertychangedeventhandler_1',['PropertyChangedEventHandler',['../namespacesw.html#ad123aced35408275985d84d520592099',1,'sw']]]
+  ['predicate_0',['Predicate',['../namespacesw.html#ae60ee2890963c5898cb786eb41642364',1,'sw']]],
+  ['propertychangedeventhandler_1',['PropertyChangedEventHandler',['../namespacesw.html#a5ade12cfa7ba3ace11bec55b63b987cc',1,'sw']]]
 ];

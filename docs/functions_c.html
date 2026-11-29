@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: 类成员</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('functions_c.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('functions_c.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -91,8 +90,8 @@ $(document).ready(function(){initNavTree('functions_c.html',''); initResizable()
 <div class="contents">
 <div class="textblock">这里列出了所有文档化的类成员，并附带类所属的文件:</div>
 
-<h3><a id="index_c" name="index_c"></a>- c -</h3><ul>
-<li>CallableList()&#160;:&#160;<a class="el" href="classsw_1_1CallableList.html#a3766869619981026aef4530d1c252085">sw::CallableList&lt; T &gt;</a></li>
+<h3 class="doxsection"><a id="index_c" name="index_c"></a>- c -</h3><ul>
+<li>CallableList()&#160;:&#160;<a class="el" href="classsw_1_1CallableList.html#a432ed808aedc7d2a1b46436ee1d11281">sw::CallableList&lt; T &gt;</a></li>
 <li>cancel&#160;:&#160;<a class="el" href="classsw_1_1CancelableEventArgs.html#a053dd914bcea07a4793f27836e6f3d0a">sw::CancelableEventArgs</a></li>
 <li>CancelDrag()&#160;:&#160;<a class="el" href="classsw_1_1DockSplitter.html#a4414654baed60a7b64e2ff5558f80f0b">sw::DockSplitter</a></li>
 <li>CancelEdit()&#160;:&#160;<a class="el" href="classsw_1_1ListView.html#a4bb086375d8bfc0318fe89e8a123a025">sw::ListView</a></li>
@@ -133,10 +132,8 @@ $(document).ready(function(){initNavTree('functions_c.html',''); initResizable()
 <li>ColorDialog()&#160;:&#160;<a class="el" href="classsw_1_1ColorDialog.html#a1ffa51c089511063ce406e2a313bb7f7">sw::ColorDialog</a></li>
 <li>colsInfo&#160;:&#160;<a class="el" href="classsw_1_1GridLayout.html#a3d8bcf4602e2058bb5892e8c36bd4deb">sw::GridLayout</a></li>
 <li>column&#160;:&#160;<a class="el" href="structsw_1_1GridLayoutTag.html#aa7a46315a36db1adc57e6cd12aa36713">sw::GridLayoutTag</a></li>
-<li>Columns&#160;:&#160;<a class="el" href="classsw_1_1Grid.html#ae61aecaaa8ac674665041559c55935c7">sw::Grid</a></li>
-<li>columns&#160;:&#160;<a class="el" href="classsw_1_1GridLayout.html#a29ce008e9db522ef2c957545cd6e07e5">sw::GridLayout</a></li>
-<li>Columns&#160;:&#160;<a class="el" href="classsw_1_1ListView.html#a3c0402f7f1402d6de46d01241392a5dd">sw::ListView</a>, <a class="el" href="classsw_1_1UniformGrid.html#ac6abb7aaf70869b91207c53cfaf59bca">sw::UniformGrid</a></li>
-<li>columns&#160;:&#160;<a class="el" href="classsw_1_1UniformGridLayout.html#a73d71cc8e99540d40ab1f4fd528b9492">sw::UniformGridLayout</a></li>
+<li>Columns&#160;:&#160;<a class="el" href="classsw_1_1Grid.html#ae61aecaaa8ac674665041559c55935c7">sw::Grid</a>, <a class="el" href="classsw_1_1ListView.html#a3c0402f7f1402d6de46d01241392a5dd">sw::ListView</a>, <a class="el" href="classsw_1_1UniformGrid.html#ac6abb7aaf70869b91207c53cfaf59bca">sw::UniformGrid</a></li>
+<li>columns&#160;:&#160;<a class="el" href="classsw_1_1GridLayout.html#a29ce008e9db522ef2c957545cd6e07e5">sw::GridLayout</a>, <a class="el" href="classsw_1_1UniformGridLayout.html#a73d71cc8e99540d40ab1f4fd528b9492">sw::UniformGridLayout</a></li>
 <li>columnSpan&#160;:&#160;<a class="el" href="structsw_1_1GridLayoutTag.html#ad6949937cb3becc28cee7f7c79604fd8">sw::GridLayoutTag</a></li>
 <li>Combine()&#160;:&#160;<a class="el" href="classsw_1_1Path.html#aaa1b4b0e392fed266c3ca9eeabd5200d">sw::Path</a></li>
 <li>ComboBox()&#160;:&#160;<a class="el" href="classsw_1_1ComboBox.html#ab7952615f64988796a72df3027170e8b">sw::ComboBox</a></li>
@@ -145,16 +142,16 @@ $(document).ready(function(){initNavTree('functions_c.html',''); initResizable()
 <li>Contains()&#160;:&#160;<a class="el" href="classsw_1_1List.html#a459de7b71327cf474c1ac24909b49773">sw::List&lt; T &gt;</a>, <a class="el" href="classsw_1_1ObservableCollection.html#a154e5b43496204724b37bba0210f36e8">sw::ObservableCollection&lt; T &gt;</a></li>
 <li>ContentRect&#160;:&#160;<a class="el" href="classsw_1_1TabControl.html#a14f5debfc882417906f0d610617f5b05">sw::TabControl</a></li>
 <li>contextCode&#160;:&#160;<a class="el" href="structsw_1_1KeyFlags.html#af9b05534fd66e112e221a70f89ec8e25">sw::KeyFlags</a></li>
-<li>ContextMenu()&#160;:&#160;<a class="el" href="classsw_1_1ContextMenu.html#aeb89c8f86d0ec789b86ca04553294d70">sw::ContextMenu</a>, <a class="el" href="classsw_1_1NotifyIcon.html#aaddfb8f36febf3e9c5bf155bccdb16af">sw::NotifyIcon</a>, <a class="el" href="classsw_1_1UIElement.html#ae5706cc9d6ef3fab9176ccded231b99e">sw::UIElement</a></li>
+<li>ContextMenu()&#160;:&#160;<a class="el" href="classsw_1_1ContextMenu.html#ac51b991e84733be50e525147c3cc9d43">sw::ContextMenu</a>, <a class="el" href="classsw_1_1NotifyIcon.html#aaddfb8f36febf3e9c5bf155bccdb16af">sw::NotifyIcon</a>, <a class="el" href="classsw_1_1UIElement.html#ae5706cc9d6ef3fab9176ccded231b99e">sw::UIElement</a></li>
 <li>ContextMenuOpening&#160;:&#160;<a class="el" href="classsw_1_1NotifyIcon.html#a57b3ddee866b6bfb729a24e979aff4a6">sw::NotifyIcon</a></li>
 <li>Control()&#160;:&#160;<a class="el" href="classsw_1_1Control.html#aec7b384d013e9d25c507cf9ded87bff1">sw::Control</a></li>
 <li>ControlId&#160;:&#160;<a class="el" href="classsw_1_1Control.html#aa5875535fe04ce79df6fb8719b64c0dc">sw::Control</a></li>
 <li>Convert()&#160;:&#160;<a class="el" href="structsw_1_1BindingCastHelper_3_01TSource_00_01TTarget_00_01typename_01std_1_1enable__if_3_01_9sf3adb8db9d1ee28a614eff58c9f082a5.html#aed4a69db6c33dbdb5bfae6982e5c22d3">sw::BindingCastHelper&lt; TSource, TTarget, typename std::enable_if&lt; !std::is_same&lt; TSource, TTarget &gt;::value &amp;&amp;_IsStaticCastable&lt; TSource, TTarget &gt;::value &amp;&amp;_IsStaticCastable&lt; TTarget, TSource &gt;::value &gt;::type &gt;</a>, <a class="el" href="structsw_1_1BindingCastHelper_3_01TSource_00_01TTarget_00_01typename_01std_1_1enable__if_3_01stddbf684af0b5567e756222bf9f22307b2.html#a8ac554bf4d0e2b1957929d8189913b1b">sw::BindingCastHelper&lt; TSource, TTarget, typename std::enable_if&lt; std::is_same&lt; TSource, TTarget &gt;::value &gt;::type &gt;</a>, <a class="el" href="structsw_1_1BindingCastHelper_3_01TSource_00_01Variant_00_01typename_01std_1_1enable__if_3_9std_8de399a697f3c60e4c72ecd13f65ec7a.html#a3dbefd0c106d600fa232c021e8053274">sw::BindingCastHelper&lt; TSource, Variant, typename std::enable_if&lt;!std::is_same&lt; TSource, Variant &gt;::value &gt;::type &gt;</a>, <a class="el" href="structsw_1_1BindingCastHelper_3_01Variant_00_01TTarget_00_01typename_01std_1_1enable__if_3_9std_499416b2070ff9e196884ba7424ce055.html#a953fa00ed037198be29e1c9f5cd296f6">sw::BindingCastHelper&lt; Variant, TTarget, typename std::enable_if&lt;!std::is_same&lt; TTarget, Variant &gt;::value &gt;::type &gt;</a>, <a class="el" href="classsw_1_1IValueConverter.html#adc159edc6052dce391d304303009ab95">sw::IValueConverter&lt; TSource, TTarget &gt;</a></li>
-<li>ConvertBack()&#160;:&#160;<a class="el" href="structsw_1_1BindingCastHelper_3_01TSource_00_01TTarget_00_01typename_01std_1_1enable__if_3_01_9sf3adb8db9d1ee28a614eff58c9f082a5.html#aa1a68c30911acc2c5a881c7368d7cbe5">sw::BindingCastHelper&lt; TSource, TTarget, typename std::enable_if&lt; !std::is_same&lt; TSource, TTarget &gt;::value &amp;&amp;_IsStaticCastable&lt; TSource, TTarget &gt;::value &amp;&amp;_IsStaticCastable&lt; TTarget, TSource &gt;::value &gt;::type &gt;</a>, <a class="el" href="structsw_1_1BindingCastHelper_3_01TSource_00_01TTarget_00_01typename_01std_1_1enable__if_3_01stddbf684af0b5567e756222bf9f22307b2.html#a945e676d186be475947fce8593cdd481">sw::BindingCastHelper&lt; TSource, TTarget, typename std::enable_if&lt; std::is_same&lt; TSource, TTarget &gt;::value &gt;::type &gt;</a>, <a class="el" href="structsw_1_1BindingCastHelper_3_01TSource_00_01Variant_00_01typename_01std_1_1enable__if_3_9std_8de399a697f3c60e4c72ecd13f65ec7a.html#ac0905edd5acc575f4e409cf8d01c79da">sw::BindingCastHelper&lt; TSource, Variant, typename std::enable_if&lt;!std::is_same&lt; TSource, Variant &gt;::value &gt;::type &gt;</a>, <a class="el" href="structsw_1_1BindingCastHelper_3_01Variant_00_01TTarget_00_01typename_01std_1_1enable__if_3_9std_499416b2070ff9e196884ba7424ce055.html#af488387e57c3f4e5674a70549417e983">sw::BindingCastHelper&lt; Variant, TTarget, typename std::enable_if&lt;!std::is_same&lt; TTarget, Variant &gt;::value &gt;::type &gt;</a>, <a class="el" href="classsw_1_1IValueConverter.html#af6ec5ec3fc5c283850d59b886f77618e">sw::IValueConverter&lt; TSource, TTarget &gt;</a></li>
+<li>ConvertBack()&#160;:&#160;<a class="el" href="structsw_1_1BindingCastHelper_3_01TSource_00_01TTarget_00_01typename_01std_1_1enable__if_3_01_9sf3adb8db9d1ee28a614eff58c9f082a5.html#a53e82160a6f7796ab1d3db4dabac3e46">sw::BindingCastHelper&lt; TSource, TTarget, typename std::enable_if&lt; !std::is_same&lt; TSource, TTarget &gt;::value &amp;&amp;_IsStaticCastable&lt; TSource, TTarget &gt;::value &amp;&amp;_IsStaticCastable&lt; TTarget, TSource &gt;::value &gt;::type &gt;</a>, <a class="el" href="structsw_1_1BindingCastHelper_3_01TSource_00_01TTarget_00_01typename_01std_1_1enable__if_3_01stddbf684af0b5567e756222bf9f22307b2.html#af0309e694ace890ec99ae3cf326eeb82">sw::BindingCastHelper&lt; TSource, TTarget, typename std::enable_if&lt; std::is_same&lt; TSource, TTarget &gt;::value &gt;::type &gt;</a>, <a class="el" href="structsw_1_1BindingCastHelper_3_01TSource_00_01Variant_00_01typename_01std_1_1enable__if_3_9std_8de399a697f3c60e4c72ecd13f65ec7a.html#ac0905edd5acc575f4e409cf8d01c79da">sw::BindingCastHelper&lt; TSource, Variant, typename std::enable_if&lt;!std::is_same&lt; TSource, Variant &gt;::value &gt;::type &gt;</a>, <a class="el" href="structsw_1_1BindingCastHelper_3_01Variant_00_01TTarget_00_01typename_01std_1_1enable__if_3_9std_499416b2070ff9e196884ba7424ce055.html#af488387e57c3f4e5674a70549417e983">sw::BindingCastHelper&lt; Variant, TTarget, typename std::enable_if&lt;!std::is_same&lt; TTarget, Variant &gt;::value &gt;::type &gt;</a>, <a class="el" href="classsw_1_1IValueConverter.html#af6ec5ec3fc5c283850d59b886f77618e">sw::IValueConverter&lt; TSource, TTarget &gt;</a></li>
 <li>Copy()&#160;:&#160;<a class="el" href="classsw_1_1ImageList.html#a0599fd81c0f285544bde0fb4ef11fc1f">sw::ImageList</a></li>
 <li>CopyDescTree()&#160;:&#160;<a class="el" href="classsw_1_1MenuItem.html#a5fc3e1e3135e697ccadc0b1f28b0ae38">sw::MenuItem</a></li>
 <li>Count()&#160;:&#160;<a class="el" href="classsw_1_1CallableList.html#ac9b658e17f10ab6b4e8c9c128359c5ce">sw::CallableList&lt; T &gt;</a>, <a class="el" href="classsw_1_1IList.html#abe507e5736700cebddc6ab35f980f39a">sw::IList</a>, <a class="el" href="classsw_1_1IListT.html#a015e5893fa9cee18f0984b99ad9a91bc">sw::IListT&lt; T &gt;</a>, <a class="el" href="classsw_1_1List.html#a40977074dd7d44cc7f03b9d7642941cf">sw::List&lt; T &gt;</a>, <a class="el" href="classsw_1_1ObservableCollection.html#aca7097e32c4852d48431f934e286d30c">sw::ObservableCollection&lt; T &gt;</a></li>
-<li>Create()&#160;:&#160;<a class="el" href="classsw_1_1Binding.html#af72a65f2afc01c51db777dd9635a0506">sw::Binding</a>, <a class="el" href="classsw_1_1DataBinding.html#a77a1c1abaf7bcf1ea97c21a0898bce70">sw::DataBinding</a>, <a class="el" href="classsw_1_1ImageList.html#a219f8b3955ffb9742d4c0b9fe88dcc1c">sw::ImageList</a>, <a class="el" href="classsw_1_1MenuItem.html#aae41855c26e56b0ddb7f773354540156">sw::MenuItem</a>, <a class="el" href="classsw_1_1SelfBinding.html#a2c6c8cf154f53c97d24a68238e43e30c">sw::SelfBinding</a></li>
+<li>Create()&#160;:&#160;<a class="el" href="classsw_1_1Binding.html#aa12e0570d18edb26c0b79954271af811">sw::Binding</a>, <a class="el" href="classsw_1_1DataBinding.html#a77a1c1abaf7bcf1ea97c21a0898bce70">sw::DataBinding</a>, <a class="el" href="classsw_1_1ImageList.html#a219f8b3955ffb9742d4c0b9fe88dcc1c">sw::ImageList</a>, <a class="el" href="classsw_1_1MenuItem.html#aae41855c26e56b0ddb7f773354540156">sw::MenuItem</a>, <a class="el" href="classsw_1_1SelfBinding.html#a2c6c8cf154f53c97d24a68238e43e30c">sw::SelfBinding</a></li>
 <li>CreateHandle()&#160;:&#160;<a class="el" href="classsw_1_1Font.html#a09a1a6e50ebe2585f78bdd3a5b2940cd">sw::Font</a></li>
 <li>CreateRoot()&#160;:&#160;<a class="el" href="classsw_1_1MenuItem.html#ae73d4fdfb87b9a82bf4bad165479175f">sw::MenuItem</a></li>
 <li>CurrentDataContext&#160;:&#160;<a class="el" href="classsw_1_1FrameworkElement.html#ab77c416fec20b6a14e8723743b2f3d6a">sw::FrameworkElement</a></li>
@@ -165,10 +162,11 @@ $(document).ready(function(){initNavTree('functions_c.html',''); initResizable()
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

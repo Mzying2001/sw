@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>SimpleWindow: &lt;tt&gt;sw&lt;/tt&gt;</title>
+<title>SimpleWindow: sw</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('index.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('index.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,12 +88,13 @@ $(document).ready(function(){initNavTree('index.html',''); initResizable(); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title"><code>sw</code> </div></div>
+  <div class="headertitle"><div class="title"><span class="tt"><a class="el" href="namespacesw.html" title="SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。">sw</a></span> </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="md__2home_2runner_2work_2sw_2sw_2README"></a> <b>中文</b> | English</p>
-<p><code>sw</code> 即 <code>SimpleWindow</code>，是一个用于构建 Windows 桌面程序的 C++ GUI 框架，实现了对 Windows 标准控件的面向对象封装，适合用于构建简单的桌面应用程序。</p>
-<h1><a class="anchor" id="autotoc_md1"></a>
+<div class="textblock"><p><a class="anchor" id="md__2home_2runner_2work_2sw_2sw_2README"></a></p>
+<p><b>中文</b> | English</p>
+<p><span class="tt"><a class="el" href="namespacesw.html" title="SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。">sw</a></span> 即 <span class="tt">SimpleWindow</span>，是一个用于构建 Windows 桌面程序的 C++ GUI 框架，实现了对 Windows 标准控件的面向对象封装，适合用于构建简单的桌面应用程序。</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
 特点</h1>
 <ul>
 <li>**基于 Windows API**： <br  />
@@ -102,56 +102,54 @@ $(document).ready(function(){initNavTree('index.html',''); initResizable(); });
 <li>**高 DPI 支持**： <br  />
  原生支持高 DPI，使用 DIP（设备独立像素）作为默认长度单位。</li>
 <li>**灵活的布局**： <br  />
- 实现了一套类似于 WPF 的布局系统，支持诸如 <code>GridLayout</code>、<code>StackLayout</code>、<code>DockLayout</code> 等各种布局。</li>
+ 实现了一套类似于 WPF 的布局系统，支持诸如 <span class="tt">GridLayout</span>、<span class="tt">StackLayout</span>、<span class="tt">DockLayout</span> 等各种布局。</li>
 <li>**路由事件**： <br  />
  采用路由事件机制，即事件可以冒泡，从源控件向上传播，可以在不同层次的控件上注册事件处理程序。</li>
 <li>**属性绑定**： <br  />
  实现了类似 C# 的属性语法，可以直观地获取和修改对象属性；此外还提供了属性绑定支持，可以实现 UI 与数据之间的自动同步。</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md2"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
 使用说明</h1>
-<h2><a class="anchor" id="autotoc_md3"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
 克隆项目</h2>
 <p>首先，将本项目克隆到本地：</p>
 <div class="fragment"><div class="line">git clone https://github.com/Mzying2001/sw.git</div>
-</div><!-- fragment --><h3><a class="anchor" id="autotoc_md4"></a>
+</div><!-- fragment --><h3 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
 方式一：使用 Visual Studio</h3>
 <ol type="1">
-<li>在解决方案中添加 <code>vs/sw.vcxproj</code> 项目的引用；</li>
-<li>在项目属性中，将路径 <code>sw/inc</code> 添加到附加包含目录（Additional Include Directories）。</li>
+<li>在解决方案中添加 <span class="tt">vs/sw.vcxproj</span> 项目的引用；</li>
+<li>在项目属性中，将路径 <span class="tt">sw/inc</span> 添加到附加包含目录（Additional Include Directories）。</li>
 </ol>
-<h3><a class="anchor" id="autotoc_md5"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
 方式二：使用 CMake</h3>
 <ol type="1">
-<li><p class="startli">在 <code>CMakeLists.txt</code> 中添加：</p>
+<li><p class="startli">在 <span class="tt">CMakeLists.txt</span> 中添加：</p>
 <div class="fragment"><div class="line">add_subdirectory(path/to/sw)</div>
 </div><!-- fragment --></li>
-<li><p class="startli">链接 <code>sw</code> 库，例如：</p>
+<li><p class="startli">链接 <span class="tt"><a class="el" href="namespacesw.html" title="SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。">sw</a></span> 库，例如：</p>
 <div class="fragment"><div class="line">target_link_libraries(your_target PRIVATE sw)</div>
 </div><!-- fragment --></li>
 </ol>
-<h2><a class="anchor" id="autotoc_md6"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
 使用单文件版本</h2>
-<p><a href="https://github.com/Mzying2001/sw/tree/main/single_header">single_header</a> 中提供了 <code>sw</code> 的单文件版本，由脚本自动生成。直接下载 <code>sw_all.h</code> 和 <code>sw_all.cpp</code> 并添加到项目中即可使用。</p>
-<h2><a class="anchor" id="autotoc_md7"></a>
+<p><a href="https://github.com/Mzying2001/sw/tree/main/single_header">single_header</a> 中提供了 <span class="tt"><a class="el" href="namespacesw.html" title="SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。">sw</a></span> 的单文件版本，由脚本自动生成。直接下载 <span class="tt">sw_all.h</span> 和 <span class="tt">sw_all.cpp</span> 并添加到项目中即可使用。</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
 使用 vcpkg</h2>
-<p><code>sw</code> 已支持 <a href="https://github.com/microsoft/vcpkg">vcpkg</a> 包管理器，包名为 <code>mzying2001-sw</code>。</p>
+<p><span class="tt"><a class="el" href="namespacesw.html" title="SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。">sw</a></span> 已支持 <a href="https://github.com/microsoft/vcpkg">vcpkg</a> 包管理器，包名为 <span class="tt">mzying2001-sw</span>。</p>
 <ol type="1">
 <li><p class="startli">安装 vcpkg 包：</p>
 <div class="fragment"><div class="line">vcpkg install mzying2001-sw</div>
 </div><!-- fragment --></li>
-<li><p class="startli">若使用 CMake，添加 <code>sw</code> 到项目中：</p>
+<li><p class="startli">若使用 CMake，添加 <span class="tt"><a class="el" href="namespacesw.html" title="SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。">sw</a></span> 到项目中：</p>
 <div class="fragment"><div class="line">find_package(sw CONFIG REQUIRED)</div>
 <div class="line">target_link_libraries(your_target PRIVATE sw::sw)</div>
 </div><!-- fragment --></li>
-<li><p class="startli">配置完成后，可以在项目中直接包含 <code>sw</code> 的头文件，例如：</p>
+<li><p class="startli">配置完成后，可以在项目中直接包含 <span class="tt"><a class="el" href="namespacesw.html" title="SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。">sw</a></span> 的头文件，例如：</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;sw/SimpleWindow.h&gt;</span></div>
 </div><!-- fragment --></li>
 </ol>
-<blockquote class="doxtable">
-<p>&zwj;[!NOTE] <code>sw</code> 的代码文件均使用 UTF-8 编码，若文件编码与系统不一致可能会出现编译器警告或者错误，建议在使用时添加 <code>/utf-8</code>（对于 MSVC）或者 <code>-finput-charset=UTF-8</code>（对于 g++/clang）编译选项，或者自行修改文件编码。 </p>
-</blockquote>
-<h1><a class="anchor" id="autotoc_md8"></a>
+<dl class="section note"><dt>注解</dt><dd><span class="tt"><a class="el" href="namespacesw.html" title="SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。">sw</a></span> 的代码文件均使用 UTF-8 编码，若文件编码与系统不一致可能会出现编译器警告或者错误，建议在使用时添加 <span class="tt">/utf-8</span>（对于 MSVC）或者 <span class="tt">-finput-charset=UTF-8</span>（对于 g++/clang）编译选项，或者自行修改文件编码。</dd></dl>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
 快速入门</h1>
 <p>以下是一个 SimpleWindow 的 HelloWorld 程序，更多示例详见<a href="https://github.com/Mzying2001/sw/tree/main/examples">这里</a>。</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &quot;SimpleWindow.h&quot;</span></div>
@@ -176,36 +174,38 @@ $(document).ready(function(){initNavTree('index.html',''); initResizable(); });
 <div class="line">    wnd.AddChild(btn);</div>
 <div class="line">    <span class="keywordflow">return</span> wnd.<a class="code hl_function" href="classsw_1_1Window.html#a54b6ddf8f7ebbc7b1b64608937cda33b">ShowDialog</a>();</div>
 <div class="line">}</div>
-<div class="ttc" id="aclasssw_1_1Button_html"><div class="ttname"><a href="classsw_1_1Button.html">sw::Button</a></div><div class="ttdoc">按钮</div><div class="ttdef"><b>Definition</b> Button.h:11</div></div>
-<div class="ttc" id="aclasssw_1_1FillLayout_html"><div class="ttname"><a href="classsw_1_1FillLayout.html">sw::FillLayout</a></div><div class="ttdoc">一种将全部元素都铺满的布局，一般用于在只有一个子元素的时候将该元素铺满整个可用区域</div><div class="ttdef"><b>Definition</b> FillLayout.h:11</div></div>
+<div class="ttc" id="aclasssw_1_1Button_html"><div class="ttname"><a href="classsw_1_1Button.html">sw::Button</a></div><div class="ttdoc">按钮</div><div class="ttdef"><b>定义</b> Button.h:11</div></div>
+<div class="ttc" id="aclasssw_1_1FillLayout_html"><div class="ttname"><a href="classsw_1_1FillLayout.html">sw::FillLayout</a></div><div class="ttdoc">一种将全部元素都铺满的布局，一般用于在只有一个子元素的时候将该元素铺满整个可用区域</div><div class="ttdef"><b>定义</b> FillLayout.h:11</div></div>
 <div class="ttc" id="aclasssw_1_1MsgBox_html_adbddcbfdd06d9eb6adcdf5e86d2f6146"><div class="ttname"><a href="classsw_1_1MsgBox.html#adbddcbfdd06d9eb6adcdf5e86d2f6146">sw::MsgBox::Show</a></div><div class="ttdeci">static MsgBoxResultHelper Show(const WndBase *owner, const std::wstring &amp;text=L&quot;&quot;, const std::wstring &amp;caption=L&quot;&quot;, MsgBoxButton button=MsgBoxButton::Ok, MsgBoxIcon icon=MsgBoxIcon::None)</div><div class="ttdoc">显示消息框</div></div>
-<div class="ttc" id="aclasssw_1_1UIElement_html"><div class="ttname"><a href="classsw_1_1UIElement.html">sw::UIElement</a></div><div class="ttdoc">表示界面中的元素</div><div class="ttdef"><b>Definition</b> UIElement.h:67</div></div>
+<div class="ttc" id="aclasssw_1_1UIElement_html"><div class="ttname"><a href="classsw_1_1UIElement.html">sw::UIElement</a></div><div class="ttdoc">表示界面中的元素</div><div class="ttdef"><b>定义</b> UIElement.h:67</div></div>
 <div class="ttc" id="aclasssw_1_1UIElement_html_a7c1fb1c05dee9d36a8ecc170aa9ab1be"><div class="ttname"><a href="classsw_1_1UIElement.html#a7c1fb1c05dee9d36a8ecc170aa9ab1be">sw::UIElement::AddHandler</a></div><div class="ttdeci">void AddHandler(RoutedEventType eventType, const RoutedEventHandler &amp;handler)</div><div class="ttdoc">添加路由事件处理函数</div></div>
-<div class="ttc" id="aclasssw_1_1Window_html"><div class="ttname"><a href="classsw_1_1Window.html">sw::Window</a></div><div class="ttdoc">窗口</div><div class="ttdef"><b>Definition</b> Window.h:32</div></div>
-<div class="ttc" id="aclasssw_1_1Window_html_a27acf7feeb6c932662eb65d5a12c48b8"><div class="ttname"><a href="classsw_1_1Window.html#a27acf7feeb6c932662eb65d5a12c48b8">sw::Window::SetLayout</a></div><div class="ttdeci">auto SetLayout() -&gt; typename std::enable_if&lt; std::is_base_of&lt; LayoutHost, TLayout &gt;::value &gt;::type</div><div class="ttdoc">设置窗口的默认布局方式</div><div class="ttdef"><b>Definition</b> Window.h:342</div></div>
+<div class="ttc" id="aclasssw_1_1Window_html"><div class="ttname"><a href="classsw_1_1Window.html">sw::Window</a></div><div class="ttdoc">窗口</div><div class="ttdef"><b>定义</b> Window.h:32</div></div>
+<div class="ttc" id="aclasssw_1_1Window_html_a27acf7feeb6c932662eb65d5a12c48b8"><div class="ttname"><a href="classsw_1_1Window.html#a27acf7feeb6c932662eb65d5a12c48b8">sw::Window::SetLayout</a></div><div class="ttdeci">auto SetLayout() -&gt; typename std::enable_if&lt; std::is_base_of&lt; LayoutHost, TLayout &gt;::value &gt;::type</div><div class="ttdoc">设置窗口的默认布局方式</div><div class="ttdef"><b>定义</b> Window.h:342</div></div>
 <div class="ttc" id="aclasssw_1_1Window_html_a54b6ddf8f7ebbc7b1b64608937cda33b"><div class="ttname"><a href="classsw_1_1Window.html#a54b6ddf8f7ebbc7b1b64608937cda33b">sw::Window::ShowDialog</a></div><div class="ttdeci">virtual int ShowDialog(Window *owner=nullptr) override</div><div class="ttdoc">将窗口显示为模式对话框</div></div>
-<div class="ttc" id="aclasssw_1_1WndBase_html_a9afff86d32e9b54cccc204ef29a85891"><div class="ttname"><a href="classsw_1_1WndBase.html#a9afff86d32e9b54cccc204ef29a85891">sw::WndBase::Text</a></div><div class="ttdeci">const Property&lt; std::wstring &gt; Text</div><div class="ttdoc">窗口标题或控件文本</div><div class="ttdef"><b>Definition</b> WndBase.h:183</div></div>
-<div class="ttc" id="anamespacesw_html_ad92fec32ed92b6b581ff7a19a0097210a2f04b61dd1dd45508ac01ae413583cea"><div class="ttname"><a href="namespacesw.html#ad92fec32ed92b6b581ff7a19a0097210a2f04b61dd1dd45508ac01ae413583cea">sw::ButtonBase_Clicked</a></div><div class="ttdeci">@ ButtonBase_Clicked</div><div class="ttdoc">按钮被单击，参数类型为sw::RoutedEventArgs</div><div class="ttdef"><b>Definition</b> RoutedEvent.h:80</div></div>
-<div class="ttc" id="astructsw_1_1RoutedEventArgs_html"><div class="ttname"><a href="structsw_1_1RoutedEventArgs.html">sw::RoutedEventArgs</a></div><div class="ttdoc">路由事件的参数</div><div class="ttdef"><b>Definition</b> RoutedEvent.h:157</div></div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md9"></a>
+<div class="ttc" id="aclasssw_1_1WndBase_html_a9afff86d32e9b54cccc204ef29a85891"><div class="ttname"><a href="classsw_1_1WndBase.html#a9afff86d32e9b54cccc204ef29a85891">sw::WndBase::Text</a></div><div class="ttdeci">const Property&lt; std::wstring &gt; Text</div><div class="ttdoc">窗口标题或控件文本</div><div class="ttdef"><b>定义</b> WndBase.h:183</div></div>
+<div class="ttc" id="anamespacesw_html_ad92fec32ed92b6b581ff7a19a0097210a2f04b61dd1dd45508ac01ae413583cea"><div class="ttname"><a href="namespacesw.html#ad92fec32ed92b6b581ff7a19a0097210a2f04b61dd1dd45508ac01ae413583cea">sw::ButtonBase_Clicked</a></div><div class="ttdeci">@ ButtonBase_Clicked</div><div class="ttdoc">按钮被单击，参数类型为sw::RoutedEventArgs</div><div class="ttdef"><b>定义</b> RoutedEvent.h:80</div></div>
+<div class="ttc" id="astructsw_1_1RoutedEventArgs_html"><div class="ttname"><a href="structsw_1_1RoutedEventArgs.html">sw::RoutedEventArgs</a></div><div class="ttdoc">路由事件的参数</div><div class="ttdef"><b>定义</b> RoutedEvent.h:157</div></div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
 开发文档</h1>
 <p>有关 SimpleWindow 的详细开发文档，请访问 <a href="https://mzying2001.github.io/sw/classes.html">mzying2001.github.io/sw</a>。</p>
-<h1><a class="anchor" id="autotoc_md10"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
 许可证</h1>
 <p>SimpleWindow 框架是基于 MIT 许可证发布的，允许您在自己的项目中自由使用和修改它。</p>
-<h1><a class="anchor" id="autotoc_md11"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
 贡献</h1>
 <p>欢迎贡献者参与 SimpleWindow 的开发和改进。如果您发现 Bug 或有改进建议，请提出 Issue 或发送 Pull Request。</p>
-<h1><a class="anchor" id="autotoc_md12"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
 Star 趋势</h1>
 <p><a href="https://starchart.cc/Mzying2001/sw"><img src="https://starchart.cc/Mzying2001/sw.svg?variant=adaptive" alt="Stargazers over time" style="pointer-events: none;" class="inline"/></a> </p>
 </div></div><!-- PageDoc -->
+<a href="doxygen_crawl.html"></a>
 </div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

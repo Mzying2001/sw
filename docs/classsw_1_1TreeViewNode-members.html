@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: 成员列表</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classsw_1_1TreeViewNode.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classsw_1_1TreeViewNode.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -116,8 +115,8 @@ $(document).ready(function(){initNavTree('classsw_1_1TreeViewNode.html',''); ini
   <tr class="even"><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html#a1523a21a3a969045d9c5d7b0d98bf0fc">IsNull</a>() const</td><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html">sw::TreeViewNode</a></td><td class="entry"></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html#aca9d27d213d1776e187b9c39c9504efb">IsSelected</a>() const</td><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html">sw::TreeViewNode</a></td><td class="entry"></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html#a44635dca0312f2279386c738f5f4916b">operator bool</a>() const</td><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html">sw::TreeViewNode</a></td><td class="entry"><span class="mlabel">explicit</span></td></tr>
-  <tr class="odd"><td class="entry"><a class="el" href="classsw_1_1IEqualityComparable.html#ab74a5b44827655cda2d573d2d052cccc">operator!=</a>(const TreeViewNode &amp; other) const</td><td class="entry"><a class="el" href="classsw_1_1IEqualityComparable.html">sw::IEqualityComparable&lt; TreeViewNode &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="classsw_1_1IEqualityComparable.html#a6e8a939486c99051632b21e3eafa94fd">operator==</a>(const TreeViewNode &amp; other) const</td><td class="entry"><a class="el" href="classsw_1_1IEqualityComparable.html">sw::IEqualityComparable&lt; TreeViewNode &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="odd"><td class="entry"><a class="el" href="classsw_1_1IEqualityComparable.html#ab74a5b44827655cda2d573d2d052cccc">operator!=</a>(const TreeViewNode &amp;other) const</td><td class="entry"><a class="el" href="classsw_1_1IEqualityComparable.html">sw::IEqualityComparable&lt; TreeViewNode &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
+  <tr class="even"><td class="entry"><a class="el" href="classsw_1_1IEqualityComparable.html#a6e8a939486c99051632b21e3eafa94fd">operator==</a>(const TreeViewNode &amp;other) const</td><td class="entry"><a class="el" href="classsw_1_1IEqualityComparable.html">sw::IEqualityComparable&lt; TreeViewNode &gt;</a></td><td class="entry"><span class="mlabel">inline</span></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html#a9ae5dc29252ad4c0d165b91625c2c8cf">Select</a>()</td><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html">sw::TreeViewNode</a></td><td class="entry"></td></tr>
   <tr class="even"><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html#a8a0d4c88c5d7ffbbea229a87c8ab7a9c">SetCheck</a>(bool check)</td><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html">sw::TreeViewNode</a></td><td class="entry"></td></tr>
   <tr class="odd"><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html#a242cfbe0efc6197e8e508d12235def06">SetExpand</a>(bool expand)</td><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html">sw::TreeViewNode</a></td><td class="entry"></td></tr>
@@ -129,10 +128,11 @@ $(document).ready(function(){initNavTree('classsw_1_1TreeViewNode.html',''); ini
   <tr class="odd"><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html#ace74c83ab27644dddede4fd0a22b1b08">TreeViewNode</a>(HWND hwnd, HTREEITEM hitem)</td><td class="entry"><a class="el" href="classsw_1_1TreeViewNode.html">sw::TreeViewNode</a></td><td class="entry"></td></tr>
 </table></div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

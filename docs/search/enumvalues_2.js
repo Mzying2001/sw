@@ -2,10 +2,10 @@ var searchData=
 [
   ['c_0',['C',['../namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a0d61f8370cad1d412f80b84d143e1257',1,'sw']]],
   ['cadetblue_1',['CadetBlue',['../namespacesw.html#aa971d1c6faca9536f660056782c49f19aebb9498dab66c3619530d634c1e95b34',1,'sw']]],
-  ['cancel_2',['cancel',['../namespacesw.html#a388b6854a3e8dbe58a2fc7f94b56ed21aea4788705e6873b424c65e91c2846b19',1,'sw::Cancel'],['../namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0aea4788705e6873b424c65e91c2846b19',1,'sw::Cancel']]],
+  ['cancel_2',['Cancel',['../namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0aea4788705e6873b424c65e91c2846b19',1,'sw::Cancel'],['../namespacesw.html#a388b6854a3e8dbe58a2fc7f94b56ed21aea4788705e6873b424c65e91c2846b19',1,'sw::Cancel']]],
   ['cancelretrycontinue_3',['CancelRetryContinue',['../namespacesw.html#a1ef392bdfcdeb24e0fa24c40ca3c451da20f185fbf9ab8a3072a7100877d27b9f',1,'sw']]],
   ['capslock_4',['CapsLock',['../namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a8d0f4171170104d094d8b6d4f8bf49e6',1,'sw']]],
-  ['center_5',['center',['../namespacesw.html#ac8c4308a6543acd94abbd484cf00589fa4f1f6016fc9f3f2353c0cc7c67b292bd',1,'sw::Center'],['../namespacesw.html#a1c5529e7c7be1a467dd69c7248070019a4f1f6016fc9f3f2353c0cc7c67b292bd',1,'sw::Center'],['../namespacesw.html#a76a78fe1e127fc6a9491fbd3a4d8a7e1a4f1f6016fc9f3f2353c0cc7c67b292bd',1,'sw::Center']]],
+  ['center_5',['Center',['../namespacesw.html#ac8c4308a6543acd94abbd484cf00589fa4f1f6016fc9f3f2353c0cc7c67b292bd',1,'sw::Center'],['../namespacesw.html#a1c5529e7c7be1a467dd69c7248070019a4f1f6016fc9f3f2353c0cc7c67b292bd',1,'sw::Center'],['../namespacesw.html#a76a78fe1e127fc6a9491fbd3a4d8a7e1a4f1f6016fc9f3f2353c0cc7c67b292bd',1,'sw::Center']]],
   ['centerimage_6',['CenterImage',['../namespacesw.html#ab317754f3de3572539210fac74fdaf24a41d5578f75f0cf79f6e64da7b12659cb',1,'sw']]],
   ['centerowner_7',['CenterOwner',['../namespacesw.html#ae4a2baa5c39ec464188230bd04a90898ad76f53ff82ee86fcd70ad854ee06b294',1,'sw']]],
   ['centerscreen_8',['CenterScreen',['../namespacesw.html#ae4a2baa5c39ec464188230bd04a90898afebca04d555130c1e1fc06b9190cb23b',1,'sw']]],
@@ -34,7 +34,7 @@ var searchData=
   ['crimson_31',['Crimson',['../namespacesw.html#aa971d1c6faca9536f660056782c49f19a2e24b6a6dcc7ea9356fb274402296a06',1,'sw']]],
   ['cross_32',['Cross',['../namespacesw.html#ad45b3200c0c650c7c15da05594ab4a2cae76b449b9fc8536af7557ffa6321d269',1,'sw']]],
   ['crsel_33',['CrSel',['../namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a95498e386a9b635e064bcd80809e5b79',1,'sw']]],
-  ['ctrl_34',['ctrl',['../namespacesw.html#aff2f009267ebe4714fea2e8f620fdc1fa2b61e0d5977f2e38f06e16281c802b47',1,'sw::Ctrl'],['../namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a2b61e0d5977f2e38f06e16281c802b47',1,'sw::Ctrl'],['../namespacesw.html#a4263585da86870849cd0b61305ddbdd8a2b61e0d5977f2e38f06e16281c802b47',1,'sw::Ctrl'],['../namespacesw.html#a9f714b0b461aa8bd94ee5b0d4dcb44d8a2b61e0d5977f2e38f06e16281c802b47',1,'sw::Ctrl']]],
+  ['ctrl_34',['Ctrl',['../namespacesw.html#aff2f009267ebe4714fea2e8f620fdc1fa2b61e0d5977f2e38f06e16281c802b47',1,'sw::Ctrl'],['../namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a2b61e0d5977f2e38f06e16281c802b47',1,'sw::Ctrl'],['../namespacesw.html#a4263585da86870849cd0b61305ddbdd8a2b61e0d5977f2e38f06e16281c802b47',1,'sw::Ctrl'],['../namespacesw.html#a9f714b0b461aa8bd94ee5b0d4dcb44d8a2b61e0d5977f2e38f06e16281c802b47',1,'sw::Ctrl']]],
   ['ctrlalt_35',['CtrlAlt',['../namespacesw.html#aff2f009267ebe4714fea2e8f620fdc1fa7b93ef25b7daa4615de89de92abc06e4',1,'sw']]],
   ['custom_36',['Custom',['../namespacesw.html#af4c5b0cf245cd4c24df2e664aeb61d2ba90589c47f06eb971d548591f23c285af',1,'sw']]],
   ['cyan_37',['Cyan',['../namespacesw.html#aa971d1c6faca9536f660056782c49f19a023c239d2f2538f140a20e72c7b73f20',1,'sw']]]

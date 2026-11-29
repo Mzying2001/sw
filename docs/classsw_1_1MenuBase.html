@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: sw::MenuBase类 参考</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,21 +34,20 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
 </div><!-- top -->
@@ -62,10 +62,9 @@ $(function() {
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('classsw_1_1MenuBase.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('classsw_1_1MenuBase.html','','classsw_1_1MenuBase-members'); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -89,86 +88,68 @@ $(document).ready(function(){initNavTree('classsw_1_1MenuBase.html',''); initRes
 </div>
 
 <div class="header">
-  <div class="summary">
-<a href="#pub-methods">Public 成员函数</a> &#124;
-<a href="#pub-attribs">Public 属性</a> &#124;
-<a href="#pro-methods">Protected 成员函数</a> &#124;
-<a href="classsw_1_1MenuBase-members.html">所有成员列表</a>  </div>
   <div class="headertitle"><div class="title">sw::MenuBase类 参考</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p>菜单类型的基类  
- <a href="classsw_1_1MenuBase.html#details">更多...</a></p>
+ <a href="#details">更多...</a></p>
 
 <p><code>#include &lt;<a class="el" href="Menu_8h_source.html">Menu.h</a>&gt;</code></p>
 <div class="dynheader">
 类 sw::MenuBase 继承关系图:</div>
 <div class="dyncontent">
  <div class="center">
-  <img src="classsw_1_1MenuBase.png" usemap="#sw::MenuBase_map" alt=""/>
-  <map id="sw::MenuBase_map" name="sw::MenuBase_map">
+  <img src="classsw_1_1MenuBase.png" usemap="#sw_3A_3AMenuBase_map" alt=""/>
+  <map id="sw_3A_3AMenuBase_map" name="sw_3A_3AMenuBase_map">
 <area href="classsw_1_1ContextMenu.html" title="上下文菜单" alt="sw::ContextMenu" shape="rect" coords="0,56,107,80"/>
 <area href="classsw_1_1Menu.html" title="窗口菜单" alt="sw::Menu" shape="rect" coords="117,56,224,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public 成员函数</h2></td></tr>
 <tr class="memitem:ada80ba5f2bae6a5d5ef1ab67cdf722c2" id="r_ada80ba5f2bae6a5d5ef1ab67cdf722c2"><td class="memItemLeft" align="right" valign="top"><a id="ada80ba5f2bae6a5d5ef1ab67cdf722c2" name="ada80ba5f2bae6a5d5ef1ab67cdf722c2"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">virtual</a>&#160;</td><td class="memItemRight" valign="bottom"><b>~MenuBase</b> ()=<a class="el" href="classsw_1_1IValueConverter.html">default</a></td></tr>
+virtual&#160;</td><td class="memItemRight" valign="bottom"><b>~MenuBase</b> ()=default</td></tr>
 <tr class="memdesc:ada80ba5f2bae6a5d5ef1ab67cdf722c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">析构函数 <br /></td></tr>
-<tr class="separator:ada80ba5f2bae6a5d5ef1ab67cdf722c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aff23b997e17db4466a522f35b7eb8d3d" id="r_aff23b997e17db4466a522f35b7eb8d3d"><td class="memItemLeft" align="right" valign="top"><a id="aff23b997e17db4466a522f35b7eb8d3d" name="aff23b997e17db4466a522f35b7eb8d3d"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>MenuBase</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1MenuBase.html">MenuBase</a> &amp;)=<a class="el" href="classsw_1_1IValueConverter.html">delete</a></td></tr>
-<tr class="separator:aff23b997e17db4466a522f35b7eb8d3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+&#160;</td><td class="memItemRight" valign="bottom"><b>MenuBase</b> (const MenuBase &amp;)=delete</td></tr>
 <tr class="memitem:a53edd27d8cb78d9d634950b918274342" id="r_a53edd27d8cb78d9d634950b918274342"><td class="memItemLeft" align="right" valign="top"><a id="a53edd27d8cb78d9d634950b918274342" name="a53edd27d8cb78d9d634950b918274342"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>MenuBase</b> (<a class="el" href="classsw_1_1MenuBase.html">MenuBase</a> &amp;&amp;)=<a class="el" href="classsw_1_1IValueConverter.html">delete</a></td></tr>
-<tr class="separator:a53edd27d8cb78d9d634950b918274342"><td class="memSeparator" colspan="2">&#160;</td></tr>
+&#160;</td><td class="memItemRight" valign="bottom"><b>MenuBase</b> (MenuBase &amp;&amp;)=delete</td></tr>
 <tr class="memitem:a0e3b135522d2dcb33edc127ce6e8d386" id="r_a0e3b135522d2dcb33edc127ce6e8d386"><td class="memItemLeft" align="right" valign="top"><a id="a0e3b135522d2dcb33edc127ce6e8d386" name="a0e3b135522d2dcb33edc127ce6e8d386"></a>
-<a class="el" href="classsw_1_1MenuBase.html">MenuBase</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1MenuBase.html">MenuBase</a> &amp;)=<a class="el" href="classsw_1_1IValueConverter.html">delete</a></td></tr>
-<tr class="separator:a0e3b135522d2dcb33edc127ce6e8d386"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<a class="el" href="#a2c6da2517024d0afd36992c226cf955d">MenuBase</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (const <a class="el" href="#a2c6da2517024d0afd36992c226cf955d">MenuBase</a> &amp;)=delete</td></tr>
 <tr class="memitem:ad6c7d6241cddfea3380ff3669a2ac261" id="r_ad6c7d6241cddfea3380ff3669a2ac261"><td class="memItemLeft" align="right" valign="top"><a id="ad6c7d6241cddfea3380ff3669a2ac261" name="ad6c7d6241cddfea3380ff3669a2ac261"></a>
-<a class="el" href="classsw_1_1MenuBase.html">MenuBase</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (<a class="el" href="classsw_1_1MenuBase.html">MenuBase</a> &amp;&amp;)=<a class="el" href="classsw_1_1IValueConverter.html">delete</a></td></tr>
-<tr class="separator:ad6c7d6241cddfea3380ff3669a2ac261"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a453373fbf104c516895420bc65acc4b6" id="r_a453373fbf104c516895420bc65acc4b6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1IValueConverter.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1MenuBase.html#a453373fbf104c516895420bc65acc4b6">RaiseClickedEvent</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> <a class="el" href="classsw_1_1IValueConverter.html">menuItemId</a>)</td></tr>
+<a class="el" href="#a2c6da2517024d0afd36992c226cf955d">MenuBase</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (<a class="el" href="#a2c6da2517024d0afd36992c226cf955d">MenuBase</a> &amp;&amp;)=delete</td></tr>
+<tr class="memitem:a453373fbf104c516895420bc65acc4b6" id="r_a453373fbf104c516895420bc65acc4b6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a453373fbf104c516895420bc65acc4b6">RaiseClickedEvent</a> (int menuItemId)</td></tr>
 <tr class="memdesc:a453373fbf104c516895420bc65acc4b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">触发菜单项点击事件  <br /></td></tr>
-<tr class="separator:a453373fbf104c516895420bc65acc4b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab41e6fa4d17f0620cdabf586647c1b1e" id="r_ab41e6fa4d17f0620cdabf586647c1b1e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1MenuBase.html#ab41e6fa4d17f0620cdabf586647c1b1e">FindMenuItemById</a> (<a class="el" href="classsw_1_1IValueConverter.html">int</a> id)</td></tr>
+<tr class="memitem:ab41e6fa4d17f0620cdabf586647c1b1e" id="r_ab41e6fa4d17f0620cdabf586647c1b1e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab41e6fa4d17f0620cdabf586647c1b1e">FindMenuItemById</a> (int id)</td></tr>
 <tr class="memdesc:ab41e6fa4d17f0620cdabf586647c1b1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">查找对应ID的菜单项  <br /></td></tr>
-<tr class="separator:ab41e6fa4d17f0620cdabf586647c1b1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8fda0e4e848d935133a63d905e5b48af" id="r_a8fda0e4e848d935133a63d905e5b48af"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1MenuBase.html#a8fda0e4e848d935133a63d905e5b48af">FindMenuItemByTag</a> (<a class="el" href="classsw_1_1IValueConverter.html">uint64_t</a> tag)</td></tr>
+<tr class="memitem:a8fda0e4e848d935133a63d905e5b48af" id="r_a8fda0e4e848d935133a63d905e5b48af"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8fda0e4e848d935133a63d905e5b48af">FindMenuItemByTag</a> (uint64_t tag)</td></tr>
 <tr class="memdesc:a8fda0e4e848d935133a63d905e5b48af"><td class="mdescLeft">&#160;</td><td class="mdescRight">查找对应tag的菜单项  <br /></td></tr>
-<tr class="separator:a8fda0e4e848d935133a63d905e5b48af"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2bfc5c9e6a99abceada26485ae358de2" id="r_a2bfc5c9e6a99abceada26485ae358de2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classsw_1_1MenuBase.html#a2bfc5c9e6a99abceada26485ae358de2">FindMenuItemByText</a> (<a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;text)</td></tr>
+<tr class="memitem:a2bfc5c9e6a99abceada26485ae358de2" id="r_a2bfc5c9e6a99abceada26485ae358de2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2bfc5c9e6a99abceada26485ae358de2">FindMenuItemByText</a> (const std::wstring &amp;text)</td></tr>
 <tr class="memdesc:a2bfc5c9e6a99abceada26485ae358de2"><td class="mdescLeft">&#160;</td><td class="mdescRight">查找对应文本的菜单项  <br /></td></tr>
-<tr class="separator:a2bfc5c9e6a99abceada26485ae358de2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public 属性</h2></td></tr>
 <tr class="memitem:a096e023fe95f0671d58bf9f500fd789e" id="r_a096e023fe95f0671d58bf9f500fd789e"><td class="memItemLeft" align="right" valign="top"><a id="a096e023fe95f0671d58bf9f500fd789e" name="a096e023fe95f0671d58bf9f500fd789e"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1Event.html">Event</a>&lt; <a class="el" href="namespacesw.html#a32cc7d33f8514e448ac94c65e9026291">MenuItemClickedEventHandler</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ItemClicked</b></td></tr>
+const <a class="el" href="classsw_1_1Event.html">Event</a>&lt; <a class="el" href="namespacesw.html#a617a87c43bc670e4b03a78ba63a15668">MenuItemClickedEventHandler</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>ItemClicked</b></td></tr>
 <tr class="memdesc:a096e023fe95f0671d58bf9f500fd789e"><td class="mdescLeft">&#160;</td><td class="mdescRight">菜单项被点击事件 <br /></td></tr>
-<tr class="separator:a096e023fe95f0671d58bf9f500fd789e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a65d3e3670239e6002e8078ef573015ad" id="r_a65d3e3670239e6002e8078ef573015ad"><td class="memItemLeft" align="right" valign="top"><a id="a65d3e3670239e6002e8078ef573015ad" name="a65d3e3670239e6002e8078ef573015ad"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ReadOnlyProperty.html">ReadOnlyProperty</a>&lt; <a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>Root</b></td></tr>
+const <a class="el" href="classsw_1_1ReadOnlyProperty.html">ReadOnlyProperty</a>&lt; <a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>Root</b></td></tr>
 <tr class="memdesc:a65d3e3670239e6002e8078ef573015ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">根菜单项 <br /></td></tr>
-<tr class="separator:a65d3e3670239e6002e8078ef573015ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae8bef3ebcbfb430516725370ca85e7a0" id="r_ae8bef3ebcbfb430516725370ca85e7a0"><td class="memItemLeft" align="right" valign="top"><a id="ae8bef3ebcbfb430516725370ca85e7a0" name="ae8bef3ebcbfb430516725370ca85e7a0"></a>
-<a class="el" href="classsw_1_1IValueConverter.html">const</a> <a class="el" href="classsw_1_1ReadOnlyProperty.html">ReadOnlyProperty</a>&lt; <a class="el" href="classsw_1_1IValueConverter.html">HMENU</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>Handle</b></td></tr>
+const <a class="el" href="classsw_1_1ReadOnlyProperty.html">ReadOnlyProperty</a>&lt; HMENU &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>Handle</b></td></tr>
 <tr class="memdesc:ae8bef3ebcbfb430516725370ca85e7a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">菜单句柄 <br /></td></tr>
-<tr class="separator:ae8bef3ebcbfb430516725370ca85e7a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected 成员函数</h2></td></tr>
 <tr class="memitem:a2c6da2517024d0afd36992c226cf955d" id="r_a2c6da2517024d0afd36992c226cf955d"><td class="memItemLeft" align="right" valign="top"><a id="a2c6da2517024d0afd36992c226cf955d" name="a2c6da2517024d0afd36992c226cf955d"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>MenuBase</b> (<a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> *<a class="el" href="classsw_1_1IValueConverter.html">root</a>)</td></tr>
+&#160;</td><td class="memItemRight" valign="bottom"><b>MenuBase</b> (<a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> *root)</td></tr>
 <tr class="memdesc:a2c6da2517024d0afd36992c226cf955d"><td class="mdescLeft">&#160;</td><td class="mdescRight">创建菜单实例 <br /></td></tr>
-<tr class="separator:a2c6da2517024d0afd36992c226cf955d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">详细描述</h2>
 <div class="textblock"><p>菜单类型的基类 </p>
-</div><h2 class="groupheader">成员函数说明</h2>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
 <a id="ab41e6fa4d17f0620cdabf586647c1b1e" name="ab41e6fa4d17f0620cdabf586647c1b1e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab41e6fa4d17f0620cdabf586647c1b1e">&#9670;&#160;</a></span>FindMenuItemById()</h2>
 
@@ -178,8 +159,7 @@ Protected 成员函数</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> * sw::MenuBase::FindMenuItemById </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>id</em></td><td>)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -205,8 +185,7 @@ Protected 成员函数</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> * sw::MenuBase::FindMenuItemByTag </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">uint64_t</a>&#160;</td>
-          <td class="paramname"><em>tag</em></td><td>)</td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>tag</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -232,8 +211,7 @@ Protected 成员函数</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="classsw_1_1MenuItem.html">MenuItem</a> * sw::MenuBase::FindMenuItemByText </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">const</a> std::wstring &amp;&#160;</td>
-          <td class="paramname"><em>text</em></td><td>)</td>
+          <td class="paramtype">const std::wstring &amp;</td>          <td class="paramname"><span class="paramname"><em>text</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -257,10 +235,9 @@ Protected 成员函数</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classsw_1_1IValueConverter.html">bool</a> sw::MenuBase::RaiseClickedEvent </td>
+          <td class="memname">bool sw::MenuBase::RaiseClickedEvent </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classsw_1_1IValueConverter.html">int</a>&#160;</td>
-          <td class="paramname"><em>menuItemId</em></td><td>)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>menuItemId</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -282,11 +259,19 @@ Protected 成员函数</h2></td></tr>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="namespacesw.html">sw</a></li><li class="navelem"><a class="el" href="classsw_1_1MenuBase.html">MenuBase</a></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><a href="namespacesw.html">sw</a></li><li class="navelem"><a href="classsw_1_1MenuBase.html">MenuBase</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

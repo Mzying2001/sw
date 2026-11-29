@@ -4,7 +4,7 @@ var searchData=
   ['quality_1',['quality',['../classsw_1_1Font.html#a7098cf91f8c7867df123ef6625fa5831',1,'sw::Font']]],
   ['queryallchildren_2',['QueryAllChildren',['../classsw_1_1UIElement.html#a87bee2091fff5c783dd03e29aad0311e',1,'sw::UIElement']]],
   ['queryallelements_3',['QueryAllElements',['../classsw_1_1UIElement.html#abf2cc833a1fd6ba661061a35ec377c89',1,'sw::UIElement']]],
-  ['question_4',['question',['../namespacesw.html#abbac6aacd56c856a4fc7b3598654a067aa97ea56b0e00b2379736ae60869ff66a',1,'sw::Question'],['../namespacesw.html#ad7651a9f348e2963f2ed593701f1b877aa97ea56b0e00b2379736ae60869ff66a',1,'sw::Question']]],
+  ['question_4',['Question',['../namespacesw.html#abbac6aacd56c856a4fc7b3598654a067aa97ea56b0e00b2379736ae60869ff66a',1,'sw::Question'],['../namespacesw.html#ad7651a9f348e2963f2ed593701f1b877aa97ea56b0e00b2379736ae60869ff66a',1,'sw::Question']]],
   ['quitmode_5',['QuitMode',['../classsw_1_1App.html#a0d6cfc05e0a24835e3143c777301059f',1,'sw::App']]],
   ['quitmsgloop_6',['QuitMsgLoop',['../classsw_1_1App.html#a6c23858a471e3ad5e9e57ea711a912cb',1,'sw::App']]]
 ];

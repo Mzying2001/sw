@@ -2,7 +2,7 @@ var searchData=
 [
   ['w_0',['W',['../namespacesw.html#a8e13dda3cd505d5e7d179eea5da649f0a61e9c06ea9a85a5088a499df6458d276',1,'sw']]],
   ['wait_1',['Wait',['../namespacesw.html#ad45b3200c0c650c7c15da05594ab4a2ca0f68101772bd5397ef8eb1b632798652',1,'sw']]],
-  ['warning_2',['warning',['../namespacesw.html#abbac6aacd56c856a4fc7b3598654a067a0eaadb4fcb48a0a0ed7bc9868be9fbaa',1,'sw::Warning'],['../namespacesw.html#ad7651a9f348e2963f2ed593701f1b877a0eaadb4fcb48a0a0ed7bc9868be9fbaa',1,'sw::Warning'],['../namespacesw.html#a52f746a01a26e4bcaa286448276dacbea0eaadb4fcb48a0a0ed7bc9868be9fbaa',1,'sw::Warning']]],
+  ['warning_2',['Warning',['../namespacesw.html#abbac6aacd56c856a4fc7b3598654a067a0eaadb4fcb48a0a0ed7bc9868be9fbaa',1,'sw::Warning'],['../namespacesw.html#ad7651a9f348e2963f2ed593701f1b877a0eaadb4fcb48a0a0ed7bc9868be9fbaa',1,'sw::Warning'],['../namespacesw.html#a52f746a01a26e4bcaa286448276dacbea0eaadb4fcb48a0a0ed7bc9868be9fbaa',1,'sw::Warning']]],
   ['wheat_3',['Wheat',['../namespacesw.html#aa971d1c6faca9536f660056782c49f19a966d953817980d045a3538d3b8bbb468',1,'sw']]],
   ['white_4',['White',['../namespacesw.html#aa971d1c6faca9536f660056782c49f19a25a81701fbfa4a1efdf660a950c1d006',1,'sw']]],
   ['whitesmoke_5',['WhiteSmoke',['../namespacesw.html#aa971d1c6faca9536f660056782c49f19a877db63f7c8ac1eea50cf8ba00d01a77',1,'sw']]],

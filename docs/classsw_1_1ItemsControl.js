@@ -10,8 +10,8 @@ var classsw_1_1ItemsControl =
     [ "SetSelectedIndex", "classsw_1_1ItemsControl.html#a21d9c6db199a47800d4db6487c1e810b", null ],
     [ "UpdateCurrentItemsSource", "classsw_1_1ItemsControl.html#a11eb3024657605f23b69b769ffbd832c", null ],
     [ "ItemsCount", "classsw_1_1ItemsControl.html#ad09bab1e5b3a3f51c3b106951c519a98", null ],
-    [ "itemsSource", "classsw_1_1ItemsControl.html#a5811744c76c8366217a308f48573539e", null ],
     [ "ItemsSource", "classsw_1_1ItemsControl.html#ad805f59deddd47e396b3ac3ad79ba8d9", null ],
+    [ "itemsSource", "classsw_1_1ItemsControl.html#a5811744c76c8366217a308f48573539e", null ],
     [ "notifyCollectionChanged", "classsw_1_1ItemsControl.html#acdbf6a5ac183782c7f37355a7be85e05", null ],
     [ "SelectedIndex", "classsw_1_1ItemsControl.html#a7704313e75eb31176a70ea37d8315a10", null ],
     [ "SelectedItem", "classsw_1_1ItemsControl.html#aa0f7c5c72ca0ee78f31425f11cf18a17", null ]

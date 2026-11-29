@@ -3,16 +3,17 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>SimpleWindow: HwndHost.h 源文件</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="resize.js"></script>
 <script type="text/javascript" src="navtreedata.js"></script>
 <script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
@@ -33,28 +34,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- 制作者 Doxygen 1.9.8 -->
+<!-- 制作者 Doxygen 1.15.0 -->
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 var searchBox = new SearchBox("searchBox", "search/",'.html');
-/* @license-end */
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
 $(function() {
-  initMenu('',true,false,'search.php','搜索');
-  $(document).ready(function() { init_search(); });
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
 });
-/* @license-end */
 </script>
 <div id="main-nav"></div>
-<script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function() { init_codefold(0); });
-/* @license-end */
-</script>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -67,10 +62,9 @@ $(document).ready(function() { init_codefold(0); });
   </div>
 </div>
 <script type="text/javascript">
-/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('HwndHost_8h_source.html',''); initResizable(); });
-/* @license-end */
+$(function(){initNavTree('HwndHost_8h_source.html','',''); });
 </script>
+<div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
 <div id="MSearchSelectWindow"
@@ -104,71 +98,70 @@ $(document).ready(function(){initNavTree('HwndHost_8h_source.html',''); initResi
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacesw.html">sw</a></div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span>{</div>
 <div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html">   10</a></span>    <span class="keyword">class </span><a class="code hl_class" href="classsw_1_1HwndHost.html">HwndHost</a> : <span class="keyword">public</span> <a class="code hl_class" href="classsw_1_1StaticControl.html">StaticControl</a></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html">   10</a></span>    <span class="keyword">class </span><a class="code hl_function" href="classsw_1_1HwndHost.html#af050f409c9407b9cf5e6670392830688">HwndHost</a> : <span class="keyword">public</span> <a class="code hl_function" href="classsw_1_1StaticControl.html#a88dea3db611c5cc94df004cdae9c74ef">StaticControl</a></div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    {</div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="keyword">private</span>:</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        <span class="keyword">using </span><a class="code hl_class" href="classsw_1_1StaticControl.html">TBase</a> = <a class="code hl_function" href="classsw_1_1StaticControl.html#a88dea3db611c5cc94df004cdae9c74ef">StaticControl</a>;</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        <a class="code hl_class" href="classsw_1_1IValueConverter.html">HWND</a> _hWindowCore{<a class="code hl_class" href="classsw_1_1IValueConverter.html">NULL</a>};</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        <span class="keyword">using </span>TBase = <a class="code hl_function" href="classsw_1_1StaticControl.html#a88dea3db611c5cc94df004cdae9c74ef">StaticControl</a>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        HWND _hWindowCore{NULL};</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        <span class="keywordtype">bool</span> _fillContent = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span></div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        <span class="keywordtype">bool</span> _syncFont = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keyword">public</span>:</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#a86f6a07189a60e99f6fc451570300710">   37</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;bool&gt;</a> <a class="code hl_variable" href="classsw_1_1HwndHost.html#a86f6a07189a60e99f6fc451570300710">FillContent</a>;</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#af3ea0920e77a1a6573dac901cf867c2b">   42</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">Property&lt;bool&gt;</a> <a class="code hl_variable" href="classsw_1_1HwndHost.html#af3ea0920e77a1a6573dac901cf867c2b">SyncFont</a>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#a86f6a07189a60e99f6fc451570300710">   37</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;bool&gt;</a> <a class="code hl_variable" href="classsw_1_1HwndHost.html#a86f6a07189a60e99f6fc451570300710">FillContent</a>;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#af3ea0920e77a1a6573dac901cf867c2b">   42</a></span>        <span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1Property.html">Property&lt;bool&gt;</a> <a class="code hl_variable" href="classsw_1_1HwndHost.html#af3ea0920e77a1a6573dac901cf867c2b">SyncFont</a>;</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keyword">public</span>:</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#af050f409c9407b9cf5e6670392830688">   48</a></span>        <a class="code hl_function" href="classsw_1_1HwndHost.html#af050f409c9407b9cf5e6670392830688">HwndHost</a>();</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span></div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#ad4bd1d4d18e06e16a6fd580e22a2c39b">   53</a></span>        <a class="code hl_function" href="classsw_1_1HwndHost.html#ad4bd1d4d18e06e16a6fd580e22a2c39b">~HwndHost</a>();</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keyword">protected</span>:</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#aebdcab5949f812ae64ecd79633cacc49">   59</a></span>        <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1HwndHost.html#aebdcab5949f812ae64ecd79633cacc49">InitHwndHost</a>();</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#af3bc7099b084460532256cb60f91f85b">   65</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1HwndHost.html#af3bc7099b084460532256cb60f91f85b">FontChanged</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">HFONT</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">hfont</a>) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#af3bc7099b084460532256cb60f91f85b">   65</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1HwndHost.html#af3bc7099b084460532256cb60f91f85b">FontChanged</a>(HFONT hfont) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span></div>
 <div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#a4c80837686f066a88b11a023215faff0">   72</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1HwndHost.html#a4c80837686f066a88b11a023215faff0">OnSize</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structsw_1_1Size.html">Size</a> &amp;newClientSize) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span></div>
 <div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#a9535b63e17fbb079ce4f618c288cb9bd">   78</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classsw_1_1HwndHost.html#a9535b63e17fbb079ce4f618c288cb9bd">OnDestroy</a>() <span class="keyword">override</span>;</div>
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keyword">private</span>:</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>        <span class="keywordtype">void</span> _SyncSize(<span class="keyword">const</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">SIZE</a> &amp;<a class="code hl_class" href="classsw_1_1IValueConverter.html">newSize</a>);</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span> </div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        <span class="keywordtype">void</span> _SyncFont(<a class="code hl_class" href="classsw_1_1IValueConverter.html">HFONT</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">hfont</a>);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>        <span class="keywordtype">void</span> _SyncSize(<span class="keyword">const</span> SIZE &amp;newSize);</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        <span class="keywordtype">void</span> _SyncFont(HFONT hfont);</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    <span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#a9ac22adfa9d96348e7f89932d82cf3d3">   97</a></span>        <span class="keyword">virtual</span> <a class="code hl_class" href="classsw_1_1IValueConverter.html">HWND</a> <a class="code hl_function" href="classsw_1_1HwndHost.html#a9ac22adfa9d96348e7f89932d82cf3d3">BuildWindowCore</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">HWND</a> <a class="code hl_class" href="classsw_1_1IValueConverter.html">hParent</a>) = 0;</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#af644778e078302b01faf0ac2f5c7b75c">  103</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1HwndHost.html#af644778e078302b01faf0ac2f5c7b75c">DestroyWindowCore</a>(<a class="code hl_class" href="classsw_1_1IValueConverter.html">HWND</a> hwnd) = 0;</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#a9ac22adfa9d96348e7f89932d82cf3d3">   97</a></span>        <span class="keyword">virtual</span> HWND <a class="code hl_function" href="classsw_1_1HwndHost.html#a9ac22adfa9d96348e7f89932d82cf3d3">BuildWindowCore</a>(HWND hParent) = 0;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno"><a class="line" href="classsw_1_1HwndHost.html#af644778e078302b01faf0ac2f5c7b75c">  103</a></span>        <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classsw_1_1HwndHost.html#af644778e078302b01faf0ac2f5c7b75c">DestroyWindowCore</a>(HWND hwnd) = 0;</div>
 <div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    };</div>
 </div>
 <div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>}</div>
-<div class="ttc" id="aclasssw_1_1HwndHost_html"><div class="ttname"><a href="classsw_1_1HwndHost.html">sw::HwndHost</a></div><div class="ttdoc">将Win32 window托管为SimpleWindow控件</div><div class="ttdef"><b>Definition</b> HwndHost.h:11</div></div>
 <div class="ttc" id="aclasssw_1_1HwndHost_html_a4c80837686f066a88b11a023215faff0"><div class="ttname"><a href="classsw_1_1HwndHost.html#a4c80837686f066a88b11a023215faff0">sw::HwndHost::OnSize</a></div><div class="ttdeci">virtual bool OnSize(const Size &amp;newClientSize) override</div><div class="ttdoc">接收到WM_SIZE时调用该函数</div></div>
-<div class="ttc" id="aclasssw_1_1HwndHost_html_a86f6a07189a60e99f6fc451570300710"><div class="ttname"><a href="classsw_1_1HwndHost.html#a86f6a07189a60e99f6fc451570300710">sw::HwndHost::FillContent</a></div><div class="ttdeci">const Property&lt; bool &gt; FillContent</div><div class="ttdoc">是否自动填充托管的内容</div><div class="ttdef"><b>Definition</b> HwndHost.h:37</div></div>
+<div class="ttc" id="aclasssw_1_1HwndHost_html_a86f6a07189a60e99f6fc451570300710"><div class="ttname"><a href="classsw_1_1HwndHost.html#a86f6a07189a60e99f6fc451570300710">sw::HwndHost::FillContent</a></div><div class="ttdeci">const Property&lt; bool &gt; FillContent</div><div class="ttdoc">是否自动填充托管的内容</div><div class="ttdef"><b>定义</b> HwndHost.h:37</div></div>
 <div class="ttc" id="aclasssw_1_1HwndHost_html_a9535b63e17fbb079ce4f618c288cb9bd"><div class="ttname"><a href="classsw_1_1HwndHost.html#a9535b63e17fbb079ce4f618c288cb9bd">sw::HwndHost::OnDestroy</a></div><div class="ttdeci">virtual bool OnDestroy() override</div><div class="ttdoc">接收到WM_DESTROY时调用该函数</div></div>
 <div class="ttc" id="aclasssw_1_1HwndHost_html_a9ac22adfa9d96348e7f89932d82cf3d3"><div class="ttname"><a href="classsw_1_1HwndHost.html#a9ac22adfa9d96348e7f89932d82cf3d3">sw::HwndHost::BuildWindowCore</a></div><div class="ttdeci">virtual HWND BuildWindowCore(HWND hParent)=0</div><div class="ttdoc">初始化HwndHost时会调用该函数，需在该函数中创建要被托管的窗口句柄，设置其父窗口并返回被托管的句柄</div></div>
 <div class="ttc" id="aclasssw_1_1HwndHost_html_ad4bd1d4d18e06e16a6fd580e22a2c39b"><div class="ttname"><a href="classsw_1_1HwndHost.html#ad4bd1d4d18e06e16a6fd580e22a2c39b">sw::HwndHost::~HwndHost</a></div><div class="ttdeci">~HwndHost()</div><div class="ttdoc">析构函数</div></div>
 <div class="ttc" id="aclasssw_1_1HwndHost_html_aebdcab5949f812ae64ecd79633cacc49"><div class="ttname"><a href="classsw_1_1HwndHost.html#aebdcab5949f812ae64ecd79633cacc49">sw::HwndHost::InitHwndHost</a></div><div class="ttdeci">void InitHwndHost()</div><div class="ttdoc">子类需要调用该函数以初始化HwndHost，该函数会调用BuildWindowCore</div></div>
 <div class="ttc" id="aclasssw_1_1HwndHost_html_af050f409c9407b9cf5e6670392830688"><div class="ttname"><a href="classsw_1_1HwndHost.html#af050f409c9407b9cf5e6670392830688">sw::HwndHost::HwndHost</a></div><div class="ttdeci">HwndHost()</div><div class="ttdoc">创建HwndHost对象</div></div>
 <div class="ttc" id="aclasssw_1_1HwndHost_html_af3bc7099b084460532256cb60f91f85b"><div class="ttname"><a href="classsw_1_1HwndHost.html#af3bc7099b084460532256cb60f91f85b">sw::HwndHost::FontChanged</a></div><div class="ttdeci">virtual void FontChanged(HFONT hfont) override</div><div class="ttdoc">字体改变时调用该函数</div></div>
-<div class="ttc" id="aclasssw_1_1HwndHost_html_af3ea0920e77a1a6573dac901cf867c2b"><div class="ttname"><a href="classsw_1_1HwndHost.html#af3ea0920e77a1a6573dac901cf867c2b">sw::HwndHost::SyncFont</a></div><div class="ttdeci">const Property&lt; bool &gt; SyncFont</div><div class="ttdoc">是否发送WM_SETFONT消息以同步字体</div><div class="ttdef"><b>Definition</b> HwndHost.h:42</div></div>
+<div class="ttc" id="aclasssw_1_1HwndHost_html_af3ea0920e77a1a6573dac901cf867c2b"><div class="ttname"><a href="classsw_1_1HwndHost.html#af3ea0920e77a1a6573dac901cf867c2b">sw::HwndHost::SyncFont</a></div><div class="ttdeci">const Property&lt; bool &gt; SyncFont</div><div class="ttdoc">是否发送WM_SETFONT消息以同步字体</div><div class="ttdef"><b>定义</b> HwndHost.h:42</div></div>
 <div class="ttc" id="aclasssw_1_1HwndHost_html_af644778e078302b01faf0ac2f5c7b75c"><div class="ttname"><a href="classsw_1_1HwndHost.html#af644778e078302b01faf0ac2f5c7b75c">sw::HwndHost::DestroyWindowCore</a></div><div class="ttdeci">virtual void DestroyWindowCore(HWND hwnd)=0</div><div class="ttdoc">HwndHost被销毁时会调用该函数来销毁被托管的窗口句柄</div></div>
-<div class="ttc" id="aclasssw_1_1IValueConverter_html"><div class="ttname"><a href="classsw_1_1IValueConverter.html">sw::IValueConverter</a></div><div class="ttdoc">值转换器接口</div><div class="ttdef"><b>Definition</b> IValueConverter.h:14</div></div>
-<div class="ttc" id="aclasssw_1_1StaticControl_html"><div class="ttname"><a href="classsw_1_1StaticControl.html">sw::StaticControl</a></div><div class="ttdoc">静态控件</div><div class="ttdef"><b>Definition</b> StaticControl.h:11</div></div>
+<div class="ttc" id="aclasssw_1_1Property_html"><div class="ttname"><a href="classsw_1_1Property.html">sw::Property</a></div><div class="ttdoc">属性</div><div class="ttdef"><b>定义</b> Property.h:1751</div></div>
 <div class="ttc" id="aclasssw_1_1StaticControl_html_a88dea3db611c5cc94df004cdae9c74ef"><div class="ttname"><a href="classsw_1_1StaticControl.html#a88dea3db611c5cc94df004cdae9c74ef">sw::StaticControl::StaticControl</a></div><div class="ttdeci">StaticControl()</div><div class="ttdoc">初始化静态控件</div></div>
-<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>Definition</b> Alignment.h:4</div></div>
-<div class="ttc" id="astructsw_1_1Size_html"><div class="ttname"><a href="structsw_1_1Size.html">sw::Size</a></div><div class="ttdoc">尺寸</div><div class="ttdef"><b>Definition</b> Size.h:15</div></div>
+<div class="ttc" id="anamespacesw_html"><div class="ttname"><a href="namespacesw.html">sw</a></div><div class="ttdoc">SimpleWindow框架的顶级命名空间，所有公共类型、控件、枚举和工具函数均定义于此。</div><div class="ttdef"><b>定义</b> Alignment.h:4</div></div>
+<div class="ttc" id="astructsw_1_1Size_html"><div class="ttname"><a href="structsw_1_1Size.html">sw::Size</a></div><div class="ttdoc">尺寸</div><div class="ttdef"><b>定义</b> Size.h:15</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
+</div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_01fcd3835fb4e7d9331b722d86291b65.html">sw</a></li><li class="navelem"><a class="el" href="dir_ed5f6ece24ffcc4307a76d27c2494db3.html">inc</a></li><li class="navelem"><b>HwndHost.h</b></li>
-    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="navelem"><b>sw</b></li><li class="navelem"><b>inc</b></li><li class="navelem"><b>HwndHost.h</b></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

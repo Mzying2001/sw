@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['objectdeadeventhandler_0',['ObjectDeadEventHandler',['../namespacesw.html#aab92e46942fae40080eb40f4657e029d',1,'sw']]]
+  ['objectdeadeventhandler_0',['ObjectDeadEventHandler',['../namespacesw.html#ac25de4edb23b49ae83096192112aae1d',1,'sw']]]
 ];
