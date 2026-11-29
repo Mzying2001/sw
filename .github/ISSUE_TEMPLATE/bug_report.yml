@@ -1,0 +1,51 @@
+name: Bug 报告 / Bug report
+description: 报告可复现的问题 / Report a reproducible problem
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先搜索[已有 Issue](https://github.com/Mzying2001/sw/issues)。欢迎用中文或英文填写。
+
+        Please search [existing issues](https://github.com/Mzying2001/sw/issues) first. You can write in Chinese or English.
+  - type: input
+    id: version
+    attributes:
+      label: sw 版本 / sw version
+      description: 请提供版本号或 Git 提交哈希。 / Provide the release version or Git commit hash.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 运行和构建环境 / Environment
+      description: |
+        请注明 Windows 版本、编译器及版本、目标架构，以及如何集成 sw（如源码、单文件版本或 vcpkg）。
+        Include the Windows version, compiler and version, target architecture, and how you integrate sw (source, single-header distribution, or vcpkg).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 请列出触发问题的操作以及必要的设置。 / List the actions and any setup needed to reproduce the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为 / Expected behavior
+      description: 请描述你预期看到的结果。 / Describe what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为 / Actual behavior
+      description: 请描述实际结果。 / Describe what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 复现代码及附件 / Reproduction code and attachments
+      description: 如有，请附上最小复现代码或示例链接、错误日志或截图。 / Share a minimal code sample or project link, error logs, or screenshots if available.

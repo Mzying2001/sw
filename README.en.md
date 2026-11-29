@@ -121,6 +121,8 @@ The SimpleWindow framework is released under the MIT license, allowing you to fr
 
 Contributors are welcome to participate in the development and improvement of SimpleWindow. If you find bugs or have suggestions for improvements, please raise an issue or submit a pull request.
 
+See the [contributing guide](./CONTRIBUTING.en.md) for filing issues, building and testing, and opening pull requests.
+
 ## Stargazers over time
 
 [![Stargazers over time](https://starchart.cc/Mzying2001/sw.svg?variant=adaptive)](https://starchart.cc/Mzying2001/sw)

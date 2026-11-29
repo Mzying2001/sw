@@ -1,0 +1,28 @@
+name: 功能建议 / Feature request
+description: 建议新增或改进功能 / Suggest a feature or improvement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先搜索[已有 Issue](https://github.com/Mzying2001/sw/issues)。欢迎用中文或英文填写。
+
+        Please search [existing issues](https://github.com/Mzying2001/sw/issues) first. You can write in Chinese or English.
+  - type: textarea
+    id: use-case
+    attributes:
+      label: 使用场景 / Use case
+      description: 请说明你想完成什么任务，以及目前遇到的困难。 / Describe what you are trying to do and what makes it difficult today.
+    validations:
+      required: true
+  - type: textarea
+    id: desired-behavior
+    attributes:
+      label: 期望行为 / Desired behavior
+      description: 请说明希望 sw 提供怎样的行为。 / Describe the behavior you would like sw to provide.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案与补充资料 / Alternatives and context
+      description: 可提供尝试过的办法、API 草案、使用示例或相关链接。 / Share approaches you tried, an API sketch, usage examples, or related links if available.

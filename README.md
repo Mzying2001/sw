@@ -121,6 +121,8 @@ SimpleWindow 框架是基于 MIT 许可证发布的，允许您在自己的项�
 
 欢迎贡献者参与 SimpleWindow 的开发和改进。如果您发现 Bug 或有改进建议，请提出 Issue 或发送 Pull Request。
 
+提交前可查阅[贡献指南](./CONTRIBUTING.md)，了解 Issue、构建验证和 PR 流程。
+
 ## Star 趋势
 
 [![Stargazers over time](https://starchart.cc/Mzying2001/sw.svg?variant=adaptive)](https://starchart.cc/Mzying2001/sw)
