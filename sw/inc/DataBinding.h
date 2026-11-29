@@ -30,6 +30,7 @@ namespace sw
             : _targetElement(targetElement), _innerBinding(std::move(binding))
         {
             UpdateDataContextBinding();
+
             try {
                 RegisterNotifications();
             } catch (...) {

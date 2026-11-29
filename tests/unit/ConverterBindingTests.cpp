@@ -2,6 +2,7 @@
 
 #include "Binding.h"
 #include "Converters.h"
+#include "DataBinding.h"
 #include "FrameworkElement.h"
 #include "ObservableObject.h"
 #include "SelfBinding.h"
@@ -77,6 +78,19 @@ namespace
 
     // 使用没有窗口句柄的叶元素验证控件绑定和数据上下文。
     struct BindingElement : sw::FrameworkElement {
+        int value = 0;
+
+        sw::Property<int> Value{
+            sw::Property<int>::Init(this).Getter<&BindingElement::value>().Setter<&BindingElement::SetValue>()};
+
+        void SetValue(int newValue)
+        {
+            if (value != newValue) {
+                value = newValue;
+                RaisePropertyChanged(&BindingElement::Value);
+            }
+        }
+
         sw::FrameworkElement *GetParent() const override { return nullptr; }
         int GetChildCount() const override { return 0; }
         sw::FrameworkElement &GetChildAt(int) const override { throw std::out_of_range("no children"); }
@@ -87,10 +101,10 @@ namespace
     template <typename>
     auto CanAttach(...) -> std::false_type;
 
-    template <typename Builder>
-    auto CanCreateSelfBinding(int) -> decltype(sw::SelfBinding::Create(std::declval<Builder>()), std::true_type{});
-    template <typename>
-    auto CanCreateSelfBinding(...) -> std::false_type;
+    template <typename BindingType, typename Builder>
+    auto CanCreateBinding(int) -> decltype(BindingType::Create(std::declval<Builder>()), std::true_type{});
+    template <typename, typename>
+    auto CanCreateBinding(...) -> std::false_type;
 
     template <typename Builder, typename Converter>
     auto CanUseConverter(int) -> decltype(std::declval<Builder>().WithConverter(std::declval<std::unique_ptr<Converter>>()), std::true_type{});
@@ -512,12 +526,16 @@ TEST_CASE("Binding builder enforces property conversion types")
     static_assert(!std::is_constructible<sw::Binding, Target>::value, "Source property is required");
     static_assert(!std::is_constructible<sw::Binding, Builder>::value, "Uncastable properties need a converter");
     static_assert(!std::is_constructible<sw::SelfBinding, Builder>::value, "SelfBinding requires a converter for uncastable properties");
-    static_assert(!decltype(CanCreateSelfBinding<Builder>(0))::value, "SelfBinding::Create requires a complete builder");
+    static_assert(!decltype(CanCreateBinding<sw::SelfBinding, Builder>(0))::value, "SelfBinding::Create requires a complete builder");
+    static_assert(!std::is_constructible<sw::DataBinding, Builder>::value, "DataBinding requires a converter for uncastable properties");
+    static_assert(!decltype(CanCreateBinding<sw::DataBinding, Builder>(0))::value, "DataBinding::Create requires a complete builder");
     static_assert(!decltype(CanAttach<Builder>(0))::value, "AddBinding also requires a converter");
     static_assert(!decltype(CanUseConverter<Builder, sw::IntToStringConverter>(0))::value, "Conversion direction must match");
     static_assert(std::is_constructible<sw::Binding, Ready>::value, "Converter completes the builder");
     static_assert(std::is_constructible<sw::SelfBinding, Ready>::value, "A completed builder can construct a SelfBinding");
-    static_assert(decltype(CanCreateSelfBinding<Ready>(0))::value, "A completed builder can be passed to SelfBinding::Create");
+    static_assert(decltype(CanCreateBinding<sw::SelfBinding, Ready>(0))::value, "A completed builder can be passed to SelfBinding::Create");
+    static_assert(std::is_constructible<sw::DataBinding, Ready>::value, "A completed builder can construct a DataBinding");
+    static_assert(decltype(CanCreateBinding<sw::DataBinding, Ready>(0))::value, "A completed builder can be passed to DataBinding::Create");
     static_assert(decltype(CanAttach<Ready>(0))::value, "Completed builder can be attached");
     static_assert(!std::is_copy_constructible<Ready>::value, "Converter ownership is exclusive");
 }
@@ -634,6 +652,79 @@ TEST_CASE("Legacy factories preserve explicit null converter behavior")
     selfBinding->SetTargetObject(&target);
     CHECK_FALSE(selfBinding->UpdateTarget());
     CHECK_FALSE(selfBinding->UpdateSource());
+
+    BindingElement element;
+    element.DataContext = sw::Variant::MakeRef(source);
+    std::unique_ptr<sw::DataBinding> dataBinding(sw::DataBinding::Create(
+        &BindingElement::Value, &BindableObject::Text, sw::BindingMode::TwoWay, nullptr));
+    dataBinding->SetTargetObject(&element);
+    CHECK_FALSE(dataBinding->UpdateTarget());
+    CHECK_FALSE(dataBinding->UpdateSource());
+}
+
+TEST_CASE("DataBinding builder defers updates and uses the mounted element's context")
+{
+    BindableObject configuredSource;
+    configuredSource.text = L"unused";
+    BindableObject firstContext;
+    firstContext.text = L"abc";
+    BindableObject secondContext;
+    secondContext.text = L"hello";
+    BindingElement configuredTarget;
+    BindingElement element;
+    element.DataContext = sw::Variant::MakeRef(firstContext);
+
+    int calls = 0;
+    int backCalls = 0;
+    int destroyed = 0;
+    {
+        sw::DataBinding binding(sw::Binding::To(&configuredTarget, &BindingElement::Value)
+                                    .From(&configuredSource, &BindableObject::Text)
+                                    .Mode(sw::BindingMode::TwoWay)
+                                    .WithConverter(std::make_unique<CountingStringIntConverter>(&calls, &backCalls, &destroyed)));
+
+        CHECK_EQ(nullptr, binding.GetTargetObject());
+        CHECK_FALSE(binding.UpdateTarget());
+        CHECK_EQ(0, calls);
+        CHECK_EQ(0, configuredTarget.value);
+        CHECK_FALSE(configuredSource.HasBindingHandlers());
+
+        binding.SetTargetObject(&element);
+        CHECK_EQ(3, element.value);
+        element.Value = 4;
+        CHECK_EQ(std::wstring(L"xxxx"), firstContext.text);
+
+        element.DataContext = sw::Variant::MakeRef(secondContext);
+        CHECK_EQ(5, element.value);
+        CHECK_FALSE(firstContext.HasBindingHandlers());
+        secondContext.Text = L"hi";
+        CHECK_EQ(2, element.value);
+        CHECK_EQ(std::wstring(L"unused"), configuredSource.text);
+        CHECK_EQ(0, destroyed);
+    }
+    CHECK_EQ(1, destroyed);
+    CHECK_FALSE(secondContext.HasBindingHandlers());
+}
+
+TEST_CASE("AddBinding attaches a DataBinding built from a property pair")
+{
+    BindableObject source;
+    source.value = 7;
+    BindingElement element;
+
+    REQUIRE(element.AddBinding(sw::DataBinding::Create(
+        sw::Binding::To(&BindingElement::Value).From(&BindableObject::Value))));
+    CHECK_EQ(0, element.value);
+
+    element.DataContext = sw::Variant::MakeRef(source);
+    CHECK_EQ(7, element.value);
+    element.Value = 10;
+    CHECK_EQ(7, source.value);
+    source.Value = 11;
+    CHECK_EQ(11, element.value);
+
+    REQUIRE(element.RemoveBinding(&BindingElement::Value));
+    CHECK_FALSE(source.HasBindingHandlers());
 }
 
 TEST_CASE("AddBinding uses the receiving element and follows data context changes")

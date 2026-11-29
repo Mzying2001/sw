@@ -224,6 +224,7 @@ namespace sw
         {
             friend class Binding;
             friend class FrameworkElement;
+
             template <typename, typename>
             friend class Endpoint;
 
