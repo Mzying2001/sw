@@ -87,6 +87,11 @@ namespace
     template <typename>
     auto CanAttach(...) -> std::false_type;
 
+    template <typename Builder>
+    auto CanCreateSelfBinding(int) -> decltype(sw::SelfBinding::Create(std::declval<Builder>()), std::true_type{});
+    template <typename>
+    auto CanCreateSelfBinding(...) -> std::false_type;
+
     template <typename Builder, typename Converter>
     auto CanUseConverter(int) -> decltype(std::declval<Builder>().WithConverter(std::declval<std::unique_ptr<Converter>>()), std::true_type{});
     template <typename, typename>
@@ -433,6 +438,71 @@ TEST_CASE("SelfBinding synchronizes properties on one object and can retarget")
     CHECK_EQ(10, first.other);
 }
 
+TEST_CASE("SelfBinding builder defers both endpoints and transfers its converter")
+{
+    BindableObject first;
+    first.text = L"abc";
+    first.value = 1;
+    BindableObject second;
+    second.text = L"hello";
+    second.value = 2;
+
+    int calls = 0;
+    int backCalls = 0;
+    int destroyed = 0;
+    {
+        sw::SelfBinding binding(sw::Binding::To(&first, &BindableObject::Value)
+                                    .From(&second, &BindableObject::Text)
+                                    .Mode(sw::BindingMode::TwoWay)
+                                    .WithConverter(std::make_unique<CountingStringIntConverter>(&calls, &backCalls, &destroyed)));
+
+        CHECK_EQ(nullptr, binding.GetTargetObject());
+        CHECK(binding.GetBindingMode() == sw::BindingMode::TwoWay);
+        CHECK_FALSE(binding.UpdateTarget());
+        CHECK_FALSE(binding.UpdateSource());
+        CHECK_FALSE(first.HasBindingHandlers());
+        CHECK_FALSE(second.HasBindingHandlers());
+        CHECK_EQ(0, calls);
+        CHECK_EQ(0, backCalls);
+        CHECK_EQ(1, first.value);
+        CHECK_EQ(std::wstring(L"hello"), second.text);
+
+        binding.SetTargetObject(&first);
+        CHECK_EQ(3, first.value);
+        first.Value = 4;
+        CHECK_EQ(std::wstring(L"xxxx"), first.text);
+
+        binding.SetTargetObject(&second);
+        CHECK_EQ(5, second.value);
+        CHECK_FALSE(first.HasBindingHandlers());
+        first.Text = L"x";
+        CHECK_EQ(4, first.value);
+        second.Text = L"xx";
+        CHECK_EQ(2, second.value);
+        CHECK_EQ(0, destroyed);
+    }
+    CHECK_EQ(1, destroyed);
+    CHECK_FALSE(second.HasBindingHandlers());
+}
+
+TEST_CASE("AddBinding attaches a SelfBinding built from a property pair")
+{
+    BindingElement firstContext;
+    BindingElement secondContext;
+    BindingElement element;
+    element.DataContext = sw::Variant::MakeRef(firstContext);
+
+    REQUIRE(element.AddBinding(sw::SelfBinding::Create(
+        sw::Binding::To(&BindingElement::Tag).From(&BindingElement::DataContext))));
+    CHECK(element.Tag.Get().Object() == &firstContext);
+
+    element.Tag = sw::Variant(13);
+    CHECK(element.DataContext.Get().Object() == &firstContext);
+
+    element.DataContext = sw::Variant::MakeRef(secondContext);
+    CHECK(element.Tag.Get().Object() == &secondContext);
+}
+
 TEST_CASE("Binding builder enforces property conversion types")
 {
     using Target = decltype(sw::Binding::To(&BindableObject::Value));
@@ -441,9 +511,13 @@ TEST_CASE("Binding builder enforces property conversion types")
 
     static_assert(!std::is_constructible<sw::Binding, Target>::value, "Source property is required");
     static_assert(!std::is_constructible<sw::Binding, Builder>::value, "Uncastable properties need a converter");
+    static_assert(!std::is_constructible<sw::SelfBinding, Builder>::value, "SelfBinding requires a converter for uncastable properties");
+    static_assert(!decltype(CanCreateSelfBinding<Builder>(0))::value, "SelfBinding::Create requires a complete builder");
     static_assert(!decltype(CanAttach<Builder>(0))::value, "AddBinding also requires a converter");
     static_assert(!decltype(CanUseConverter<Builder, sw::IntToStringConverter>(0))::value, "Conversion direction must match");
     static_assert(std::is_constructible<sw::Binding, Ready>::value, "Converter completes the builder");
+    static_assert(std::is_constructible<sw::SelfBinding, Ready>::value, "A completed builder can construct a SelfBinding");
+    static_assert(decltype(CanCreateSelfBinding<Ready>(0))::value, "A completed builder can be passed to SelfBinding::Create");
     static_assert(decltype(CanAttach<Ready>(0))::value, "Completed builder can be attached");
     static_assert(!std::is_copy_constructible<Ready>::value, "Converter ownership is exclusive");
 }
@@ -554,6 +628,12 @@ TEST_CASE("Legacy factories preserve explicit null converter behavior")
     uncastable->SetBindingObjects(&target, &source);
     CHECK_FALSE(uncastable->UpdateTarget());
     CHECK_FALSE(uncastable->UpdateSource());
+
+    std::unique_ptr<sw::SelfBinding> selfBinding(sw::SelfBinding::Create(
+        &BindableObject::Other, &BindableObject::Text, sw::BindingMode::TwoWay, nullptr));
+    selfBinding->SetTargetObject(&target);
+    CHECK_FALSE(selfBinding->UpdateTarget());
+    CHECK_FALSE(selfBinding->UpdateSource());
 }
 
 TEST_CASE("AddBinding uses the receiving element and follows data context changes")
