@@ -43,12 +43,18 @@ sw::FrameworkElement::FrameworkElement()
 {
 }
 
+sw::FrameworkElement::~FrameworkElement()
+{
+    this->_bindings.clear();
+}
+
 bool sw::FrameworkElement::AddBinding(BindingBase *binding)
 {
     if (binding == nullptr) {
         return false;
     } else {
-        this->_bindings[binding->GetTargetPropertyId()].reset(binding);
+        std::unique_ptr<BindingBase> owned(binding);
+        this->_bindings[binding->GetTargetPropertyId()] = std::move(owned);
         return true;
     }
 }
@@ -62,8 +68,9 @@ bool sw::FrameworkElement::AddBinding(Binding *binding)
         auto dataBinding = DataBinding::Create(this, binding);
         return this->AddBinding(static_cast<BindingBase *>(dataBinding));
     } else {
+        std::unique_ptr<BindingBase> owned(binding);
         binding->SetTargetObject(this);
-        return this->AddBinding(static_cast<BindingBase *>(binding));
+        return this->AddBinding(owned.release());
     }
 }
 
@@ -72,8 +79,9 @@ bool sw::FrameworkElement::AddBinding(SelfBinding *binding)
     if (binding == nullptr) {
         return false;
     } else {
+        std::unique_ptr<BindingBase> owned(binding);
         binding->SetTargetObject(this);
-        return this->AddBinding(static_cast<BindingBase *>(binding));
+        return this->AddBinding(owned.release());
     }
 }
 
@@ -82,8 +90,9 @@ bool sw::FrameworkElement::AddBinding(DataBinding *binding)
     if (binding == nullptr) {
         return false;
     } else {
+        std::unique_ptr<BindingBase> owned(binding);
         binding->SetTargetObject(this);
-        return this->AddBinding(static_cast<BindingBase *>(binding));
+        return this->AddBinding(owned.release());
     }
 }
 

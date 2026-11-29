@@ -23,14 +23,19 @@ namespace sw
     private:
         /**
          * @brief 构造函数
-         * @param targetElement 目标元素
-         * @param binding 内部绑定对象
+         * @param targetElement 目标元素，传入nullptr时延迟设置目标元素
+         * @param binding 由DataBinding接管的内部绑定对象
          */
-        DataBinding(FrameworkElement *targetElement, Binding *binding)
-            : _targetElement(targetElement), _innerBinding(binding)
+        DataBinding(FrameworkElement *targetElement, std::unique_ptr<Binding> binding)
+            : _targetElement(targetElement), _innerBinding(std::move(binding))
         {
             UpdateDataContextBinding();
-            RegisterNotifications();
+            try {
+                RegisterNotifications();
+            } catch (...) {
+                UnregisterNotifications();
+                throw;
+            }
         }
 
     public:
@@ -185,7 +190,8 @@ namespace sw
         static DataBinding *Create(FrameworkElement *targetElement, Binding *binding)
         {
             assert(binding != nullptr);
-            return new DataBinding(targetElement, binding);
+            std::unique_ptr<Binding> owned(binding);
+            return new DataBinding(targetElement, std::move(owned));
         }
 
         /**
@@ -214,7 +220,7 @@ namespace sw
                     BindingCastHelper<typename TSourceProperty::TValue, typename TTargetProperty::TValue>::value,
                 DataBinding *>::type
         {
-            return new DataBinding(nullptr, Binding::Create(targetProperty, sourceProperty, mode, converter));
+            return Create(nullptr, Binding::Create(targetProperty, sourceProperty, mode, converter));
         }
 
         /**
@@ -243,7 +249,7 @@ namespace sw
                     !BindingCastHelper<typename TSourceProperty::TValue, typename TTargetProperty::TValue>::value,
                 DataBinding *>::type
         {
-            return new DataBinding(nullptr, Binding::Create(targetProperty, sourceProperty, mode, converter));
+            return Create(nullptr, Binding::Create(targetProperty, sourceProperty, mode, converter));
         }
     };
 }

@@ -101,6 +101,12 @@ namespace sw
 
     public:
         /**
+         * @brief 析构函数
+         * @note 在数据上下文和事件委托析构前清除绑定，使绑定可以注销通知
+         */
+        virtual ~FrameworkElement() override;
+
+        /**
          * @brief 添加绑定对象
          * @return 若函数成功则返回true，否则返回false
          * @note 绑定对象的生命周期将由当前元素管理，请勿与其他对象共享
@@ -117,6 +123,25 @@ namespace sw
          * @note 同一个属性只能设置一个绑定，若该属性已存在绑定则会被新的绑定覆盖
          */
         bool AddBinding(Binding *binding);
+
+        /**
+         * @brief 使用绑定初始化器创建并添加绑定对象
+         * @tparam TTarget 目标属性配置类型
+         * @tparam TSource 源属性配置类型
+         * @param builder 已指定源属性和目标属性的绑定初始化器
+         * @return 添加成功时返回true，目标属性所属类型与当前元素不兼容时返回false
+         * @note 首次同步前将当前元素设置为目标对象。未指定源对象时，绑定随CurrentDataContext更新
+         * @note 绑定对象的生命周期由当前元素管理。同一属性已有绑定时，以新绑定覆盖旧绑定
+         */
+        template <typename TTarget, typename TSource>
+        bool AddBinding(Binding::Builder<TTarget, TSource, true> builder)
+        {
+            if (!this->IsType<typename TTarget::TObject>()) {
+                return false;
+            }
+            builder._options.target._object = this;
+            return AddBinding(new Binding(std::move(builder)));
+        }
 
         /**
          * @brief 添加自绑定对象

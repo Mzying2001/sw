@@ -43,13 +43,16 @@ private:
         AddChildren(slider, spinBox, label);
 
         // 创建slider与spinBox之间的双向绑定
-        slider.AddBinding(sw::Binding::Create(
-            &sw::Slider::Value, &spinBox, &sw::SpinBox::Value, sw::BindingMode::TwoWay));
+        slider.AddBinding(sw::Binding::To(&sw::Slider::Value)
+                              .From(&spinBox, &sw::SpinBox::Value)
+                              .Mode(sw::BindingMode::TwoWay));
 
-        // 将label的文本绑定到spinBox的值，并使用自定义的转换器，转换器生命周期由绑定对象管理
-        // 此外，框架还提供了一些常用的内置转换器可以直接使用，如sw::IntToStringConverter等
-        label.AddBinding(sw::Binding::Create(
-            &sw::Label::Text, &spinBox, &sw::SpinBox::Value, sw::BindingMode::OneWay, new MyCustomConverter));
+        // 使用默认的OneWay模式，将spinBox的值转换为label的文本
+        // WithConverter接管转换器，构造绑定时将其所有权转交给绑定对象
+        // 也可使用内置的sw::IntToStringConverter
+        label.AddBinding(sw::Binding::To(&sw::Label::Text)
+                             .From(&spinBox, &sw::SpinBox::Value)
+                             .WithConverter(std::make_unique<MyCustomConverter>()));
     }
 
 public:

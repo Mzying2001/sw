@@ -39,17 +39,19 @@ private:
         DataContext = sw::Variant::MakeRef(viewModel);
 
         // 绑定slider的Value属性到viewModel的Value属性，双向绑定
-        // 添加绑定时若没有指定源对象，则自动绑定到CurrentDataContext
-        slider.AddBinding(sw::Binding::Create(
-            &sw::Slider::Value, &MyViewModel::Value, sw::BindingMode::TwoWay));
+        // From只指定源属性，源对象随目标元素的CurrentDataContext更新
+        slider.AddBinding(sw::Binding::To(&sw::Slider::Value)
+                              .From(&MyViewModel::Value)
+                              .Mode(sw::BindingMode::TwoWay));
 
         // 绑定spinBox的Value属性到viewModel的Value属性，双向绑定
-        spinBox.AddBinding(sw::Binding::Create(
-            &sw::SpinBox::Value, &MyViewModel::Value, sw::BindingMode::TwoWay));
+        spinBox.AddBinding(sw::Binding::To(&sw::SpinBox::Value)
+                               .From(&MyViewModel::Value)
+                               .Mode(sw::BindingMode::TwoWay));
 
-        // 绑定文本到DisplayText
-        label.AddBinding(sw::Binding::Create(
-            &sw::Label::Text, &MyViewModel::DisplayText, sw::BindingMode::OneWay));
+        // 使用默认的OneWay模式，把DisplayText同步到label的Text属性
+        label.AddBinding(sw::Binding::To(&sw::Label::Text)
+                             .From(&MyViewModel::DisplayText));
     }
 
 public:
