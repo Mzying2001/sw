@@ -2,6 +2,7 @@
 
 #include "Binding.h"
 #include "Converters.h"
+#include "FrameworkElement.h"
 #include "ObservableObject.h"
 #include "SelfBinding.h"
 
@@ -21,6 +22,11 @@ namespace
     };
 
     struct BindableObject : sw::ObservableObject {
+        bool HasBindingHandlers()
+        {
+            return GetPropertyChangedEventDelegate() || GetObjectDeadEventDelegate();
+        }
+
         int value = 0;
         int other = 0;
         std::wstring text;
@@ -68,6 +74,23 @@ namespace
             RaisePropertyChanged(&BindableObject::VariantValue);
         }
     };
+
+    // 使用没有窗口句柄的叶元素验证控件绑定和数据上下文。
+    struct BindingElement : sw::FrameworkElement {
+        sw::FrameworkElement *GetParent() const override { return nullptr; }
+        int GetChildCount() const override { return 0; }
+        sw::FrameworkElement &GetChildAt(int) const override { throw std::out_of_range("no children"); }
+    };
+
+    template <typename Builder>
+    auto CanAttach(int) -> decltype(std::declval<BindingElement &>().AddBinding(std::declval<Builder>()), std::true_type{});
+    template <typename>
+    auto CanAttach(...) -> std::false_type;
+
+    template <typename Builder, typename Converter>
+    auto CanUseConverter(int) -> decltype(std::declval<Builder>().WithConverter(std::declval<std::unique_ptr<Converter>>()), std::true_type{});
+    template <typename, typename>
+    auto CanUseConverter(...) -> std::false_type;
 
     class CountingStringIntConverter : public sw::IValueConverter<std::wstring, int>
     {
@@ -408,4 +431,169 @@ TEST_CASE("SelfBinding synchronizes properties on one object and can retarget")
 
     first.Value = 20;
     CHECK_EQ(10, first.other);
+}
+
+TEST_CASE("Binding builder enforces property conversion types")
+{
+    using Target = decltype(sw::Binding::To(&BindableObject::Value));
+    using Builder = decltype(std::declval<Target>().From(&BindableObject::Text));
+    using Ready = decltype(std::declval<Builder>().WithConverter(std::declval<std::unique_ptr<CountingStringIntConverter>>()));
+
+    static_assert(!std::is_constructible<sw::Binding, Target>::value, "Source property is required");
+    static_assert(!std::is_constructible<sw::Binding, Builder>::value, "Uncastable properties need a converter");
+    static_assert(!decltype(CanAttach<Builder>(0))::value, "AddBinding also requires a converter");
+    static_assert(!decltype(CanUseConverter<Builder, sw::IntToStringConverter>(0))::value, "Conversion direction must match");
+    static_assert(std::is_constructible<sw::Binding, Ready>::value, "Converter completes the builder");
+    static_assert(decltype(CanAttach<Ready>(0))::value, "Completed builder can be attached");
+    static_assert(!std::is_copy_constructible<Ready>::value, "Converter ownership is exclusive");
+}
+
+TEST_CASE("Binding builder defers updates until construction and uses the selected direction")
+{
+    for (auto mode : {sw::BindingMode::OneTime, sw::BindingMode::OneWay, sw::BindingMode::OneWayToSource, sw::BindingMode::TwoWay}) {
+        BindableObject target;
+        BindableObject source;
+        target.value = 1;
+        source.value = 5;
+        auto builder = sw::Binding::To(&target, &BindableObject::Value).From(&source, &BindableObject::Value);
+        builder.Mode(mode);
+        source.Value = 9;
+        CHECK_EQ(1, target.value);
+        sw::Binding binding(std::move(builder));
+        CHECK(binding.GetBindingMode() == mode);
+        const int expected = mode == sw::BindingMode::OneWayToSource ? 1 : 9;
+        CHECK_EQ(expected, target.value);
+        CHECK_EQ(expected, source.value);
+    }
+
+    BindableObject target;
+    BindableObject source;
+    sw::Binding deferred(sw::Binding::To(&BindableObject::Other).From(&BindableObject::Value));
+    CHECK(deferred.GetBindingMode() == sw::BindingMode::OneWay);
+    CHECK_FALSE(deferred.UpdateTarget());
+    source.value = 7;
+    deferred.SetBindingObjects(&target, &source);
+    CHECK_EQ(7, target.other);
+    target.Other = 2;
+    CHECK_EQ(7, source.value);
+    source.Value = 4;
+    CHECK_EQ(4, target.other);
+}
+
+TEST_CASE("Binding builder transfers and releases its converter")
+{
+    int calls = 0;
+    int backCalls = 0;
+    int destroyed = 0;
+    BindableObject target;
+    BindableObject source;
+    source.text = L"abc";
+    auto makeBuilder = [&]() {
+        return sw::Binding::To(&target, &BindableObject::Value)
+            .From(&source, &BindableObject::Text)
+            .WithConverter(std::make_unique<CountingStringIntConverter>(&calls, &backCalls, &destroyed));
+    };
+
+    makeBuilder();
+    CHECK_EQ(1, destroyed);
+    CHECK_EQ(0, calls);
+    {
+        auto builder = makeBuilder();
+        sw::Binding binding(std::move(builder).Mode(sw::BindingMode::TwoWay));
+        CHECK_EQ(3, target.value);
+        target.Value = 2;
+        CHECK_EQ(std::wstring(L"xx"), source.text);
+        CHECK_GT(backCalls, 0);
+        CHECK_EQ(1, destroyed);
+    }
+    CHECK_EQ(2, destroyed);
+
+    source.value = 6;
+    sw::Binding negated(sw::Binding::To(&target, &BindableObject::Value)
+                            .From(&source, &BindableObject::Value)
+                            .WithConverter(std::make_unique<sw::NumericNegationConverter<int>>()));
+    CHECK_EQ(-6, target.value);
+}
+
+TEST_CASE("An exception during the initial update releases the converter and subscriptions")
+{
+    class ThrowingConverter : public CountingStringIntConverter
+    {
+    public:
+        using CountingStringIntConverter::CountingStringIntConverter;
+
+        int Convert(const std::wstring &) override { throw std::runtime_error("conversion failed"); }
+    };
+
+    int calls = 0;
+    int backCalls = 0;
+    int destroyed = 0;
+    BindableObject target;
+    BindableObject source;
+    auto builder = sw::Binding::To(&target, &BindableObject::Value)
+                       .From(&source, &BindableObject::Text)
+                       .WithConverter(std::make_unique<ThrowingConverter>(&calls, &backCalls, &destroyed));
+    REQUIRE_THROWS_AS(sw::Binding(std::move(builder)), std::runtime_error);
+    CHECK_EQ(1, destroyed);
+    CHECK_FALSE(source.HasBindingHandlers());
+    CHECK_FALSE(target.HasBindingHandlers());
+}
+
+TEST_CASE("Legacy factories preserve explicit null converter behavior")
+{
+    BindableObject target;
+    BindableObject source;
+    source.value = 8;
+    std::unique_ptr<sw::Binding> castable(sw::Binding::Create(
+        &BindableObject::Value, &source, &BindableObject::Value, sw::BindingMode::OneWay, nullptr));
+    castable->SetTargetObject(&target);
+    CHECK_EQ(8, target.value);
+
+    std::unique_ptr<sw::Binding> uncastable(sw::Binding::Create(
+        &BindableObject::Other, &BindableObject::Text, sw::BindingMode::TwoWay, nullptr));
+    uncastable->SetBindingObjects(&target, &source);
+    CHECK_FALSE(uncastable->UpdateTarget());
+    CHECK_FALSE(uncastable->UpdateSource());
+}
+
+TEST_CASE("AddBinding uses the receiving element and follows data context changes")
+{
+    BindableObject first;
+    BindableObject second;
+    BindingElement other;
+    BindingElement element;
+    first.value = 11;
+    second.value = 20;
+    element.DataContext = sw::Variant::MakeRef(first);
+    REQUIRE(element.AddBinding(sw::Binding::To(&other, &BindingElement::Tag).From(&BindableObject::Value)));
+    CHECK(other.Tag.Get().IsNull());
+    CHECK_EQ(11, element.Tag.Get().DynamicCast<int>());
+
+    element.DataContext = sw::Variant::MakeRef(second);
+    CHECK_EQ(20, element.Tag.Get().DynamicCast<int>());
+    first.Value = 12;
+    CHECK_EQ(20, element.Tag.Get().DynamicCast<int>());
+    second.Value = 21;
+    CHECK_EQ(21, element.Tag.Get().DynamicCast<int>());
+
+    REQUIRE(element.AddBinding(sw::Binding::To(&other, &BindingElement::Tag).From(&first, &BindableObject::Value)));
+    CHECK(other.Tag.Get().IsNull());
+    CHECK_EQ(12, element.Tag.Get().DynamicCast<int>());
+    second.Value = 22;
+    CHECK_EQ(12, element.Tag.Get().DynamicCast<int>());
+    first.Value = 13;
+    CHECK_EQ(13, element.Tag.Get().DynamicCast<int>());
+    CHECK_FALSE(element.AddBinding(sw::Binding::To(&BindableObject::Other).From(&first, &BindableObject::Value)));
+}
+
+TEST_CASE("Destroying an element detaches its data context binding")
+{
+    BindableObject source;
+    {
+        BindingElement element;
+        element.DataContext = sw::Variant::MakeRef(source);
+        REQUIRE(element.AddBinding(sw::Binding::To(&BindingElement::Tag).From(&BindableObject::Value)));
+        CHECK(source.HasBindingHandlers());
+    }
+    CHECK_FALSE(source.HasBindingHandlers());
 }
