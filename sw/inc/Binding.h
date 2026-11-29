@@ -66,6 +66,8 @@ namespace sw
      */
     class Binding final : public BindingBase
     {
+        friend class SelfBinding;
+
     private:
         /**
          * @brief 绑定模式
@@ -152,7 +154,7 @@ namespace sw
          * @tparam Ready 支持默认转换或已调用WithConverter时为true
          * @note 通过Binding::To指定目标属性，再通过Endpoint::From指定源属性
          * @note 默认使用BindingMode::OneWay
-         * @note 初始化器仅支持移动，命名的初始化器需通过std::move传给Binding或FrameworkElement::AddBinding
+         * @note 初始化器仅支持移动，传递命名的初始化器时需使用std::move
          */
         template <typename TTarget, typename TSource, bool Ready>
         class Builder
@@ -649,7 +651,33 @@ namespace sw
         }
 
         /**
-         * @brief 将旧Create接口的参数转为绑定初始化器
+         * @brief 清空初始化器中的源对象和目标对象，以便延迟挂载
+         * @param builder 绑定初始化器
+         */
+        template <typename TTarget, typename TSource>
+        static void ClearBuilderObjects(Builder<TTarget, TSource, true> &builder)
+        {
+            builder._options.target._object = nullptr;
+            builder._options.source._object = nullptr;
+        }
+
+        /**
+         * @brief 将旧Create接口的属性、模式和转换器转为绑定初始化器
+         * @param targetProperty 目标属性成员指针
+         * @param sourceProperty 源属性成员指针
+         * @param mode 绑定模式
+         * @param converter 转交给初始化器的值转换器指针
+         * @return 绑定初始化器
+         */
+        template <typename TTarget, typename TSource, typename TConverter>
+        static auto MakeBuilderWithConverter(TTarget targetProperty, TSource sourceProperty,
+                                             BindingMode mode, TConverter *converter)
+        {
+            return To(targetProperty).From(sourceProperty).Mode(mode).WithConverter(std::unique_ptr<TConverter>(converter));
+        }
+
+        /**
+         * @brief 使用旧Create接口的参数创建绑定对象
          * @param target 目标对象指针
          * @param targetProperty 目标属性成员指针
          * @param source 源对象指针
@@ -663,7 +691,7 @@ namespace sw
                                             DynamicObject *source, TSource sourceProperty,
                                             BindingMode mode, TConverter *converter)
         {
-            auto builder = To(targetProperty).From(sourceProperty).Mode(mode).WithConverter(std::unique_ptr<TConverter>(converter));
+            auto builder = MakeBuilderWithConverter(targetProperty, sourceProperty, mode, converter);
 
             builder._options.target._object = target;
             builder._options.source._object = source;

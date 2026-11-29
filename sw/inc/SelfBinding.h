@@ -15,17 +15,22 @@ namespace sw
          */
         std::unique_ptr<Binding> _innerBinding;
 
-    private:
+    public:
         /**
-         * @brief 构造函数
-         * @param binding 内部绑定对象
+         * @brief 使用绑定初始化器构造自绑定对象
+         * @tparam TTarget 目标属性配置类型
+         * @tparam TSource 源属性配置类型
+         * @param builder 已指定源属性和目标属性的绑定初始化器
+         * @note 忽略初始化器中的对象指针。通过SetTargetObject设置对象或将自绑定添加到控件时，才设置两端并首次同步
+         * @note 值转换器的生命周期由绑定对象管理
          */
-        SelfBinding(Binding *binding)
-            : _innerBinding(binding)
+        template <typename TTarget, typename TSource>
+        explicit SelfBinding(Binding::Builder<TTarget, TSource, true> builder)
         {
+            Binding::ClearBuilderObjects(builder);
+            _innerBinding = std::make_unique<Binding>(std::move(builder));
         }
 
-    public:
         /**
          * @copydoc sw::BindingBase::UpdateTarget
          */
@@ -83,7 +88,9 @@ namespace sw
         }
 
         /**
-         * @brief 修改目标对象
+         * @brief 将源和目标设为同一个对象
+         * @param target 绑定对象指针，传入nullptr时解除挂载
+         * @note 对象更换时，按绑定模式尝试同步属性
          */
         void SetTargetObject(DynamicObject *target)
         {
@@ -91,6 +98,20 @@ namespace sw
         }
 
     public:
+        /**
+         * @brief 使用绑定初始化器创建延迟挂载的自绑定对象
+         * @tparam TTarget 目标属性配置类型
+         * @tparam TSource 源属性配置类型
+         * @param builder 已指定源属性和目标属性的绑定初始化器
+         * @return 自绑定对象指针，可交由FrameworkElement::AddBinding接管
+         * @note 挂载时使用同一个对象作为源和目标
+         */
+        template <typename TTarget, typename TSource>
+        static SelfBinding *Create(Binding::Builder<TTarget, TSource, true> builder)
+        {
+            return new SelfBinding(std::move(builder));
+        }
+
         /**
          * @brief 创建自绑定对象
          * @param targetProperty 目标属性成员指针
@@ -117,7 +138,7 @@ namespace sw
                     BindingCastHelper<typename TSourceProperty::TValue, typename TTargetProperty::TValue>::value,
                 SelfBinding *>::type
         {
-            return new SelfBinding(Binding::Create(targetProperty, sourceProperty, mode, converter));
+            return Create(Binding::MakeBuilderWithConverter(targetProperty, sourceProperty, mode, converter));
         }
 
         /**
@@ -146,7 +167,7 @@ namespace sw
                     !BindingCastHelper<typename TSourceProperty::TValue, typename TTargetProperty::TValue>::value,
                 SelfBinding *>::type
         {
-            return new SelfBinding(Binding::Create(targetProperty, sourceProperty, mode, converter));
+            return Create(Binding::MakeBuilderWithConverter(targetProperty, sourceProperty, mode, converter));
         }
     };
 }
