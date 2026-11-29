@@ -26,9 +26,8 @@ namespace sw
          */
         template <typename TTarget, typename TSource>
         explicit SelfBinding(Binding::Builder<TTarget, TSource, true> builder)
+            : _innerBinding(Binding::MakeDeferredBinding(std::move(builder)))
         {
-            Binding::ClearBuilderObjects(builder);
-            _innerBinding = std::make_unique<Binding>(std::move(builder));
         }
 
         /**

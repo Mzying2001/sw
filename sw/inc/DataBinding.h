@@ -40,6 +40,20 @@ namespace sw
 
     public:
         /**
+         * @brief 使用绑定初始化器构造数据绑定对象
+         * @tparam TTarget 目标属性配置类型
+         * @tparam TSource 源属性配置类型
+         * @param builder 已指定源属性和目标属性的绑定初始化器
+         * @note 忽略初始化器中的对象指针。目标元素由SetTargetObject或控件挂载指定
+         * @note 源对象随目标元素的CurrentDataContext更新，值转换器的生命周期由绑定对象管理
+         */
+        template <typename TTarget, typename TSource>
+        explicit DataBinding(Binding::Builder<TTarget, TSource, true> builder)
+            : DataBinding(nullptr, Binding::MakeDeferredBinding(std::move(builder)))
+        {
+        }
+
+        /**
          * @brief 析构函数
          */
         virtual ~DataBinding()
@@ -181,6 +195,20 @@ namespace sw
 
     public:
         /**
+         * @brief 使用绑定初始化器创建延迟挂载的数据绑定对象
+         * @tparam TTarget 目标属性配置类型
+         * @tparam TSource 源属性配置类型
+         * @param builder 已指定源属性和目标属性的绑定初始化器
+         * @return 数据绑定对象指针，可交由FrameworkElement::AddBinding接管
+         * @note 挂载时使用目标元素的CurrentDataContext作为源对象
+         */
+        template <typename TTarget, typename TSource>
+        static DataBinding *Create(Binding::Builder<TTarget, TSource, true> builder)
+        {
+            return new DataBinding(std::move(builder));
+        }
+
+        /**
          * @brief 创建数据绑定对象
          * @param targetElement 目标元素
          * @param binding 内部绑定对象
@@ -220,7 +248,7 @@ namespace sw
                     BindingCastHelper<typename TSourceProperty::TValue, typename TTargetProperty::TValue>::value,
                 DataBinding *>::type
         {
-            return Create(nullptr, Binding::Create(targetProperty, sourceProperty, mode, converter));
+            return Create(Binding::MakeBuilderWithConverter(targetProperty, sourceProperty, mode, converter));
         }
 
         /**
@@ -249,7 +277,7 @@ namespace sw
                     !BindingCastHelper<typename TSourceProperty::TValue, typename TTargetProperty::TValue>::value,
                 DataBinding *>::type
         {
-            return Create(nullptr, Binding::Create(targetProperty, sourceProperty, mode, converter));
+            return Create(Binding::MakeBuilderWithConverter(targetProperty, sourceProperty, mode, converter));
         }
     };
 }

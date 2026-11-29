@@ -66,6 +66,7 @@ namespace sw
      */
     class Binding final : public BindingBase
     {
+        friend class DataBinding;
         friend class SelfBinding;
 
     private:
@@ -651,14 +652,17 @@ namespace sw
         }
 
         /**
-         * @brief 清空初始化器中的源对象和目标对象，以便延迟挂载
+         * @brief 使用初始化器创建延迟挂载的绑定对象
          * @param builder 绑定初始化器
+         * @return 尚未指定源对象和目标对象的绑定对象
+         * @note 构造前清空对象指针，属性和其他选项随初始化器一并传入
          */
         template <typename TTarget, typename TSource>
-        static void ClearBuilderObjects(Builder<TTarget, TSource, true> &builder)
+        static std::unique_ptr<Binding> MakeDeferredBinding(Builder<TTarget, TSource, true> &&builder)
         {
             builder._options.target._object = nullptr;
             builder._options.source._object = nullptr;
+            return std::make_unique<Binding>(std::move(builder));
         }
 
         /**
